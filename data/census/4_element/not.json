@@ -1,0 +1,35 @@
+{
+  "name": "not",
+  "extra_k": [[0.014523212448559673, -0.03138729328608547, 0.0076113826017397]],
+  "crit_k_scan": [[1.6835995759228843e-07, [0.5, 0.0, 0.0]], [1.256230590416874e-07, [0.014523212448559673, -0.03138729328608547, 0.0076113826017397]]],
+  "cpu_critk": 6.484375,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 1.1750536139448914e-07,
+    "cpu": 1314.546875,
+    "reached_r": 1.3000613557754273,
+    "lin_bloch_first": 1.0690836362772038
+  },
+  "cpu_truth": 1314.546875,
+  "p_inv_ratio": 0.9999999999999031,
+  "cosang": 0.0648481016209534,
+  "lin": {
+    "inv": 0.9980239141305042,
+    "acoustic": 1.0481000056139087,
+    "bloch": 1.0652408399553754
+  },
+  "amp": {
+    "kind": "fail",
+    "r": null,
+    "why": "branch hop: load fell while lambda_inv rose"
+  },
+  "amp_trace_n": 33,
+  "rss": 259190784,
+  "cpu_pred": 34.953125
+}

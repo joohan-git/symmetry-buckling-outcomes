@@ -1,0 +1,29 @@
+{
+  "name": "jus",
+  "group": "historical",
+  "source": "c4_diagnostics\\jus.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.001410073266584681,
+    "minimum_bound": null,
+    "minimum_index": 735,
+    "minimum_neighborhood": [{
+        "rho": 1.2996926961922246,
+        "amplitude": 177.39619280764416,
+        "stiffness": 0.0014102164246003134
+      }, {
+        "rho": 1.3,
+        "amplitude": 177.59760215624897,
+        "stiffness": 0.001410073266584681
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0003807718917423486,
+    "endpoint_refined": true,
+    "used_rows": 736,
+    "total_rows": 736
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "seed_text": "Paper C C1 prospective crystal-only validation 2026-12-07 version 1",
+  "seed": 13650617325162009307,
+  "eligible_invariant": ["bpq", "cdt", "ecu", "eld", "feb", "fly", "gwg", "nch", "ncj", "pys", "rna", "sea", "sit", "sow", "tcg", "thn", "vcj", "vcs", "vmr", "vni", "wfb", "wfe", "wku", "yfh", "zbj"],
+  "eligible_nontrivial": ["abf", "acc", "acg", "ach", "aci", "ack", "acl", "acn", "aco", "acs", "afw", "ala", "alb", "ald", "ale", "alk", "alm", "anh", "ant", "asc", "asd", "ase", "asv", "att", "baa", "bab", "bal", "bao", "bba", "bbe", "bbf", "bbg", "bbh", "bbi", "bbj", "bbk", "bbm", "bbr", "bbs", "bbw", "bcg", "bck", "bcm", "bcn", "bco", "bcp", "bct", "bcu", "bel", "ben", "bet", "bik", "bne", "bnn", "bob", "boc", "bod", "boe", "boq", "bor", "bos", "bow", "bpj", "brl", "brw", "bsa", "bsd", "bsn", "bto", "btu", "btv", "cab", "cai", "can", "cap", "cat", "cbs", "ccu", "cda", "cdh", "cdl", "cdm", "cdn", "cdp", "cdz", "cec", "cee", "cei", "cel", "cen", "ceo", "cfc", "cfd", "chb", "clh", "cot", "crb", "crr", "csb", "csg", "csq", "css", "ctp", "cut", "cyf", "cyg", "cys", "cyt", "czg", "czh", "daz", "ddi", "dea", "dfs", "dft", "dgo", "dgp", "dia", "dig", "dmd", "dme", "dmf", "dmg", "dmh", "dmj", "dmp", "dnm", "dnq", "dum", "eca", "ece", "ecf", "ecg", "eci", "eck", "ecl", "ecm", "ecn", "ecr", "ecs", "ect", "ecz", "edc", "edi", "eft", "ela", "elc", "elf", "eoj", "eok", "epb", "est", "eta", "etc", "etd", "eth", "eye", "fcu", "fdu", "fee", "fet", "ffa", "ffb", "ffc", "ffh", "fit", "flb", "fld", "fll", "flp", "flq", "flu", "flw", "fnb", "fne", "fni", "fns", "fnt", "fnu", "fnv", "fnw", "fnx", "fny", "fnz", "foa", "fon", "fqr", "frl", "fsb", "fsc", "fse", "fsf", "fsg", "fsh", "fsj", "fsm", "fsn", "fst", "fsx", "fsy", "fta", "ftb", "ftw", "fuq", "fwk", "fwq", "fws", "fwt", "fwv", "gaf", "gfc", "gfy", "gpu", "gra", "hbm", "hcj", "hcp", "hex", "hms", "hof", "hst", "hww", "hwx", "hxc", "hxg", "hxp", "hyb", "ild", "ile", "ins", "irl", "isq", "itb", "ith", "itv", "itw", "jbw", "jea", "jeb", "jem", "jkz", "jsa", "jsm", "jxj", "kag", "kea", "ken", "kew", "key", "kty", "kwh", "laf", "lcq", "lcu", "lcv", "lcx", "lcy", "lfm", "lhh", "llj", "loh", "lok", "lon", "lsz", "lys", "may", "mbc", "mcd", "mcf", "mco", "mdf", "mhg", "mjb", "mjd", "mjh", "mmg", "mmo", "mmt", "moa", "mob", "moc", "mog", "mok", "mot", "mou", "mrc", "msq", "mvy", "nab", "nbo", "ncb", "nce", "ncf", "ncg", "nci", "nic", "nid", "nih", "nik", "nix", "nkc", "nkd", "nkn", "nko", "nkp", "nkq", "noj", "nom", "noo", "noq", "nor", "nou", "nov", "noy", "noz", "nsp", "nuc", "oab", "och", "ooa", "oob", "ook", "osa", "osb", "osc", "osd", "ose", "osf", "oso", "pca", "pcc", "pce", "pch", "pck", "pco", "pcs", "pcu", "pft", "pha", "phq", "phw", "phx", "pll", "pok", "psb", "psp", "pss", "pst", "pte", "pth", "ptk", "ptl", "pts", "ptx", "pyp", "pyr", "qdl", "qok", "qrf", "qtq", "qtz", "qza", "qzd", "rac", "reb", "ren", "reo", "rep", "rgd", "rkf", "roa", "rob", "rtl", "rtw", "scg", "scu", "sda", "seb", "seh", "sep", "sha", "shh", "shk", "shm", "shn", "shp", "shu", "shx", "shy", "skd", "ske", "skf", "skl", "sma", "smc", "smi", "smj", "smk", "sml", "smm", "smt", "smu", "smv", "smw", "sne", "snf", "sni", "snk", "snm", "snp", "snq", "sny", "snz", "sod", "soe", "sof", "soj", "sos", "spp", "sqd", "sqp", "sqq", "sqv", "sra", "srs", "ssg", "sss", "sti", "stm", "stn", "sto", "stp", "sub", "sva", "svd", "sve", "svf", "svg", "svj", "svk", "svn", "svs", "swe", "swf", "swg", "swh", "swi", "swj", "swk", "sww", "sxa", "sxb", "sxc", "sxd", "tca", "tcc", "tcd", "tce", "tch", "tcj", "tck", "tcl", "tcm", "tcn", "tco", "tcs", "tec", "ter", "tfa", "tfc", "tff", "tfi", "tfk", "tfp", "tfq", "tfs", "tfx", "the", "thi", "thj", "thp", "tnn", "toc", "tok", "ton", "tow", "trn", "tsa", "tsb", "tsd", "tsf", "tsg", "tsi", "tsl", "tsq", "tsx", "ttg", "ttn", "ttp", "ttv", "ttw", "ttx", "tty", "twt", "ucn", "ukf", "ukg", "ukh", "uku", "umb", "umf", "umg", "umj", "umm", "umo", "umw", "umx", "umy", "una", "unc", "unf", "unh", "uni", "unj", "unm", "uof", "uog", "uoj", "uol", "uom", "uoo", "uop", "uoq", "uov", "upa", "urk", "urs", "ury", "utk", "vbo", "vbt", "vbu", "vby", "vcg", "vcm", "vcn", "vco", "vct", "vcu", "vcw", "vcz", "vmb", "vmc", "vmd", "vmf", "vmg", "vmh", "vmj", "vmk", "vmo", "vmp", "vmq", "vms", "vmt", "vmu", "vmw", "vmz", "vna", "vnc", "vnd", "vnf", "vng", "vnh", "vtx", "wfi", "wfz", "wgu", "wgv", "wgw", "whb", "whc", "whs", "wht", "wiy", "wiz", "wja", "wjd", "wje", "wjf", "wjg", "wjh", "wjk", "wjm", "wjn", "wjp", "wjq", "wjs", "wjt", "wju", "wjv", "wjx", "wjy", "wka", "wkb", "wkc", "wkd", "wke", "wkg", "wkh", "wki", "wkj", "wkk", "wkl", "wkm", "wkn", "wko", "wkp", "wkq", "wkt", "wkv", "wkw", "wkx", "wlc", "wld", "wli", "wmb", "wmd", "wme", "wmj", "wml", "wmm", "wmn", "wmo", "wni", "wnk", "wnr", "wns", "wnt", "xac", "xah", "xai", "xak", "xal", "xan", "xao", "xat", "xax", "xay", "xbe", "xbg", "xbj", "xbm", "xbn", "xbo", "xbp", "xbs", "xbt", "xby", "xca", "xci", "xda", "xfa", "xfu", "xfw", "xfx", "xfy", "yan", "yav", "ybh", "yfg", "yfx", "yfz", "zbm", "zbt", "zby", "zca", "zce", "zfa", "zfb", "zfr", "zfs", "zft", "zfu", "zfz", "zll", "znz", "zst", "zyb", "zyl", "zzz"],
+  "n_pool": 715,
+  "test_invariant": ["thn", "sit", "vmr", "wku", "sow", "eld", "vni", "bpq", "wfe", "vcs", "feb", "ncj", "gwg", "yfh", "vcj", "tcg", "ecu", "zbj", "pys", "rna"],
+  "test_nontrivial": ["ske", "bsn", "nkc", "wkx", "thi", "ter", "umo", "vmj", "wke", "fsb", "wkc", "smk", "tch", "hex", "pyr", "loh", "cai", "gpu", "hxc", "sqq"],
+  "order": ["thn", "ske", "sit", "bsn", "vmr", "nkc", "wku", "wkx", "sow", "thi", "eld", "ter", "vni", "umo", "bpq", "vmj", "wfe", "wke", "vcs", "fsb", "feb", "wkc", "ncj", "smk", "gwg", "tch", "yfh", "hex", "vcj", "pyr", "tcg", "loh", "ecu", "cai", "zbj", "gpu", "pys", "hxc", "rna", "sqq"],
+  "excluded_census": ["alh", "alj", "apo", "baz", "bbc", "bbl", "bpf", "bpt", "cco", "ceg", "cep", "ceq", "ces", "cml", "crg", "csm", "cyc", "dag", "dmc", "ecp", "ecq", "elb", "epx", "ete", "fna", "fnr", "fsk", "fso", "htp", "jhw", "jjt", "jus", "knb", "knc", "lib", "lil", "lim", "lom", "lvt", "mab", "mgz", "msp", "ncd", "nia", "nob", "not", "ooc", "oof", "pht", "ptg", "pyu", "scn", "shg", "smb", "smh", "snw", "snx", "sol", "sqc", "sqs", "srb", "ssa", "sse", "sta", "stb", "stc", "std", "ste", "sur", "sus", "tav", "tcb", "tfv", "tfz", "thl", "tpr", "tpt", "txs", "uoc", "uon", "utp", "utx", "vcr", "vcv", "vcx", "vcy", "vma", "vml", "vmn", "vmy", "vnb", "vne", "wfd", "wff", "wfs", "wft", "wfu", "wfy", "wha", "wji", "wjl", "wjo", "wjw", "wjz", "wkf", "wlj", "wma", "wmk", "wnj", "wys", "wyt", "xft", "xux", "yyz", "zbb", "zbc", "zbo", "zlg"],
+  "excluded_prior_path_names": ["ali", "apo", "bpb", "bpf", "cco", "cds", "ceg", "cep", "ceq", "ces", "cml", "crg", "dag", "dib", "did", "dif", "diq", "dmc", "ecp", "epx", "fkm", "fna", "fnr", "fsd", "fsk", "fsl", "fso", "hbr", "hcd", "htp", "ilc", "jhw", "jjt", "jus", "kdd", "kkm", "knb", "knc", "lhb", "lil", "lim", "lom", "lvt", "mab", "mcn", "mgq", "mgz", "msp", "msw", "mys", "ncd", "nia", "nin", "nob", "not", "ooc", "oof", "pfm", "pht", "ptg", "ska", "skc", "smb", "snx", "sol", "sqc", "srd", "sta", "stb", "stc", "std", "ste", "sur", "svh", "svi", "tav", "tcb", "tfn", "tfv", "thl", "ths", "ttm", "txs", "uon", "utp", "vbn", "vcv", "vcx", "vcy", "vma", "vmi", "vmx", "vmy", "vnb", "vne", "wfd", "wff", "wfs", "wft", "wfu", "wfy", "wha", "wix", "wjl", "wjo", "wkf", "wma", "wnj", "wnl", "wys", "xaq", "xft", "xux", "yyz", "zbb", "zbo", "zmc", "zra"],
+  "graph_metadata": {
+    "thn": {
+      "signature": "[internal checksum omitted]",
+      "n": 987
+    },
+    "ske": {
+      "signature": "[internal checksum omitted]",
+      "n": 483
+    },
+    "sit": {
+      "signature": "[internal checksum omitted]",
+      "n": 255
+    },
+    "bsn": {
+      "signature": "[internal checksum omitted]",
+      "n": 243
+    },
+    "vmr": {
+      "signature": "[internal checksum omitted]",
+      "n": 279
+    },
+    "nkc": {
+      "signature": "[internal checksum omitted]",
+      "n": 435
+    },
+    "wku": {
+      "signature": "[internal checksum omitted]",
+      "n": 831
+    },
+    "wkx": {
+      "signature": "[internal checksum omitted]",
+      "n": 615
+    },
+    "sow": {
+      "signature": "[internal checksum omitted]",
+      "n": 339
+    },
+    "thi": {
+      "signature": "[internal checksum omitted]",
+      "n": 717
+    },
+    "eld": {
+      "signature": "[internal checksum omitted]",
+      "n": 633
+    },
+    "ter": {
+      "signature": "[internal checksum omitted]",
+      "n": 717
+    },
+    "vni": {
+      "signature": "[internal checksum omitted]",
+      "n": 555
+    },
+    "umo": {
+      "signature": "[internal checksum omitted]",
+      "n": 507
+    },
+    "bpq": {
+      "signature": "[internal checksum omitted]",
+      "n": 411
+    },
+    "vmj": {
+      "signature": "[internal checksum omitted]",
+      "n": 483
+    },
+    "wfe": {
+      "signature": "[internal checksum omitted]",
+      "n": 627
+    },
+    "wke": {
+      "signature": "[internal checksum omitted]",
+      "n": 615
+    },
+    "vcs": {
+      "signature": "[internal checksum omitted]",
+      "n": 315
+    },
+    "fsb": {
+      "signature": "[internal checksum omitted]",
+      "n": 375
+    },
+    "feb": {
+      "signature": "[internal checksum omitted]",
+      "n": 387
+    },
+    "wkc": {
+      "signature": "[internal checksum omitted]",
+      "n": 615
+    },
+    "ncj": {
+      "signature": "[internal checksum omitted]",
+      "n": 351
+    },
+    "smk": {
+      "signature": "[internal checksum omitted]",
+      "n": 363
+    },
+    "gwg": {
+      "signature": "[internal checksum omitted]",
+      "n": 219
+    },
+    "tch": {
+      "signature": "[internal checksum omitted]",
+      "n": 579
+    },
+    "yfh": {
+      "signature": "[internal checksum omitted]",
+      "n": 411
+    },
+    "hex": {
+      "signature": "[internal checksum omitted]",
+      "n": 81
+    },
+    "vcj": {
+      "signature": "[internal checksum omitted]",
+      "n": 555
+    },
+    "pyr": {
+      "signature": "[internal checksum omitted]",
+      "n": 507
+    },
+    "tcg": {
+      "signature": "[internal checksum omitted]",
+      "n": 387
+    },
+    "loh": {
+      "signature": "[internal checksum omitted]",
+      "n": 411
+    },
+    "ecu": {
+      "signature": "[internal checksum omitted]",
+      "n": 315
+    },
+    "cai": {
+      "signature": "[internal checksum omitted]",
+      "n": 327
+    },
+    "zbj": {
+      "signature": "[internal checksum omitted]",
+      "n": 345
+    },
+    "gpu": {
+      "signature": "[internal checksum omitted]",
+      "n": 771
+    },
+    "pys": {
+      "signature": "[internal checksum omitted]",
+      "n": 651
+    },
+    "hxc": {
+      "signature": "[internal checksum omitted]",
+      "n": 483
+    },
+    "rna": {
+      "signature": "[internal checksum omitted]",
+      "n": 507
+    },
+    "sqq": {
+      "signature": "[internal checksum omitted]",
+      "n": 795
+    }
+  }
+}

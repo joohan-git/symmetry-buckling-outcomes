@@ -1,0 +1,29 @@
+{
+  "name": "lil",
+  "group": "historical",
+  "source": "c4_diagnostics\\lil.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0005865084415651855,
+    "minimum_bound": null,
+    "minimum_index": 2079,
+    "minimum_neighborhood": [{
+        "rho": 1.2999621804476185,
+        "amplitude": 511.3133052003023,
+        "stiffness": 0.000586522185426239
+      }, {
+        "rho": 1.2999999999999994,
+        "amplitude": 511.394587873038,
+        "stiffness": 0.0005865084415651855
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0001159927958345186,
+    "endpoint_refined": true,
+    "used_rows": 2080,
+    "total_rows": 2080
+  }
+}

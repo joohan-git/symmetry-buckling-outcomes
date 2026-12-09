@@ -1,0 +1,13 @@
+[{
+    "name": "wfs",
+    "reason": "Smallest minimum tested stiffness; eight-element finite-wave conversion",
+    "rho": 1.29055062242858
+  }, {
+    "name": "mgz",
+    "reason": "Largest compaction and largest homogeneous Kelvin strain",
+    "rho": 1.2996780132886183
+  }, {
+    "name": "dmc",
+    "reason": "Largest amplitude relative to the same-load linear response",
+    "rho": 1.2989831502114244
+  }]

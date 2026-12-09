@@ -1,0 +1,33 @@
+{
+  "name": "feb",
+  "group": "prospective",
+  "source": "c1_paths\\feb.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0019275992825894426,
+    "minimum_bound": null,
+    "minimum_index": 129,
+    "minimum_neighborhood": [{
+        "rho": 1.0591717059079462,
+        "amplitude": 24.069524677445173,
+        "stiffness": 0.0019276057130742745
+      }, {
+        "rho": 1.059774714398258,
+        "amplitude": 24.317519992719575,
+        "stiffness": 0.0019275992825894426
+      }, {
+        "rho": 1.0603778422875878,
+        "amplitude": 24.565532299003344,
+        "stiffness": 0.001927599554599212
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0007169380683653692,
+    "endpoint_refined": false,
+    "used_rows": 498,
+    "total_rows": 498
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "vcl",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:05.553296+00:00",
+  "n": 1107,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "a726297fec37aadae1c4400d1af31b8827d76b824a76f58b40fe0fb8a7fab163",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 7.913366559645178e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 1.8641828753670416e-16,
+    "spectrum_defect": 6.661338147750939e-15,
+    "order": 16,
+    "dim_inv": 70,
+    "dim_non": 1037
+  },
+  "cpu": 0.796875,
+  "end_utc": "2026-12-08T06:06:06.381645+00:00"
+}

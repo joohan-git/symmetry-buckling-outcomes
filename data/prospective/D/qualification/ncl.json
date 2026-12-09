@@ -1,0 +1,22 @@
+{
+  "name": "ncl",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:13.040324+00:00",
+  "n": 1569,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "74d843dae5369a4adf1072b0cd3f880eca3d1e23a92695715096e04c57085315",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 0.9999999999999998,
+  "p_gamma": 2.961766137347308e-06,
+  "symmetry": {
+    "projector_idempotence": 1.3614595482338215e-16,
+    "K0_invariance": 9.794599778833167e-16,
+    "spectrum_defect": 5.773159728050814e-15,
+    "order": 18,
+    "dim_inv": 89,
+    "dim_non": 1480
+  },
+  "cpu": 2.0,
+  "end_utc": "2026-12-08T06:05:15.111659+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "tcg",
+  "group": "prospective",
+  "source": "c1_paths\\tcg.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.000859780407684051,
+    "minimum_bound": null,
+    "minimum_index": 38,
+    "minimum_neighborhood": [{
+        "rho": 0.9972934765668859,
+        "amplitude": 1.4306021827386877,
+        "stiffness": -0.0007310756125756474
+      }, {
+        "rho": 0.9969124933324467,
+        "amplitude": 1.6478793160767513,
+        "stiffness": -0.000859780407684051
+      }, {
+        "rho": 0.9965413492312372,
+        "amplitude": 1.875162399689398,
+        "stiffness": -0.0008390875164865723
+      }],
+    "fold_rho": 0.9975662460162418,
+    "dip": 0.0029558417098126677,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.575136948124168e-06,
+    "endpoint_refined": false,
+    "used_rows": 55,
+    "total_rows": 846
+  }
+}

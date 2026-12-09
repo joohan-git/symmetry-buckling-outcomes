@@ -1,0 +1,33 @@
+{
+  "name": "smb",
+  "group": "historical",
+  "source": "c4_diagnostics\\smb.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.005362991310731756,
+    "minimum_bound": null,
+    "minimum_index": 39,
+    "minimum_neighborhood": [{
+        "rho": 0.9739940286428226,
+        "amplitude": 2.8599498807237502,
+        "stiffness": -0.005347592990408693
+      }, {
+        "rho": 0.9727912513851932,
+        "amplitude": 3.1052074138061263,
+        "stiffness": -0.005362991310731756
+      }, {
+        "rho": 0.9716191287165739,
+        "amplitude": 3.350324277408635,
+        "stiffness": -0.005319596223952712
+      }],
+    "fold_rho": 0.9795897885717988,
+    "dip": 0.06734229969630146,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 4.716347012934108e-08,
+    "endpoint_refined": true,
+    "used_rows": 349,
+    "total_rows": 349
+  }
+}

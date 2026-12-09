@@ -1,0 +1,29 @@
+{
+  "name": "thi",
+  "group": "prospective",
+  "source": "c1_paths\\thi.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.8592227776558727,
+    "minimum_bound": "<=",
+    "minimum_index": 5,
+    "minimum_neighborhood": [{
+        "rho": 0.18133060116999272,
+        "amplitude": 0.18125515988623547,
+        "stiffness": 0.889656735733862
+      }, {
+        "rho": 0.23133346187482415,
+        "amplitude": 0.2312107151555587,
+        "stiffness": 0.8592227776558727
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 6,
+    "total_rows": 6
+  }
+}

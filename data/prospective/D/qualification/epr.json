@@ -1,0 +1,22 @@
+{
+  "name": "epr",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:45.656532+00:00",
+  "n": 987,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "a58813ed3b5be604e665b7595d80e62eb12faee8e64d48a76b7f074f4f9df7c1",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 8.106142839426956e-29,
+  "p_gamma": 4.3255970845233317e-07,
+  "symmetry": {
+    "projector_idempotence": 2.0396099332657618e-16,
+    "K0_invariance": 9.187061984346737e-17,
+    "spectrum_defect": 4.9960036108132044e-15,
+    "order": 48,
+    "dim_inv": 16,
+    "dim_non": 971
+  },
+  "cpu": 1.015625,
+  "end_utc": "2026-12-08T06:04:46.692015+00:00"
+}

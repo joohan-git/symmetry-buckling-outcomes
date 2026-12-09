@@ -1,0 +1,29 @@
+{
+  "name": "pyr",
+  "group": "prospective",
+  "source": "c1_paths\\pyr.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.03958773536348913,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 0.9972891016724272,
+        "amplitude": 1.014774839541939,
+        "stiffness": 0.04777675581632413
+      }, {
+        "rho": 1.0059027275162178,
+        "amplitude": 1.031696082977267,
+        "stiffness": 0.03958773536348913
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "yfh",
+  "group": "prospective",
+  "source": "c1_paths\\yfh.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "fold_passed",
+    "minimum": -0.0005912344735325423,
+    "minimum_bound": "<=",
+    "minimum_index": 41,
+    "minimum_neighborhood": [{
+        "rho": 0.9957405336758711,
+        "amplitude": 2.425575199656451,
+        "stiffness": -0.0005827048588586202
+      }, {
+        "rho": 0.9955424019062769,
+        "amplitude": 2.6703327345199255,
+        "stiffness": -0.0005912344735325423
+      }, {
+        "rho": 0.9953484321037175,
+        "amplitude": 2.9153039792785562,
+        "stiffness": -0.0005843077611856812
+      }],
+    "fold_rho": 0.9962822221194528,
+    "dip": null,
+    "dip_lower_bound": 0.0030805263951924067,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 59,
+    "total_rows": 59
+  }
+}

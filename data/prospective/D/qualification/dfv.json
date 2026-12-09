@@ -1,0 +1,22 @@
+{
+  "name": "dfv",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:53.568214+00:00",
+  "n": 627,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "e6669260a593d49ecf3f4dbf910aadbd8f5b5dfc9430b7bbcf86e974d2a4bd57",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 4.244340183010682e-18,
+  "p_gamma": 1.036528801871861e-07,
+  "symmetry": {
+    "projector_idempotence": 2.1719267759918755e-16,
+    "K0_invariance": 6.703307924855947e-16,
+    "spectrum_defect": 9.415159216515402e-15,
+    "order": 24,
+    "dim_inv": 25,
+    "dim_non": 602
+  },
+  "cpu": 0.328125,
+  "end_utc": "2026-12-08T06:04:53.882544+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "sit",
+  "start_utc": "2026-12-07T13:40:28.460130+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 2.359375,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 1.1301642210609607e-07,
+    "cpu": 43.25,
+    "reached_r": 1.3010339041874077,
+    "lin_bloch_first": 1.0882663331080928
+  },
+  "target": false,
+  "cpu": 45.71875,
+  "wall": 50.08578419999685,
+  "end_utc": "2026-12-07T13:41:18.532987+00:00",
+  "memory": {
+    "rss": 356700160,
+    "vms": 363200512,
+    "num_page_faults": 194648060,
+    "peak_wset": 618102784,
+    "wset": 356700160,
+    "peak_paged_pool": 636632,
+    "paged_pool": 636184,
+    "peak_nonpaged_pool": 51944,
+    "nonpaged_pool": 48544,
+    "pagefile": 363200512,
+    "peak_pagefile": 625074176,
+    "private": 363200512
+  }
+}

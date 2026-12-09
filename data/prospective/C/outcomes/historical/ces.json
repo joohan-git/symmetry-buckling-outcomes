@@ -1,0 +1,33 @@
+{
+  "name": "ces",
+  "group": "historical",
+  "source": "c4_diagnostics\\ces.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0013636874114763065,
+    "minimum_bound": null,
+    "minimum_index": 48,
+    "minimum_neighborhood": [{
+        "rho": 0.9810723896877246,
+        "amplitude": 5.371946132526437,
+        "stiffness": -0.0013629248308640628
+      }, {
+        "rho": 0.9808141679391847,
+        "amplitude": 5.615334897218054,
+        "stiffness": -0.0013636874114763065
+      }, {
+        "rho": 0.9805575206527473,
+        "amplitude": 5.858703515801196,
+        "stiffness": -0.001359811480530038
+      }],
+    "fold_rho": 0.9832671470301746,
+    "dip": 0.020972499456799576,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.652544539571977e-08,
+    "endpoint_refined": true,
+    "used_rows": 323,
+    "total_rows": 323
+  }
+}

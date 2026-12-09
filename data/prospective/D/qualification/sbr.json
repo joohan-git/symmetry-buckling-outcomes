@@ -1,0 +1,22 @@
+{
+  "name": "sbr",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:07.440089+00:00",
+  "n": 675,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "a86e3fd63a42ad389823fcc6d08f6cea5a944dfe1197b611d1652d203a9c5a8e",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 8.891628752098659e-08,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 1.0033775065413927e-16,
+    "spectrum_defect": 6.5503158452884236e-15,
+    "order": 16,
+    "dim_inv": 43,
+    "dim_non": 632
+  },
+  "cpu": 0.28125,
+  "end_utc": "2026-12-08T06:06:07.729750+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "stw",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:47.187512+00:00",
+  "n": 867,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "e3374088263719a1dc913718bc35c6472a18edf432b1edbb5cb6a52d86b427e3",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 2.079182892783343e-08,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 1.9277393125155078e-16,
+    "spectrum_defect": 8.362016751340253e-15,
+    "order": 32,
+    "dim_inv": 28,
+    "dim_non": 839
+  },
+  "cpu": 0.578125,
+  "end_utc": "2026-12-08T06:05:47.770167+00:00"
+}

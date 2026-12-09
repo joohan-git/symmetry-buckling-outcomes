@@ -1,0 +1,33 @@
+{
+  "name": "ceg",
+  "group": "historical",
+  "source": "c4_diagnostics\\ceg.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0024083940301364475,
+    "minimum_bound": null,
+    "minimum_index": 45,
+    "minimum_neighborhood": [{
+        "rho": 0.9800965763608113,
+        "amplitude": 4.582346118462714,
+        "stiffness": -0.0024005768437216075
+      }, {
+        "rho": 0.979689208596101,
+        "amplitude": 4.82726592455744,
+        "stiffness": -0.0024083940301364475
+      }, {
+        "rho": 0.979285251718332,
+        "amplitude": 5.071943850543816,
+        "stiffness": -0.0024048091057256695
+      }],
+    "fold_rho": 0.9830565495091149,
+    "dip": 0.03669344714170253,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 1.2859911802109991e-08,
+    "endpoint_refined": true,
+    "used_rows": 466,
+    "total_rows": 466
+  }
+}

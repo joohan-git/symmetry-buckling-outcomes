@@ -1,0 +1,120 @@
+{
+  "C": {
+    "historical": {
+      "total": 72,
+      "observed_complete": 67,
+      "paired": 66,
+      "observed_negative": 25,
+      "observed_positive": 41,
+      "rank": 0.6142782590543786,
+      "rank_p": 4.1171823981236873e-08,
+      "median_absolute_log10_error": 0.900113344854923,
+      "p90_absolute_log10_error": 1.6588702190090534,
+      "sign_agreement": 0.9848484848484849,
+      "gates": {
+        "coverage": "PASS",
+        "rank": "FAIL",
+        "median_log_error": "FAIL",
+        "p90_log_error": "FAIL",
+        "sign_agreement": "PASS"
+      },
+      "verdict": "FAIL",
+      "dip_secondary": {
+        "n": 66,
+        "rank": 0.9464345000309928,
+        "p": 3.983813873360615e-33,
+        "median_absolute_log10_error": 0.0
+      },
+      "fold_pressure_secondary": {
+        "n": 24,
+        "median_absolute": 6.143967785898763e-05,
+        "maximum_absolute": 0.00033229690952252255,
+        "within5": 24
+      }
+    },
+    "prospective": {
+      "total": 40,
+      "observed_complete": 12,
+      "paired": 10,
+      "observed_negative": 0,
+      "observed_positive": 10,
+      "rank": 0.19999999999999998,
+      "rank_p": 0.5795840000000002,
+      "median_absolute_log10_error": 0.45793103432328125,
+      "p90_absolute_log10_error": 1.6081475989812726,
+      "sign_agreement": 1.0,
+      "gates": {
+        "coverage": "INCONCLUSIVE",
+        "rank": "FAIL",
+        "median_log_error": "FAIL",
+        "p90_log_error": "FAIL",
+        "sign_agreement": "PASS"
+      },
+      "verdict": "INCONCLUSIVE",
+      "dip_secondary": {
+        "n": 10,
+        "rank": null,
+        "p": null,
+        "median_absolute_log10_error": 0.0
+      },
+      "fold_pressure_secondary": {
+        "n": 0,
+        "median_absolute": null,
+        "maximum_absolute": null,
+        "within5": 0
+      }
+    },
+    "prospective_nominal_blind": {
+      "total": 36,
+      "observed_complete": 10,
+      "paired": 8,
+      "observed_negative": 0,
+      "observed_positive": 8,
+      "rank": 0.3333333333333334,
+      "rank_p": 0.4197530864197532,
+      "median_absolute_log10_error": 0.4558173851541907,
+      "p90_absolute_log10_error": 0.9257433149222266,
+      "sign_agreement": 1.0,
+      "gates": null,
+      "verdict": "DESCRIPTIVE SUBSET",
+      "dip_secondary": {
+        "n": 8,
+        "rank": null,
+        "p": null,
+        "median_absolute_log10_error": 0.0
+      },
+      "fold_pressure_secondary": {
+        "n": 0,
+        "median_absolute": null,
+        "maximum_absolute": null,
+        "within5": 0
+      }
+    },
+    "prospective_time_sealed": {
+      "total": 26,
+      "observed_complete": 8,
+      "paired": 6,
+      "observed_negative": 0,
+      "observed_positive": 6,
+      "rank": -0.028571428571428574,
+      "rank_p": 0.9571545189504373,
+      "median_absolute_log10_error": 0.5389865168475919,
+      "p90_absolute_log10_error": 1.0864247248840289,
+      "sign_agreement": 1.0,
+      "gates": null,
+      "verdict": "DESCRIPTIVE SUBSET",
+      "dip_secondary": {
+        "n": 6,
+        "rank": null,
+        "p": null,
+        "median_absolute_log10_error": 0.0
+      },
+      "fold_pressure_secondary": {
+        "n": 0,
+        "median_absolute": null,
+        "maximum_absolute": null,
+        "within5": 0
+      }
+    }
+  }
+}

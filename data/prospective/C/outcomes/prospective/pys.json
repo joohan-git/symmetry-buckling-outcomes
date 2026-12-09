@@ -1,0 +1,33 @@
+{
+  "name": "pys",
+  "group": "prospective",
+  "source": "c1_paths\\pys.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0016755454801765102,
+    "minimum_bound": null,
+    "minimum_index": 770,
+    "minimum_neighborhood": [{
+        "rho": 1.236410601813282,
+        "amplitude": 183.52242122340266,
+        "stiffness": 0.0016755456202988761
+      }, {
+        "rho": 1.2367605162123938,
+        "amplitude": 183.77091589531975,
+        "stiffness": 0.0016755454801765102
+      }, {
+        "rho": 1.2371105336785382,
+        "amplitude": 184.01940976231202,
+        "stiffness": 0.001675545633360742
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0003696246273379167,
+    "endpoint_refined": false,
+    "used_rows": 947,
+    "total_rows": 947
+  }
+}

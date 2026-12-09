@@ -1,0 +1,29 @@
+{
+  "name": "dag",
+  "group": "historical",
+  "source": "c4_diagnostics\\dag.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0010586771675514123,
+    "minimum_bound": null,
+    "minimum_index": 1255,
+    "minimum_neighborhood": [{
+        "rho": 1.2998004801430398,
+        "amplitude": 304.5664532185049,
+        "stiffness": 0.0010587111008801301
+      }, {
+        "rho": 1.300000000000002,
+        "amplitude": 304.7847450251491,
+        "stiffness": 0.0010586771675514123
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00022819742715829427,
+    "endpoint_refined": true,
+    "used_rows": 1256,
+    "total_rows": 1256
+  }
+}

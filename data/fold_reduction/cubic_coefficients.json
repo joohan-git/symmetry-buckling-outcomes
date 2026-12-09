@@ -1,0 +1,19 @@
+{
+  "cubic_signs": {
+    "fold": {
+      "n": 26,
+      "negative": 25,
+      "positive": 1
+    },
+    "sector_change": {
+      "n": 21,
+      "negative": 6,
+      "positive": 15
+    },
+    "passage": {
+      "n": 25,
+      "negative": 5,
+      "positive": 20
+    }
+  }
+}

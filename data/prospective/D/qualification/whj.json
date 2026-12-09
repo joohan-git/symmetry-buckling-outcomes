@@ -1,0 +1,22 @@
+{
+  "name": "whj",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:52.047638+00:00",
+  "n": 963,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "f2ead3150d3477c1b280c1f63e5928215c799dda43e62a8434c27986c92aae8f",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 8.037808497065099e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 4.899676617770918e-16,
+    "spectrum_defect": 5.218048215738236e-15,
+    "order": 16,
+    "dim_inv": 61,
+    "dim_non": 902
+  },
+  "cpu": 0.640625,
+  "end_utc": "2026-12-08T06:05:52.705630+00:00"
+}

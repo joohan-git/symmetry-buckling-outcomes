@@ -1,0 +1,27 @@
+{
+  "D_secondary": {
+    "confusion": [[2, 0, 0, 6], [0, 13, 0, 10], [0, 0, 0, 1]],
+    "paired": 14,
+    "dip_zero_pairs": 11,
+    "dip_p90": 0.08135832680461641,
+    "nonzero_dips": [{
+        "name": "whj",
+        "predicted": 0.0066426102761726336,
+        "observed": 0.008408701436788957,
+        "relative_error": -0.2100313792673727,
+        "fold_error_percent": 0.00031060637637470023
+      }, {
+        "name": "sbr",
+        "predicted": 0.0020885492122607596,
+        "observed": 0.012598369069310555,
+        "relative_error": -0.8342206677094073,
+        "fold_error_percent": 0.005702758458747681
+      }, {
+        "name": "wgx",
+        "predicted": 0.002645233067505637,
+        "observed": 0.0028493643981670758,
+        "relative_error": -0.07164100554943109,
+        "fold_error_percent": 1.3145240473910746e-05
+      }]
+  }
+}

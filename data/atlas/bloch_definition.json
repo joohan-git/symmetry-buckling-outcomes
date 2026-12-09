@@ -1,0 +1,9 @@
+{
+  "atlas_Bloch_label": {
+    "source": "data/atlas/labels.csv",
+    "n": 385,
+    "classes": {
+      "micro": 385
+    }
+  }
+}

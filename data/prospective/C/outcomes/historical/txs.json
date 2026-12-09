@@ -1,0 +1,29 @@
+{
+  "name": "txs",
+  "group": "historical",
+  "source": "c4_diagnostics\\txs.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.00329742783921544,
+    "minimum_bound": null,
+    "minimum_index": 428,
+    "minimum_neighborhood": [{
+        "rho": 1.2994269439233008,
+        "amplitude": 98.79042940163042,
+        "stiffness": 0.0032979853112905613
+      }, {
+        "rho": 1.2999999999999992,
+        "amplitude": 99.00120234785246,
+        "stiffness": 0.00329742783921544
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0006770332668073475,
+    "endpoint_refined": true,
+    "used_rows": 429,
+    "total_rows": 429
+  }
+}

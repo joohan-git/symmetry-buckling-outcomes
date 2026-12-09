@@ -1,0 +1,22 @@
+{
+  "name": "zbx",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:27.112823+00:00",
+  "n": 1587,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "632ecbbadeedd95aa67f935bbf6b70f6aa6c61ae50c12a4efb1a7bd591424620",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0000000000000002,
+  "p_gamma": 2.819700651358179e-07,
+  "symmetry": {
+    "projector_idempotence": 1.3485611446189047e-17,
+    "K0_invariance": 4.67220081648072e-16,
+    "spectrum_defect": 1.0658141036401503e-14,
+    "order": 8,
+    "dim_inv": 200,
+    "dim_non": 1387
+  },
+  "cpu": 2.015625,
+  "end_utc": "2026-12-08T06:06:29.127055+00:00"
+}

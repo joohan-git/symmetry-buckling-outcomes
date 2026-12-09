@@ -1,0 +1,29 @@
+{
+  "name": "jjt",
+  "group": "historical",
+  "source": "c4_diagnostics\\jjt.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.000973485498555501,
+    "minimum_bound": null,
+    "minimum_index": 1075,
+    "minimum_neighborhood": [{
+        "rho": 1.2998401627950078,
+        "amplitude": 259.03779829211584,
+        "stiffness": 0.0009736028773312305
+      }, {
+        "rho": 1.3,
+        "amplitude": 259.2083802904329,
+        "stiffness": 0.000973485498555501
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0002315993456143417,
+    "endpoint_refined": true,
+    "used_rows": 1076,
+    "total_rows": 1076
+  }
+}

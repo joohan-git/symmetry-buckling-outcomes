@@ -1,0 +1,302 @@
+{
+  "orig": {
+    "PD": {
+      "n": 72,
+      "nloss": 47,
+      "sec": 26,
+      "secL": 26,
+      "load2": 27,
+      "nload": 47,
+      "both2": 22,
+      "both2L": 22,
+      "amp_sec": 34,
+      "med": 0.015791224447831986
+    },
+    "other": {
+      "n": 39,
+      "nloss": 36,
+      "sec": 35,
+      "secL": 35,
+      "load2": 32,
+      "nload": 36,
+      "both2": 32,
+      "both2L": 32,
+      "amp_sec": 35,
+      "med": 0.0004078494086396378
+    },
+    "p_sec": 2.713791554104338e-08,
+    "p_secL": 8.882323088191889e-06,
+    "p_load2": 0.0028947665937976005,
+    "p_both2": 3.1095453814978884e-07
+  },
+  "corr": {
+    "PD": {
+      "n": 72,
+      "nloss": 47,
+      "sec": 26,
+      "secL": 26,
+      "load2": 27,
+      "nload": 47,
+      "both2": 22,
+      "both2L": 22,
+      "amp_sec": 34,
+      "med": 0.015791224447831986
+    },
+    "other": {
+      "n": 39,
+      "nloss": 36,
+      "sec": 36,
+      "secL": 36,
+      "load2": 35,
+      "nload": 36,
+      "both2": 35,
+      "both2L": 35,
+      "amp_sec": 36,
+      "med": 0.00028338579281622645
+    },
+    "p_sec": 5.282351148135056e-09,
+    "p_secL": 9.044503025273495e-07,
+    "p_load2": 2.1222879371280378e-05,
+    "p_both2": 8.740237144377013e-10
+  },
+  "orig_posthoc_atlas": {
+    "inv": {
+      "n": 74,
+      "nloss": 47,
+      "sec": 26,
+      "secL": 26,
+      "load2": 27,
+      "nload": 47,
+      "both2": 22,
+      "both2L": 22,
+      "amp_sec": 34,
+      "med": 0.015791224447831986
+    },
+    "non": {
+      "n": 37,
+      "nloss": 36,
+      "sec": 35,
+      "secL": 35,
+      "load2": 32,
+      "nload": 36,
+      "both2": 32,
+      "both2L": 32,
+      "amp_sec": 35,
+      "med": 0.0004078494086396378
+    },
+    "p_sec": 6.8795757096891e-10,
+    "p_secL": 8.882323088191889e-06,
+    "p_load2": 0.0028947665937976005,
+    "inv_names_in_other": ["pyu", "vmn"],
+    "non_in_PD": []
+  },
+  "orig_posthoc_linsector": {
+    "inv": {
+      "n": 73,
+      "nloss": 48,
+      "sec": 26,
+      "secL": 26,
+      "load2": 27,
+      "nload": 48,
+      "both2": 22,
+      "both2L": 22,
+      "amp_sec": 34,
+      "med": 0.0162471527214183
+    },
+    "non": {
+      "n": 38,
+      "nloss": 35,
+      "sec": 35,
+      "secL": 35,
+      "load2": 32,
+      "nload": 35,
+      "both2": 32,
+      "both2L": 32,
+      "amp_sec": 35,
+      "med": 0.00035568532166563305
+    },
+    "p_sec": 4.723474129770494e-09,
+    "p_secL": 4.5060323449811287e-07,
+    "p_load2": 0.000494539929148054
+  },
+  "corr_posthoc_atlas": {
+    "inv": {
+      "n": 74,
+      "nloss": 47,
+      "sec": 26,
+      "secL": 26,
+      "load2": 27,
+      "nload": 47,
+      "both2": 22,
+      "both2L": 22,
+      "amp_sec": 34,
+      "med": 0.015791224447831986
+    },
+    "non": {
+      "n": 37,
+      "nloss": 36,
+      "sec": 36,
+      "secL": 36,
+      "load2": 35,
+      "nload": 36,
+      "both2": 35,
+      "both2L": 35,
+      "amp_sec": 36,
+      "med": 0.00028338579281622645
+    },
+    "p_sec": 3.190652073578726e-11,
+    "p_secL": 9.044503025273495e-07,
+    "p_load2": 2.1222879371280378e-05,
+    "inv_names_in_other": ["pyu", "vmn"],
+    "non_in_PD": []
+  },
+  "corr_posthoc_linsector": {
+    "inv": {
+      "n": 72,
+      "nloss": 47,
+      "sec": 26,
+      "secL": 26,
+      "load2": 27,
+      "nload": 47,
+      "both2": 22,
+      "both2L": 22,
+      "amp_sec": 34,
+      "med": 0.015791224447831986
+    },
+    "non": {
+      "n": 39,
+      "nloss": 36,
+      "sec": 36,
+      "secL": 36,
+      "load2": 35,
+      "nload": 36,
+      "both2": 35,
+      "both2L": 35,
+      "amp_sec": 36,
+      "med": 0.00028338579281622645
+    },
+    "p_sec": 5.282351148135056e-09,
+    "p_secL": 9.044503025273495e-07,
+    "p_load2": 2.1222879371280378e-05
+  },
+  "detail": [{
+      "name": ["baz", "baz"],
+      "truth": ["bloch", "bloch"],
+      "truth_tie": [["bloch"], ["bloch"]],
+      "truth_r": [0.44651094679255426, 0.44651094679255426],
+      "lin": ["bloch", "bloch"],
+      "lin_r": [0.5, 0.4464932638455889],
+      "lin_err": [0.11979337481348784, -3.9602493717927345e-05],
+      "lin_kind_miss": [false, false],
+      "pred": ["bloch", "bloch"],
+      "pred_r": [0.5, 0.4464932638455889],
+      "pred_kind_ok": [true, true]
+    }, {
+      "name": ["cyc", "cyc"],
+      "truth": ["acoustic", "acoustic"],
+      "truth_tie": [["acoustic", "non"], ["acoustic", "non"]],
+      "truth_r": [1.0827351431775518, 1.0827351431775518],
+      "lin": ["inv", "acoustic"],
+      "lin_r": [0.5, 0.22439274655461347],
+      "lin_err": [-0.5382065474178409, -0.7927537976683033],
+      "lin_kind_miss": [true, false],
+      "pred": ["inv", "acoustic"],
+      "pred_r": [0.5, 0.22439274655461347],
+      "pred_kind_ok": [false, true]
+    }, {
+      "name": ["lib", "lib"],
+      "truth": ["bloch", "bloch"],
+      "truth_tie": [["bloch"], ["bloch"]],
+      "truth_r": [0.48415644010577086, 0.48415644010577086],
+      "lin": ["bloch", "bloch"],
+      "lin_r": [0.5, 0.4840360090321239],
+      "lin_err": [0.03272405070304929, -0.0002487441324143802],
+      "lin_kind_miss": [false, false],
+      "pred": ["bloch", "bloch"],
+      "pred_r": [0.5, 0.4840360090321239],
+      "pred_kind_ok": [true, true]
+    }, {
+      "name": ["mgz", "mgz"],
+      "truth": ["none", "none"],
+      "truth_tie": [["none"], ["none"]],
+      "truth_r": [null, null],
+      "lin": ["inv", "inv"],
+      "lin_r": [0.5, 0.17435262424728],
+      "lin_err": [null, null],
+      "lin_kind_miss": [true, true],
+      "pred": ["inv", "inv"],
+      "pred_r": [0.5, 0.17435262424728],
+      "pred_kind_ok": [false, false]
+    }, {
+      "name": ["pyu", "pyu"],
+      "truth": ["none", "none"],
+      "truth_tie": [["none"], ["none"]],
+      "truth_r": [null, null],
+      "lin": ["inv", "inv"],
+      "lin_r": [1.0017306200800917, 1.0017306200800917],
+      "lin_err": [null, null],
+      "lin_kind_miss": [true, true],
+      "pred": ["inv", "inv"],
+      "pred_r": [1.0017306200800917, 1.0017306200800917],
+      "pred_kind_ok": [false, false]
+    }, {
+      "name": ["smh", "smh"],
+      "truth": ["bloch", "bloch"],
+      "truth_tie": [["bloch"], ["bloch"]],
+      "truth_r": [0.445682498323158, 0.445682498323158],
+      "lin": ["bloch", "bloch"],
+      "lin_r": [0.5, 0.44565693815117724],
+      "lin_err": [0.12187488151589299, -5.735062982481498e-05],
+      "lin_kind_miss": [false, false],
+      "pred": ["bloch", "bloch"],
+      "pred_r": [0.5, 0.44565693815117724],
+      "pred_kind_ok": [true, true]
+    }, {
+      "name": ["sqs", "sqs"],
+      "truth": ["bloch", "bloch"],
+      "truth_tie": [["bloch"], ["bloch"]],
+      "truth_r": [0.4955820179810412, 0.4955820179810412],
+      "lin": ["bloch", "bloch"],
+      "lin_r": [0.5, 0.4955071241731083],
+      "lin_err": [0.00891473430968559, -0.00015112293266406063],
+      "lin_kind_miss": [false, false],
+      "pred": ["bloch", "bloch"],
+      "pred_r": [0.46379582934279384, 0.46379582934279384],
+      "pred_kind_ok": [true, true]
+    }, {
+      "name": ["vmn", "vmn"],
+      "truth": ["none", "none"],
+      "truth_tie": [["none"], ["none"]],
+      "truth_r": [null, null],
+      "lin": ["acoustic", "acoustic"],
+      "lin_r": [0.9994181358880435, 0.9994181358880435],
+      "lin_err": [null, null],
+      "lin_kind_miss": [true, true],
+      "pred": ["acoustic", "acoustic"],
+      "pred_r": [0.9994181358880435, 0.9994181358880435],
+      "pred_kind_ok": [false, false]
+    }, {
+      "name": ["zbo", "zbo"],
+      "truth": ["none", "none"],
+      "truth_tie": [["none"], ["none"]],
+      "truth_r": [null, null],
+      "lin": ["acoustic", "acoustic"],
+      "lin_r": [0.9557613047812631, 0.9557613047812631],
+      "lin_err": [null, null],
+      "lin_kind_miss": [true, true],
+      "pred": ["acoustic", "acoustic"],
+      "pred_r": [0.9557613047812631, 0.9557613047812631],
+      "pred_kind_ok": [false, false]
+    }],
+  "atlas_irrep_counts": {
+    "PD": {
+      "invariant": 72,
+      "nontrivial": 0
+    },
+    "other": {
+      "invariant": 2,
+      "nontrivial": 37
+    }
+  },
+  "changed_rows": ["baz", "cyc", "lib", "mgz", "smh", "sqs"]
+}

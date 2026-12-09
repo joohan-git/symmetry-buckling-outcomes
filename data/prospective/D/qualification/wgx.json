@@ -1,0 +1,22 @@
+{
+  "name": "wgx",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:07:10.398457+00:00",
+  "n": 963,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "f7d94965f922fc6e54af6a8fe1459c96239e782379bb61d1ea5024a02b3ac2cc",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 0.9999999999999998,
+  "p_gamma": 4.435426349968969e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 3.6779390033409274e-16,
+    "spectrum_defect": 5.773159728050814e-15,
+    "order": 16,
+    "dim_inv": 62,
+    "dim_non": 901
+  },
+  "cpu": 0.609375,
+  "end_utc": "2026-12-08T06:07:11.026599+00:00"
+}

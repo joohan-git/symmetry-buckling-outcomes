@@ -1,0 +1,33 @@
+{
+  "name": "knc",
+  "group": "historical",
+  "source": "c4_diagnostics\\knc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.007087539154949766,
+    "minimum_bound": null,
+    "minimum_index": 45,
+    "minimum_neighborhood": [{
+        "rho": 0.9890099833946249,
+        "amplitude": 1.9843224165513706,
+        "stiffness": -0.007011731929572003
+      }, {
+        "rho": 0.9873731764877248,
+        "amplitude": 2.2276422894333052,
+        "stiffness": -0.007087539154949766
+      }, {
+        "rho": 0.98584362349312,
+        "amplitude": 2.4733044017090853,
+        "stiffness": -0.007039510713452699
+      }],
+    "fold_rho": 0.9987734266833906,
+    "dip": 0.09035709882348841,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.5834033134941592e-08,
+    "endpoint_refined": true,
+    "used_rows": 715,
+    "total_rows": 715
+  }
+}

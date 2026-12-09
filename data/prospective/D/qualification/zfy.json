@@ -1,0 +1,22 @@
+{
+  "name": "zfy",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:46.706995+00:00",
+  "n": 819,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "d4984eee7691dffe7a1b07cf8018a19056ed59935ec66faae373a9f122c25236",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 4.7018368218915824e-07,
+  "symmetry": {
+    "projector_idempotence": 1.4985937971301075e-16,
+    "K0_invariance": 4.459429539592717e-16,
+    "spectrum_defect": 6.994405055138486e-15,
+    "order": 16,
+    "dim_inv": 53,
+    "dim_non": 766
+  },
+  "cpu": 0.4375,
+  "end_utc": "2026-12-08T06:05:47.138161+00:00"
+}

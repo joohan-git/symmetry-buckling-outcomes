@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-07T16:08:04.429682+00:00",
+  "protocol_sha256": "[internal checksum omitted]",
+  "old_prediction_seal": "[internal checksum omitted]",
+  "cases": [{
+      "name": "tfv",
+      "historical_class": "fold",
+      "C2_prediction": "fold",
+      "C2_correct": true,
+      "n": 219,
+      "prospective": false
+    }, {
+      "name": "nia",
+      "historical_class": "sector_change",
+      "C2_prediction": "sector_change",
+      "C2_correct": true,
+      "n": 243,
+      "prospective": false
+    }, {
+      "name": "ceq",
+      "historical_class": "passage",
+      "C2_prediction": "passage",
+      "C2_correct": true,
+      "n": 381,
+      "prospective": false
+    }]
+}

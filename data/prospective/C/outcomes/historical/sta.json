@@ -1,0 +1,33 @@
+{
+  "name": "sta",
+  "group": "historical",
+  "source": "c4_diagnostics\\sta.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0022468660974670268,
+    "minimum_bound": null,
+    "minimum_index": 34,
+    "minimum_neighborhood": [{
+        "rho": 1.0006254018193872,
+        "amplitude": 1.015162312817783,
+        "stiffness": 0.002446777998169331
+      }, {
+        "rho": 1.0014112389211,
+        "amplitude": 1.0305665065440635,
+        "stiffness": 0.0022468660974670268
+      }, {
+        "rho": 1.002131839731945,
+        "amplitude": 1.0569369203418433,
+        "stiffness": 0.002288785450281619
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008041081826928309,
+    "endpoint_refined": true,
+    "used_rows": 408,
+    "total_rows": 408
+  }
+}

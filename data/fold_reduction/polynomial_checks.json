@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-07T16:14:09.960250+00:00",
+  "fold_root": 0.5,
+  "fold_amplitude": 1.0,
+  "quartic_stable_passage": true,
+  "quadratic_root": 0.585786437626905,
+  "passed": true
+}

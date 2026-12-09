@@ -1,0 +1,33 @@
+{
+  "name": "vcs",
+  "group": "prospective",
+  "source": "c1_paths\\vcs.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0009592423711676835,
+    "minimum_bound": null,
+    "minimum_index": 37,
+    "minimum_neighborhood": [{
+        "rho": 1.0010603723631621,
+        "amplitude": 1.1113136686533565,
+        "stiffness": 0.0010430462820465295
+      }, {
+        "rho": 1.0013690245685323,
+        "amplitude": 1.1897003521017795,
+        "stiffness": 0.0009592423711676835
+      }, {
+        "rho": 1.001673247773576,
+        "amplitude": 1.3113739666176432,
+        "stiffness": 0.0009620402715357409
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00037857762617821145,
+    "endpoint_refined": false,
+    "used_rows": 972,
+    "total_rows": 972
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "wfu",
+  "group": "historical",
+  "source": "c4_diagnostics\\wfu.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.001836896367564476,
+    "minimum_bound": null,
+    "minimum_index": 446,
+    "minimum_neighborhood": [{
+        "rho": 1.2816464370527647,
+        "amplitude": 103.03439378665358,
+        "stiffness": 0.001836896477127178
+      }, {
+        "rho": 1.2822771259351702,
+        "amplitude": 103.28262310189812,
+        "stiffness": 0.001836896367564476
+      }, {
+        "rho": 1.282907908997368,
+        "amplitude": 103.53084794033491,
+        "stiffness": 0.0018368976204823436
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0006336706290448468,
+    "endpoint_refined": true,
+    "used_rows": 476,
+    "total_rows": 476
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "deformation": {
+    "source": "data/passage_deformation/endpoints.csv",
+    "complete": 23,
+    "statistics": {
+      "J": {
+        "minimum": 0.3106365827753498,
+        "median": 0.7603795807228051,
+        "maximum": 0.8744939070432692
+      },
+      "max_homogeneous_Kelvin_component": {
+        "minimum": 0.1189300720134257,
+        "median": 0.30916219917023613,
+        "maximum": 0.6972888207565283
+      },
+      "amplitude_over_same_load_linear": {
+        "minimum": 46.78325607510336,
+        "median": 198.90965713640773,
+        "maximum": 547.2551009890349
+      }
+    },
+    "censored_endpoints": [{
+        "name": "yyz",
+        "rho": "1.2450749707945352",
+        "J": "0.299456193805434",
+        "max_homogeneous_Kelvin_component": "0.7501690909689026"
+      }, {
+        "name": "zbo",
+        "rho": "1.2950059317338178",
+        "J": "0.7224550963621007",
+        "max_homogeneous_Kelvin_component": "0.3993998779866865"
+      }]
+  }
+}

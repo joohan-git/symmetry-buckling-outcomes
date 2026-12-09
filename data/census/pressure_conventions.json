@@ -1,0 +1,28 @@
+{
+  "LIN": {
+    "first_class_correct": 23,
+    "tie_overlap_events": 25,
+    "extra_tie_matches": ["wku", "ecu"]
+  },
+  "LIN_C1": {
+    "first_class_correct": 24,
+    "tie_overlap_events": 24,
+    "extra_tie_matches": []
+  },
+  "pencil": {
+    "first_class_correct": 23,
+    "tie_overlap_events": 25,
+    "extra_tie_matches": ["wku", "vni"]
+  },
+  "tfv_geometry": {
+    "graph_hash_matches_prediction": true,
+    "coordinates": 219,
+    "rho": 0.9980951406622288,
+    "snapshot_sha256": "[internal checksum omitted]"
+  },
+  "ceq_endpoint": {
+    "rho": 1.300209881406447,
+    "invariant_stiffness": 0.0014668013369551368,
+    "source": "data/fold_reduction/diagnostics/ceq.json"
+  }
+}

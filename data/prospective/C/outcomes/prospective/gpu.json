@@ -1,0 +1,29 @@
+{
+  "name": "gpu",
+  "group": "prospective",
+  "source": "c1_paths\\gpu.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.8728343615163991,
+    "minimum_bound": "<=",
+    "minimum_index": 30,
+    "minimum_neighborhood": [{
+        "rho": 0.9913457411966734,
+        "amplitude": 0.9901726729419764,
+        "stiffness": 0.8741026353214263
+      }, {
+        "rho": 1.0013458006413865,
+        "amplitude": 1.0001489697816495,
+        "stiffness": 0.8728343615163991
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 31,
+    "total_rows": 31
+  }
+}

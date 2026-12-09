@@ -1,0 +1,485 @@
+{
+  "utc": "2026-12-08T10:03:42.036582+00:00",
+  "protocol_sha256": "[internal checksum omitted]",
+  "draw_sha256": "[internal checksum omitted]",
+  "implementation_sha256": "[internal checksum omitted]",
+  "files": [{
+      "file": "c5_predictions/yfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/yfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/yfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/yfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/ssh.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/ssh.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/ssh.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/ssh.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/xfc.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/xfc.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/xfc.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/xfc.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/eps.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/eps.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/eps.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/eps.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/ncl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/ncl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/ncl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/ncl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/dnb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/dnb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/dnb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/dnb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/phl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/phl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/phl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/phl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/epr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/epr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/epr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/epr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/cez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/cez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/cez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/cez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/nod.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/nod.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/nod.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/nod.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/uny.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/uny.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/uny.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/uny.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/ttk.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/ttk.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/ttk.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/ttk.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/zfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/zfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/zfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/zfy.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/gao.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/gao.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/gao.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/gao.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/stw.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/stw.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/stw.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/stw.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/dfv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/dfv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/dfv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/dfv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/whj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/whj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/whj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/whj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/rea.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/rea.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/rea.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/rea.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/vcl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/vcl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/vcl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/vcl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/aht.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/aht.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/aht.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/aht.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/lyq.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/lyq.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/lyq.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/lyq.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/nca.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/nca.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/nca.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/sbr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/sbr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/sbr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/sbr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/wiu.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/wiu.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/wiu.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/wiu.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/bpi.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/bpi.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/bpi.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/bpi.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/ffj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/ffj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/ffj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/ffj.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/whv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/whv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/whv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/whv.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/whr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/whr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/whr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/whr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/zbx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/zbx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/zbx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/zbx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/wib.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/wib.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/wib.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/wib.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/kez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/kez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/kez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/kez.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/svp.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/svp.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/svp.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/svp.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/whx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/whx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/whx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/whx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/ocl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/ocl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/ocl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/ocl.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/cbo.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/cbo.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/cbo.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/cbo.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/flr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/flr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/flr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/flr.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/wgx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/wgx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/wgx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/wgx.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/bcb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/bcb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/bcb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/bcb.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/wmf.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/wmf.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/wmf.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/wmf.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_predictions/eed.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_graphs/eed.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_qualification/eed.json",
+      "sha256": "[internal checksum omitted]"
+    }, {
+      "file": "c5_reference/eed.json",
+      "sha256": "[internal checksum omitted]"
+    }],
+  "no_C5_truth_started": true
+}

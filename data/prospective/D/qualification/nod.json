@@ -1,0 +1,22 @@
+{
+  "name": "nod",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:46.938032+00:00",
+  "n": 531,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "46ffe846736215dd58450d8de27d25bf4f945bcd3dadff9c55a2e26fa8320039",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 6.312757335170794e-25,
+  "p_gamma": 3.2651322620266864e-08,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 4.218280017150775e-17,
+    "spectrum_defect": 6.509287941474473e-15,
+    "order": 16,
+    "dim_inv": 30,
+    "dim_non": 501
+  },
+  "cpu": 0.1875,
+  "end_utc": "2026-12-08T06:04:47.143657+00:00"
+}

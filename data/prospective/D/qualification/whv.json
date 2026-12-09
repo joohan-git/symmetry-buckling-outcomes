@@ -1,0 +1,22 @@
+{
+  "name": "whv",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:21.900880+00:00",
+  "n": 963,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "b69c2ff32cbd358b082ee496b7ebc3c078183a7bcab93d08aa2a52daa3e6a4f3",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 7.473491446473004e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 1.0925344434492506e-16,
+    "spectrum_defect": 5.773159728050814e-15,
+    "order": 16,
+    "dim_inv": 62,
+    "dim_non": 901
+  },
+  "cpu": 0.609375,
+  "end_utc": "2026-12-08T06:06:22.527522+00:00"
+}

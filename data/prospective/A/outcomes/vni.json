@@ -1,0 +1,38 @@
+{
+  "name": "vni",
+  "start_utc": "2026-12-07T15:18:09.735391+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 54.53125,
+  "truth": {
+    "first_type": "acoustic",
+    "first_class": "acoustic",
+    "first_r": 1.1208531394974615,
+    "tie_classes": ["acoustic", "non"],
+    "events": [["acoustic", 1.1208531394974615, 81.41414780664148], ["non", 1.1208531402335815, 81.41414826603037]],
+    "source": "recomputed",
+    "status": "stopped_after_first_loss",
+    "p_ref": 8.276140999062488e-07,
+    "cpu": 375.765625,
+    "reached_r": 1.1230795755246326,
+    "lin_bloch_first": 1.0062076301762894
+  },
+  "target": true,
+  "cpu": 430.40625,
+  "wall": 437.6971549000009,
+  "end_utc": "2026-12-07T15:25:27.431615+00:00",
+  "memory": {
+    "rss": 211337216,
+    "vms": 260595712,
+    "num_page_faults": 400596483,
+    "peak_wset": 389685248,
+    "wset": 211337216,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 46776,
+    "nonpaged_pool": 44736,
+    "pagefile": 260595712,
+    "peak_pagefile": 407732224,
+    "private": 260595712
+  }
+}

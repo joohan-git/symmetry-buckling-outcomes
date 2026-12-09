@@ -1,0 +1,38 @@
+{
+  "name": "tcg",
+  "start_utc": "2026-12-07T16:38:11.136274+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 25.796875,
+  "truth": {
+    "first_type": "fold",
+    "first_class": "inv",
+    "first_r": 0.9975662460162418,
+    "tie_classes": ["inv"],
+    "events": [["fold", 0.9975662460162418, 1.2079581493915703], ["inv", 0.9975662460162388, 1.2079581494427376]],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 2.2620006031940462e-06,
+    "cpu": 343.4375,
+    "reached_r": 1.300348312892418,
+    "lin_bloch_first": 1.6113778758078308
+  },
+  "target": true,
+  "cpu": 369.421875,
+  "wall": 375.9993374000187,
+  "end_utc": "2026-12-07T16:44:27.139727+00:00",
+  "memory": {
+    "rss": 186777600,
+    "vms": 232128512,
+    "num_page_faults": 925190114,
+    "peak_wset": 389685248,
+    "wset": 186777600,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 44464,
+    "pagefile": 232128512,
+    "peak_pagefile": 407732224,
+    "private": 232128512
+  }
+}

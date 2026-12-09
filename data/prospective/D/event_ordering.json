@@ -1,0 +1,66 @@
+{
+  "sbr": {
+    "source": "data/prospective/D/outcomes/sbr.json",
+    "events": [{
+        "type": "inv",
+        "r": 0.9908621339632193,
+        "amp": 3.2155409897325855
+      }, {
+        "type": "fold",
+        "r": 0.9908621339632233,
+        "amp": 3.215540989359166
+      }],
+    "classification": {
+      "name": "sbr",
+      "irrep": "fold",
+      "prediction": "fold",
+      "observed": "fold"
+    }
+  },
+  "whj": {
+    "source": "data/prospective/D/outcomes/whj.json",
+    "events": [{
+        "type": "k:0.000131256,-0.258011,0.516252",
+        "r": 0.8775432264664399,
+        "amp": 0.8771893216875081
+      }, {
+        "type": "k:0.000131256,0.258011,0.516252",
+        "r": 0.8775432264666346,
+        "amp": 0.877189321687701
+      }, {
+        "type": "k:0.5,0.5,0",
+        "r": 0.9025848855671158,
+        "amp": 0.902586151339615
+      }, {
+        "type": "inv",
+        "r": 0.9903163823854257,
+        "amp": 1.3395752429206613
+      }, {
+        "type": "fold",
+        "r": 0.9903163823854252,
+        "amp": 1.3395752429020522
+      }],
+    "classification": {
+      "name": "whj",
+      "irrep": "fold",
+      "prediction": "sector_change",
+      "observed": "sector_change"
+    }
+  },
+  "D_confusion": [[2, 0, 0, 6], [0, 13, 0, 10], [0, 0, 0, 1]],
+  "D_accuracy": {
+    "prediction": {
+      "correct": 15,
+      "n": 32
+    },
+    "irrep": {
+      "correct": 27,
+      "n": 32
+    },
+    "always_change": {
+      "correct": 23,
+      "n": 32
+    }
+  },
+  "Table_S31_and_Eq_S3": "Consistent with the fixed confusion matrix and individual classification rows; sbr first fold, whj sector change before later fold."
+}

@@ -1,0 +1,33 @@
+{
+  "name": "rna",
+  "group": "prospective",
+  "source": "c1_paths\\rna.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "timeout",
+    "minimum": 0.00022056311384941542,
+    "minimum_bound": "<=",
+    "minimum_index": 862,
+    "minimum_neighborhood": [{
+        "rho": 1.0280918635895877,
+        "amplitude": 208.72275799967338,
+        "stiffness": 0.00022056311532496874
+      }, {
+        "rho": 1.028131934919823,
+        "amplitude": 208.97233596276715,
+        "stiffness": 0.00022056311384941542
+      }, {
+        "rho": 1.0281720071395934,
+        "amplitude": 209.2219143956821,
+        "stiffness": 0.0002205631434923509
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 2057,
+    "total_rows": 2057
+  }
+}

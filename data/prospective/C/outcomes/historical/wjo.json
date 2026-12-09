@@ -1,0 +1,29 @@
+{
+  "name": "wjo",
+  "group": "historical",
+  "source": "c4_diagnostics\\wjo.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0011233084002405039,
+    "minimum_bound": null,
+    "minimum_index": 747,
+    "minimum_neighborhood": [{
+        "rho": 1.299787132906637,
+        "amplitude": 178.6707543894484,
+        "stiffness": 0.0011233411062516944
+      }, {
+        "rho": 1.2999999999999996,
+        "amplitude": 178.80818799906,
+        "stiffness": 0.0011233084002405039
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00038664735196869415,
+    "endpoint_refined": true,
+    "used_rows": 748,
+    "total_rows": 748
+  }
+}

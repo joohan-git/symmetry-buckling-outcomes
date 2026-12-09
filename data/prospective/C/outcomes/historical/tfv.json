@@ -1,0 +1,33 @@
+{
+  "name": "tfv",
+  "group": "historical",
+  "source": "c4_diagnostics\\tfv.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0030574985301855184,
+    "minimum_bound": null,
+    "minimum_index": 42,
+    "minimum_neighborhood": [{
+        "rho": 0.9945576283918969,
+        "amplitude": 2.0191722663395666,
+        "stiffness": -0.0030357685438948956
+      }, {
+        "rho": 0.9938269463589018,
+        "amplitude": 2.2630787993305455,
+        "stiffness": -0.0030574985301855184
+      }, {
+        "rho": 0.9931422139503263,
+        "amplitude": 2.5088727390736265,
+        "stiffness": -0.0030239040873802064
+      }],
+    "fold_rho": 0.9980951406622748,
+    "dip": 0.027625676573425406,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 5.773251021690129e-08,
+    "endpoint_refined": true,
+    "used_rows": 264,
+    "total_rows": 264
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "gwg",
+  "start_utc": "2026-12-07T16:13:09.243308+00:00",
+  "status": "censored",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 6.265625,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "step_cap",
+    "p_ref": 3.73851450930741e-08,
+    "cpu": 418.46875,
+    "reached_r": 1.1820255972044638,
+    "lin_bloch_first": 1.2066593023121395
+  },
+  "target": null,
+  "cpu": 425.5,
+  "wall": 432.1791176000261,
+  "end_utc": "2026-12-07T16:20:21.422070+00:00",
+  "memory": {
+    "rss": 173449216,
+    "vms": 221052928,
+    "num_page_faults": 763102123,
+    "peak_wset": 389685248,
+    "wset": 173449216,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 43104,
+    "pagefile": 221052928,
+    "peak_pagefile": 407732224,
+    "private": 221052928
+  }
+}

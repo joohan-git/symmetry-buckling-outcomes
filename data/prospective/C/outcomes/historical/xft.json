@@ -1,0 +1,33 @@
+{
+  "name": "xft",
+  "group": "historical",
+  "source": "c4_diagnostics\\xft.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.008362865937674543,
+    "minimum_bound": null,
+    "minimum_index": 40,
+    "minimum_neighborhood": [{
+        "rho": 0.9825134087861002,
+        "amplitude": 2.1824445886501627,
+        "stiffness": -0.008222135922548262
+      }, {
+        "rho": 0.9806688449395748,
+        "amplitude": 2.429672962961104,
+        "stiffness": -0.008362865937674543
+      }, {
+        "rho": 0.9789093522296008,
+        "amplitude": 2.6778366518155337,
+        "stiffness": -0.008357759212466672
+      }],
+    "fold_rho": 0.99075743153451,
+    "dip": 0.14300848177947523,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 1.6162314486756202e-08,
+    "endpoint_refined": true,
+    "used_rows": 996,
+    "total_rows": 996
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "ooc",
+  "group": "historical",
+  "source": "c4_diagnostics\\ooc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0010324818811931155,
+    "minimum_bound": null,
+    "minimum_index": 40,
+    "minimum_neighborhood": [{
+        "rho": 0.9907376450085057,
+        "amplitude": 2.599788332440105,
+        "stiffness": -0.0010291910647783735
+      }, {
+        "rho": 0.9904923504681175,
+        "amplitude": 2.8419109448823767,
+        "stiffness": -0.0010324818811931155
+      }, {
+        "rho": 0.9902574256461537,
+        "amplitude": 3.084396889755629,
+        "stiffness": -0.000999698839689821
+      }],
+    "fold_rho": 0.991417190895531,
+    "dip": 0.0028273402942547987,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 1.5693203844202586e-06,
+    "endpoint_refined": true,
+    "used_rows": 59,
+    "total_rows": 59
+  }
+}

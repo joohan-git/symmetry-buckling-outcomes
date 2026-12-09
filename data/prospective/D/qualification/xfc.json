@@ -1,0 +1,22 @@
+{
+  "name": "xfc",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:53.956262+00:00",
+  "n": 1107,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "9eaa0ebdabcd0c71078eda87fe6c53a26278cef94719ddabed9f4040e84f6949",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 5.496004481841644e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 2.8879312430327547e-16,
+    "spectrum_defect": 7.327471962526033e-15,
+    "order": 32,
+    "dim_inv": 35,
+    "dim_non": 1072
+  },
+  "cpu": 1.03125,
+  "end_utc": "2026-12-08T06:04:54.981039+00:00"
+}

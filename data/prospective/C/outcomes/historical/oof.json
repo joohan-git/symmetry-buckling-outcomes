@@ -1,0 +1,33 @@
+{
+  "name": "oof",
+  "group": "historical",
+  "source": "c4_diagnostics\\oof.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.002011512538750602,
+    "minimum_bound": null,
+    "minimum_index": 40,
+    "minimum_neighborhood": [{
+        "rho": 0.9955741775156118,
+        "amplitude": 1.8395853583845636,
+        "stiffness": -0.0020089051688365243
+      }, {
+        "rho": 0.9950401495429931,
+        "amplitude": 2.0766111961000084,
+        "stiffness": -0.002011512538750602
+      }, {
+        "rho": 0.9945528004542203,
+        "amplitude": 2.31711897249307,
+        "stiffness": -0.00193434656119774
+      }],
+    "fold_rho": 0.9971136486314468,
+    "dip": 0.006070504662168297,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 1.6195611515223973e-06,
+    "endpoint_refined": true,
+    "used_rows": 64,
+    "total_rows": 64
+  }
+}

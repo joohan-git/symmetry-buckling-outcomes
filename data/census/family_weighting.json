@@ -1,0 +1,64 @@
+{
+  "families": [["sta", "stb", "stc", "std", "ste"], ["vcv", "vcx", "vcy"], ["wfs", "wfu", "wfy"], ["knc", "sqc"]],
+  "family_weighted": {
+    "PD": {
+      "weight": 63.0,
+      "outcomes": {
+        "fold": 24.333333333333332,
+        "sector_change": 15.666666666666666,
+        "passage": 23.0
+      },
+      "frequencies": {
+        "fold": 0.3862433862433862,
+        "sector_change": 0.24867724867724866,
+        "passage": 0.36507936507936506
+      },
+      "accuracy": {
+        "C2": 0.6402116402116402,
+        "irrep": 0.3862433862433862,
+        "LIN": 0.3862433862433862,
+        "pencil": 0.3862433862433862
+      }
+    },
+    "all": {
+      "weight": 102.0,
+      "outcomes": {
+        "fold": 24.333333333333332,
+        "sector_change": 51.66666666666667,
+        "passage": 26.0
+      },
+      "frequencies": {
+        "fold": 0.23856209150326796,
+        "sector_change": 0.5065359477124184,
+        "passage": 0.2549019607843137
+      },
+      "accuracy": {
+        "C2": 0.7385620915032679,
+        "irrep": 0.5915032679738562,
+        "LIN": 0.5915032679738562,
+        "pencil": 0.5915032679738562
+      }
+    }
+  },
+  "duplicate_pairs": [["knc", "sqc"], ["sta", "stc"], ["sta", "std"], ["stc", "std"]],
+  "response_components": [["knc", "sqc"], ["sta", "stc", "std"]],
+  "response_collapsed": {
+    "weight": 68.99999999999999,
+    "outcomes": {
+      "fold": 25.0,
+      "sector_change": 19.0,
+      "passage": 25
+    },
+    "frequencies": {
+      "fold": 0.3623188405797102,
+      "sector_change": 0.27536231884057977,
+      "passage": 0.3623188405797102
+    },
+    "accuracy": {
+      "C2": 0.6521739130434784,
+      "irrep": 0.3623188405797102,
+      "LIN": 0.3623188405797102,
+      "pencil": 0.3623188405797102
+    }
+  }
+}

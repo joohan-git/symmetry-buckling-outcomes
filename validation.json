@@ -1,0 +1,5788 @@
+{
+  "forbidden_matches": 0,
+  "originals_unchanged": true,
+  "numerical_replays": "PASS",
+  "exact_json_numeric_tokens": 2389109,
+  "exact_csv_numeric_cells": 5636,
+  "binary_byte_checks": 14,
+  "python_syntax_checks": 75,
+  "display_format_changes": 28,
+  "checks": [
+    {
+      "file": "data/atlas/labels.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 3607
+    },
+    {
+      "file": "data/atlas/labels.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12316
+    },
+    {
+      "file": "data/census/statistics.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 698
+    },
+    {
+      "file": "data/census/evaluation.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 277
+    },
+    {
+      "file": "data/census/populations.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/population_sensitivity.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 316
+    },
+    {
+      "file": "data/census/sector_comparison.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 551
+    },
+    {
+      "file": "data/census/linear_comparison.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 209
+    },
+    {
+      "file": "data/atlas/geometry_comparison.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 132
+    },
+    {
+      "file": "data/prospective/B/sample.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 42
+    },
+    {
+      "file": "data/fold_reduction/pressure_errors.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 82
+    },
+    {
+      "file": "data/fold_reduction/diagnostic_selection.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3
+    },
+    {
+      "file": "data/prospective/B/implementation.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/B/inputs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 151
+    },
+    {
+      "file": "data/fold_reduction/polynomial_checks.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3
+    },
+    {
+      "file": "data/fold_reduction/sector_mechanisms.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 749
+    },
+    {
+      "file": "data/fold_reduction/scores.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1576
+    },
+    {
+      "file": "data/fold_reduction/prediction_timestamps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/B/prediction_timestamps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/B/fixed_at.txt",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/B/protocol.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/C/continuous_pairs.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 503
+    },
+    {
+      "file": "data/prospective/C/inputs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3
+    },
+    {
+      "file": "data/prospective/C/prediction_timestamps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/C/scores.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1863
+    },
+    {
+      "file": "data/prospective/C/protocol.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/continuous_pairs.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 109
+    },
+    {
+      "file": "data/prospective/D/scores.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 673
+    },
+    {
+      "file": "data/prospective/D/protocol.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/completion_sensitivity.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 405
+    },
+    {
+      "file": "data/prospective/A/sample.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 42
+    },
+    {
+      "file": "data/prospective/A/model.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/prospective/AB_scores.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 42607
+    },
+    {
+      "file": "data/prospective/A/protocol.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/AB_scoring_conventions.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/outcomes_opened_at.txt",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/B/timing_and_path_classification.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 100
+    },
+    {
+      "file": "data/census/pressure_conventions.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/passage_deformation/minimum_stiffness.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 75
+    },
+    {
+      "file": "data/atlas/critical_modes/tfv.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/atlas/graphs/tfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 96
+    },
+    {
+      "file": "data/window_sensitivity/frequencies.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 20
+    },
+    {
+      "file": "data/census/cluster_sensitivity.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 211
+    },
+    {
+      "file": "data/passage_deformation/endpoints.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 275
+    },
+    {
+      "file": "data/prospective/A/prediction_order.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/AMP/formula.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/AMP/protocol.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/new_samples/bloch_events.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 13
+    },
+    {
+      "file": "data/prospective/A/geometry_weighting.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/fold_refinement/pressure_shifts.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 208
+    },
+    {
+      "file": "data/passage_refinement/summary.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 44
+    },
+    {
+      "file": "data/passage_refinement/endpoints.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/AMP/performance.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 905
+    },
+    {
+      "file": "data/prospective/D/force_residuals.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 60
+    },
+    {
+      "file": "data/new_samples/D_pool.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2
+    },
+    {
+      "file": "data/prospective/D/qualification.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 141
+    },
+    {
+      "file": "data/fold_reduction/fold_scaling.csv",
+      "check": "exact_csv_numeric_cells",
+      "numeric_tokens": 308
+    },
+    {
+      "file": "data/fold_reduction/critical_states/crit_knc_d8_sym_inv.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/critical_states/crit_sqc_d8_sym_inv.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/response_pair.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 274
+    },
+    {
+      "file": "data/census/4_element/alh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 36
+    },
+    {
+      "file": "data/census/4_element/alj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/census/4_element/apo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/baz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/bbc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/census/4_element/bbl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/census/4_element/bpf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/bpt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/cco.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/census/4_element/ceg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/census/4_element/cep.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 25
+    },
+    {
+      "file": "data/census/4_element/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 22
+    },
+    {
+      "file": "data/census/4_element/ces.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/cml.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/crg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/csm.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 42
+    },
+    {
+      "file": "data/census/4_element/cyc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/dag.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/dmc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/ecp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/census/4_element/ecq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/elb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/census/4_element/epx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/census/4_element/ete.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/census/4_element/fna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/fnr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/census/4_element/fsk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/fso.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/htp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/jhw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 37
+    },
+    {
+      "file": "data/census/4_element/jjt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/jus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 25
+    },
+    {
+      "file": "data/census/4_element/knb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/4_element/knc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/lib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/census/4_element/lil.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/census/4_element/lim.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/lom.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/lvt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 37
+    },
+    {
+      "file": "data/census/4_element/mab.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30
+    },
+    {
+      "file": "data/census/4_element/mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30
+    },
+    {
+      "file": "data/census/4_element/msp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/4_element/ncd.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 36
+    },
+    {
+      "file": "data/census/4_element/nia.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/4_element/nob.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/not.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 25
+    },
+    {
+      "file": "data/census/4_element/ooc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/census/4_element/oof.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/pht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/census/4_element/ptg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/pyu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/scn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 41
+    },
+    {
+      "file": "data/census/4_element/shg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/smb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/census/4_element/smh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/snw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/4_element/snx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/sol.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/sqc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/census/4_element/sqs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/srb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/ssa.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/census/4_element/sse.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 41
+    },
+    {
+      "file": "data/census/4_element/sta.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/4_element/stb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/stc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/std.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/ste.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/4_element/sur.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/census/4_element/sus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 41
+    },
+    {
+      "file": "data/census/4_element/tav.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/tcb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30
+    },
+    {
+      "file": "data/census/4_element/tfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/census/4_element/tfz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/thl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/tpr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/tpt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/4_element/txs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/uoc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 41
+    },
+    {
+      "file": "data/census/4_element/uon.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/utp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/utx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/vcr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 41
+    },
+    {
+      "file": "data/census/4_element/vcv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/vcx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/vcy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/vma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/census/4_element/vml.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/census/4_element/vmn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/vmy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/vnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/vne.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/census/4_element/wfd.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/census/4_element/wff.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/wfs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/census/4_element/wft.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/census/4_element/wfu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 27
+    },
+    {
+      "file": "data/census/4_element/wfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/census/4_element/wha.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/wji.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/wjl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 37
+    },
+    {
+      "file": "data/census/4_element/wjo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/4_element/wjw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 43
+    },
+    {
+      "file": "data/census/4_element/wjz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/wkf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/wlj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/wma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30
+    },
+    {
+      "file": "data/census/4_element/wmk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/wnj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/wys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/census/4_element/wyt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/4_element/xft.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38
+    },
+    {
+      "file": "data/census/4_element/xux.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/yyz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 22
+    },
+    {
+      "file": "data/census/4_element/zbb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/census/4_element/zbc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/zbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/census/4_element/zlg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/census/8_element/apo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/cep.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 17
+    },
+    {
+      "file": "data/census/8_element/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 17
+    },
+    {
+      "file": "data/census/8_element/cml.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/crg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/dmc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/fsk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/fso.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/jjt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/jus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 20
+    },
+    {
+      "file": "data/census/8_element/knb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 17
+    },
+    {
+      "file": "data/census/8_element/lil.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 20
+    },
+    {
+      "file": "data/census/8_element/mab.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/not.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 20
+    },
+    {
+      "file": "data/census/8_element/snx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/8_element/sur.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 25
+    },
+    {
+      "file": "data/census/8_element/thl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/txs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/census/8_element/vma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 20
+    },
+    {
+      "file": "data/census/8_element/vnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/wfs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/8_element/wfu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 20
+    },
+    {
+      "file": "data/census/8_element/wfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/wha.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/8_element/wjo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/wkf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/census/8_element/yyz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 17
+    },
+    {
+      "file": "data/census/8_element/zbb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/census/8_element/zbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23
+    },
+    {
+      "file": "data/atlas/graphs/ecp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 180
+    },
+    {
+      "file": "data/atlas/graphs/fna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 240
+    },
+    {
+      "file": "data/atlas/graphs/mab.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 56
+    },
+    {
+      "file": "data/atlas/graphs/knc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 252
+    },
+    {
+      "file": "data/atlas/graphs/sqc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 252
+    },
+    {
+      "file": "data/atlas/graphs/sta.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 144
+    },
+    {
+      "file": "data/atlas/graphs/stc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 276
+    },
+    {
+      "file": "data/atlas/graphs/std.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 188
+    },
+    {
+      "file": "data/census/pencil_comparison/baz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 45
+    },
+    {
+      "file": "data/census/pencil_comparison/cyc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 47
+    },
+    {
+      "file": "data/census/pencil_comparison/lib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 45
+    },
+    {
+      "file": "data/census/pencil_comparison/mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 47
+    },
+    {
+      "file": "data/census/pencil_comparison/smh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 45
+    },
+    {
+      "file": "data/census/pencil_comparison/sqs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 45
+    },
+    {
+      "file": "data/census/linear_roots/lin_baz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/census/linear_roots/lin_cyc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 21
+    },
+    {
+      "file": "data/census/linear_roots/lin_lib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/census/linear_roots/lin_mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 21
+    },
+    {
+      "file": "data/census/linear_roots/lin_smh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/census/linear_roots/lin_sqs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/alh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 652
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/alj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 612
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/apo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 521
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/baz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 553
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/bbc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 585
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/bbl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 603
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/bpf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 437
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/bpt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 581
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/cco.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 447
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ceg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 425
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/cep.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 499
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 495
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ces.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 422
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/cml.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 523
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/crg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 526
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/csm.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 584
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/cyc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 576
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/dag.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 522
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/dmc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 527
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ecp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 444
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ecq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 563
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/elb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 582
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/epx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 590
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ete.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 609
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/fna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/fnr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 559
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/fsk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 569
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/fso.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/htp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 452
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/jhw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 451
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/jjt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 525
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/jus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 511
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/knb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 518
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/knc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 461
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/lib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 580
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/lil.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 510
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/lim.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 452
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/lom.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 460
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/lvt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 448
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/mab.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 522
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 801
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/msp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 527
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ncd.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 447
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/nia.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 526
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/nob.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 452
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/not.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 508
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ooc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 443
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/oof.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 469
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/pht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 471
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ptg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 583
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/pyu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 604
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/scn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 589
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/shg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 611
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/smb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 426
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/smh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 553
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/snw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 540
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/snx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 535
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/sqc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 428
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/sqs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 569
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/srb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 575
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ssa.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 425
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/sse.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 586
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/sta.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 526
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/stb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 498
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/stc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 526
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/std.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 498
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/ste.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 523
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/sur.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 516
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/sus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 580
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/tav.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 463
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/tfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 437
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/tfz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 556
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/thl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 525
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/tpr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 556
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/tpt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 508
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/txs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 509
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/uoc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 586
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/uon.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 496
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/utx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 575
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vcr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 605
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vcv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 516
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vcx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 458
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vcy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 525
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vml.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 512
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vmn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 534
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vmy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 516
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/vne.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 516
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wfs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 516
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wfu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 503
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 516
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wha.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 526
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wji.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 572
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wjl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 447
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wjo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 524
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wjw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 643
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wjz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 570
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wkf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 462
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wlj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 546
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 495
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wmk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 526
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wnj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 555
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 414
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/wyt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 525
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/xft.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 456
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/xux.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 437
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/yyz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 499
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/zbb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 540
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/zbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 539
+    },
+    {
+      "file": "data/fold_reduction/reference_predictions/zlg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 567
+    },
+    {
+      "file": "data/prospective/B/predictions/bpq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 523
+    },
+    {
+      "file": "data/prospective/B/predictions/bsn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 598
+    },
+    {
+      "file": "data/prospective/B/predictions/cai.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 623
+    },
+    {
+      "file": "data/prospective/B/predictions/ecu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/prospective/B/predictions/eld.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/prospective/B/predictions/feb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 509
+    },
+    {
+      "file": "data/prospective/B/predictions/fsb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 608
+    },
+    {
+      "file": "data/prospective/B/predictions/gpu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 592
+    },
+    {
+      "file": "data/prospective/B/predictions/gwg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 523
+    },
+    {
+      "file": "data/prospective/B/predictions/hex.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 586
+    },
+    {
+      "file": "data/prospective/B/predictions/hxc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 619
+    },
+    {
+      "file": "data/prospective/B/predictions/loh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 512
+    },
+    {
+      "file": "data/prospective/B/predictions/ncj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 513
+    },
+    {
+      "file": "data/prospective/B/predictions/nkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 580
+    },
+    {
+      "file": "data/prospective/B/predictions/pyr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 530
+    },
+    {
+      "file": "data/prospective/B/predictions/pys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/prospective/B/predictions/rna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 529
+    },
+    {
+      "file": "data/prospective/B/predictions/sit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 799
+    },
+    {
+      "file": "data/prospective/B/predictions/ske.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 613
+    },
+    {
+      "file": "data/prospective/B/predictions/smk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 599
+    },
+    {
+      "file": "data/prospective/B/predictions/sow.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 525
+    },
+    {
+      "file": "data/prospective/B/predictions/sqq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 751
+    },
+    {
+      "file": "data/prospective/B/predictions/tcg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 442
+    },
+    {
+      "file": "data/prospective/B/predictions/tch.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 717
+    },
+    {
+      "file": "data/prospective/B/predictions/ter.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 569
+    },
+    {
+      "file": "data/prospective/B/predictions/thi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 725
+    },
+    {
+      "file": "data/prospective/B/predictions/thn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 725
+    },
+    {
+      "file": "data/prospective/B/predictions/umo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 553
+    },
+    {
+      "file": "data/prospective/B/predictions/vcj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 528
+    },
+    {
+      "file": "data/prospective/B/predictions/vcs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 516
+    },
+    {
+      "file": "data/prospective/B/predictions/vmj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 518
+    },
+    {
+      "file": "data/prospective/B/predictions/vmr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 512
+    },
+    {
+      "file": "data/prospective/B/predictions/vni.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 541
+    },
+    {
+      "file": "data/prospective/B/predictions/wfe.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 520
+    },
+    {
+      "file": "data/prospective/B/predictions/wkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 466
+    },
+    {
+      "file": "data/prospective/B/predictions/wke.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 578
+    },
+    {
+      "file": "data/prospective/B/predictions/wku.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 672
+    },
+    {
+      "file": "data/prospective/B/predictions/wkx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 635
+    },
+    {
+      "file": "data/prospective/B/predictions/yfh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 466
+    },
+    {
+      "file": "data/prospective/B/predictions/zbj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 526
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30746
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/nia.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 4076
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/tfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1626
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30744
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/ceq.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/ceq.states.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/nia.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 4071
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/nia.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/nia.states.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/tfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1621
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/tfv.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/checkpoints/tfv.states.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/ceq_repeat/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2704
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/ceq_repeat/ceq.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/diagnostics/ceq_repeat/ceq.states.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/apo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/bpf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/cco.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/ceg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/cep.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/ces.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/cml.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/crg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/dag.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/dmc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/ecp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/fna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/fnr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/fsk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/fso.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/htp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/jhw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/jjt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/jus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/knb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/knc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/lil.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/lim.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/lom.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/lvt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/mab.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/msp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/ncd.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/nia.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/nob.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/not.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/ooc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/oof.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/pht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/smb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/snx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/sqc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/sta.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/stb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/stc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/std.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/ste.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/sur.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/tav.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/tfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/thl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/txs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/uon.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/vcv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/vcx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/vcy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/vma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/vmy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/vnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/vne.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wfs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wfu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wha.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wjl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wjo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wkf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wnj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/wys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/xft.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/xux.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/yyz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/zbb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/historical/zbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/bpq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/bsn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/cai.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/ecu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/eld.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/feb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/fsb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/gpu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/gwg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/hex.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/hxc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/loh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/ncj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/nkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/pyr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/pys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/rna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/sit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/ske.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/smk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/sow.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/sqq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/tcg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/tch.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/ter.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/thi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/thn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/umo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/vcj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/vcs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/vmj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/vmr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/vni.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/wfe.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/wkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/wke.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/wku.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/wkx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/yfh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/C/outcomes/prospective/zbj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15
+    },
+    {
+      "file": "data/prospective/A/predictions/bpq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/bsn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/cai.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/ecu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/eld.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/feb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30
+    },
+    {
+      "file": "data/prospective/A/predictions/fsb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/gpu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/gwg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/hex.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/hxc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/loh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/ncj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/prospective/A/predictions/nkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/pyr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/pys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/rna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/sit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/ske.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/smk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/sow.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/sqq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/prospective/A/predictions/tcg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30
+    },
+    {
+      "file": "data/prospective/A/predictions/tch.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/prospective/A/predictions/ter.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/predictions/thi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/predictions/thn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/umo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/predictions/vcj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/vcs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/prospective/A/predictions/vmj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/prospective/A/predictions/vmr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/prospective/A/predictions/vni.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/wfe.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/prospective/A/predictions/wkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29
+    },
+    {
+      "file": "data/prospective/A/predictions/wke.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/predictions/wku.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/predictions/wkx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/yfh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 35
+    },
+    {
+      "file": "data/prospective/A/predictions/zbj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 34
+    },
+    {
+      "file": "data/prospective/A/outcomes/bpq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/bsn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/outcomes/cai.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/ecu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/eld.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/feb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/fsb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/outcomes/gpu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/gwg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/hex.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/outcomes/hxc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 36
+    },
+    {
+      "file": "data/prospective/A/outcomes/loh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/ncj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/nkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/outcomes/pyr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/pys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/rna.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/sit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/ske.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/outcomes/smk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/outcomes/sow.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/sqq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 28
+    },
+    {
+      "file": "data/prospective/A/outcomes/tcg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/tch.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/ter.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/thi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/thn.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/umo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/vcj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/vcs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/vmj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/vmr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/outcomes/vni.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24
+    },
+    {
+      "file": "data/prospective/A/outcomes/wfe.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 22
+    },
+    {
+      "file": "data/prospective/A/outcomes/wkc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/wke.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/wku.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/prospective/A/outcomes/wkx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30
+    },
+    {
+      "file": "data/prospective/A/outcomes/yfh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26
+    },
+    {
+      "file": "data/prospective/A/outcomes/zbj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19
+    },
+    {
+      "file": "data/prospective/A/diagnostics/ecu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30622
+    },
+    {
+      "file": "data/prospective/A/diagnostics/sow.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 148204
+    },
+    {
+      "file": "data/prospective/A/diagnostics/tcg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30621
+    },
+    {
+      "file": "data/prospective/A/diagnostics/yfh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2390
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/apo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 45195
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/cep.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16672
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/ceq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 30777
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/cml.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39016
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/crg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 88744
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/dmc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 107540
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/fsk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 38979
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/fso.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 61808
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/jjt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39904
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/jus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 26583
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/knb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18282
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/lil.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 74967
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/mab.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 54778
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 9527
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/not.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 85011
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/thl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 48821
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/vma.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 49479
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/vnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29248
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/wfs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14892
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/wfu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 17223
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/wfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10452
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/wjo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 27768
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/yyz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 96299
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/zbb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 44788
+    },
+    {
+      "file": "data/passage_deformation/diagnostics/zbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 42200
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/bpf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2532
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/cco.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1580
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/ceg.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1768
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/ces.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1943
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/ecp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1576
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/htp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1987
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/jhw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2024
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/knc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1728
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/lim.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 7204
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/lom.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1839
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/lvt.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2151
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/ncd.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1654
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/nob.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 5420
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/ooc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1852
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/oof.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1757
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/pht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2144
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/smb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1459
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/sqc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1648
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/tav.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1646
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/tfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1624
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/vcx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1839
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/wjl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2020
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/wkf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1687
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/wys.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1529
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/xft.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1580
+    },
+    {
+      "file": "data/fold_refinement/diagnostics/xux.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2157
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/fsk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12397
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/jus.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 5848
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/not.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 23278
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/vnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15966
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/wjo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 4141
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/yyz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16694
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/zbb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15278
+    },
+    {
+      "file": "data/passage_refinement/diagnostics/zbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24523
+    },
+    {
+      "file": "data/atlas/bloch_indicator_census.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 6
+    },
+    {
+      "file": "data/window_sensitivity/results.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 20
+    },
+    {
+      "file": "data/passage_deformation/stiffness_summary.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 84
+    },
+    {
+      "file": "data/fold_reduction/cubic_sign.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 4
+    },
+    {
+      "file": "data/fold_reduction/paired_comparison.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3
+    },
+    {
+      "file": "data/prospective/D/stratified_results.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/C/subsets.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/prospective/B/subsets.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 40
+    },
+    {
+      "file": "data/census/cohort_frequencies.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 77
+    },
+    {
+      "file": "data/passage_deformation/summary.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 39
+    },
+    {
+      "file": "data/prospective/D/validity_sensitivity.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 104
+    },
+    {
+      "file": "data/prospective/AB_validity_sensitivity.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/B/exact_sector_misses.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/fold_reduction/cubic_coefficients.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 9
+    },
+    {
+      "file": "data/atlas/population_counts.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 7
+    },
+    {
+      "file": "data/atlas/bloch_indicator_cohorts.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/census/family_weighting.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 33
+    },
+    {
+      "file": "data/atlas/slenderness.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/fold_refinement/summary.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 241
+    },
+    {
+      "file": "data/passage_refinement/classification.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 49
+    },
+    {
+      "file": "data/new_samples/pool_accounting.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 7
+    },
+    {
+      "file": "data/new_samples/bloch_indicator.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 31
+    },
+    {
+      "file": "data/prospective/D/common_validity.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 6
+    },
+    {
+      "file": "data/fold_reduction/recall_statistics.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 452
+    },
+    {
+      "file": "data/prospective/C/secondary_statistics.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 60
+    },
+    {
+      "file": "data/prospective/D/secondary_statistics.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 188
+    },
+    {
+      "file": "data/census/AMP/secondary_statistics.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 70
+    },
+    {
+      "file": "data/new_samples/draw_exclusions.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2
+    },
+    {
+      "file": "data/fold_reduction/fold_scaling.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 496
+    },
+    {
+      "file": "data/census/linear_load_errors.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 224
+    },
+    {
+      "file": "data/prospective/C/load_dip.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/new_samples/D_pool_counts.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 12
+    },
+    {
+      "file": "data/census/mesh_coverage.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 4
+    },
+    {
+      "file": "data/prospective/D/secondary_details.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 27
+    },
+    {
+      "file": "data/prospective/B/exact_sector.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2
+    },
+    {
+      "file": "data/prospective/D/event_ordering.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 32
+    },
+    {
+      "file": "data/passage_deformation/complete_diagnostics.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/atlas/bloch_definition.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2
+    },
+    {
+      "file": "data/fold_reduction/load_coupling.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3
+    },
+    {
+      "file": "code/prospective/D/c2_engine_rule.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c4_engine/census.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c4_engine/predictor.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c4_engine/vf_env.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c4_engine/vf_model.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c4_engine/vf_path.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c4_score.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c5_common.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/computation_costs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 412
+    },
+    {
+      "file": "data/prospective/D/sample.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 401
+    },
+    {
+      "file": "data/prospective/D/graphs/aht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 396
+    },
+    {
+      "file": "data/prospective/D/graphs/bcb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 268
+    },
+    {
+      "file": "data/prospective/D/graphs/bpi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 220
+    },
+    {
+      "file": "data/prospective/D/graphs/cbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 396
+    },
+    {
+      "file": "data/prospective/D/graphs/cez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 308
+    },
+    {
+      "file": "data/prospective/D/graphs/dfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 248
+    },
+    {
+      "file": "data/prospective/D/graphs/dnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 492
+    },
+    {
+      "file": "data/prospective/D/graphs/eed.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 212
+    },
+    {
+      "file": "data/prospective/D/graphs/epr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 380
+    },
+    {
+      "file": "data/prospective/D/graphs/eps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 300
+    },
+    {
+      "file": "data/prospective/D/graphs/ffj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 320
+    },
+    {
+      "file": "data/prospective/D/graphs/flr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 428
+    },
+    {
+      "file": "data/prospective/D/graphs/gao.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 308
+    },
+    {
+      "file": "data/prospective/D/graphs/kez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 300
+    },
+    {
+      "file": "data/prospective/D/graphs/lyq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 380
+    },
+    {
+      "file": "data/prospective/D/graphs/nca.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 756
+    },
+    {
+      "file": "data/prospective/D/graphs/ncl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 570
+    },
+    {
+      "file": "data/prospective/D/graphs/nod.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 220
+    },
+    {
+      "file": "data/prospective/D/graphs/ocl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 468
+    },
+    {
+      "file": "data/prospective/D/graphs/phl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 272
+    },
+    {
+      "file": "data/prospective/D/graphs/rea.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 392
+    },
+    {
+      "file": "data/prospective/D/graphs/sbr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 268
+    },
+    {
+      "file": "data/prospective/D/graphs/ssh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 292
+    },
+    {
+      "file": "data/prospective/D/graphs/stw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 348
+    },
+    {
+      "file": "data/prospective/D/graphs/svp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 412
+    },
+    {
+      "file": "data/prospective/D/graphs/ttk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 354
+    },
+    {
+      "file": "data/prospective/D/graphs/uny.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 300
+    },
+    {
+      "file": "data/prospective/D/graphs/vcl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 412
+    },
+    {
+      "file": "data/prospective/D/graphs/wgx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 364
+    },
+    {
+      "file": "data/prospective/D/graphs/whj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 364
+    },
+    {
+      "file": "data/prospective/D/graphs/whr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 364
+    },
+    {
+      "file": "data/prospective/D/graphs/whv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 364
+    },
+    {
+      "file": "data/prospective/D/graphs/whx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 364
+    },
+    {
+      "file": "data/prospective/D/graphs/wib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 364
+    },
+    {
+      "file": "data/prospective/D/graphs/wiu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 364
+    },
+    {
+      "file": "data/prospective/D/graphs/wmf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 408
+    },
+    {
+      "file": "data/prospective/D/graphs/xfc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 412
+    },
+    {
+      "file": "data/prospective/D/graphs/yfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 316
+    },
+    {
+      "file": "data/prospective/D/graphs/zbx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 588
+    },
+    {
+      "file": "data/prospective/D/graphs/zfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 316
+    },
+    {
+      "file": "data/prospective/D/implementation.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c5_population.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/prediction_timestamps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/aht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1133
+    },
+    {
+      "file": "data/prospective/D/predictions/bcb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1137
+    },
+    {
+      "file": "data/prospective/D/predictions/bpi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/cbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/cez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/dfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1149
+    },
+    {
+      "file": "data/prospective/D/predictions/dnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/eed.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1021
+    },
+    {
+      "file": "data/prospective/D/predictions/epr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1149
+    },
+    {
+      "file": "data/prospective/D/predictions/eps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1093
+    },
+    {
+      "file": "data/prospective/D/predictions/ffj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1029
+    },
+    {
+      "file": "data/prospective/D/predictions/flr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/gao.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1149
+    },
+    {
+      "file": "data/prospective/D/predictions/kez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/lyq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/nca.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/ncl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/nod.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 6440
+    },
+    {
+      "file": "data/prospective/D/predictions/ocl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/phl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/rea.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1029
+    },
+    {
+      "file": "data/prospective/D/predictions/sbr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1619
+    },
+    {
+      "file": "data/prospective/D/predictions/ssh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1009
+    },
+    {
+      "file": "data/prospective/D/predictions/stw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/svp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/ttk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1149
+    },
+    {
+      "file": "data/prospective/D/predictions/uny.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/vcl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/wgx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1043
+    },
+    {
+      "file": "data/prospective/D/predictions/whj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1073
+    },
+    {
+      "file": "data/prospective/D/predictions/whr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/whv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/whx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/wib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/wiu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/wmf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/xfc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/yfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/zbx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/predictions/zfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/qualification/aht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/bcb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/bpi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/cbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/cez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/dfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/dnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/eed.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/epr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/eps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/ffj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/flr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/gao.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/kez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/lyq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/nca.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/ncl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/nod.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/ocl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/phl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/rea.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/sbr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/ssh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/stw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/svp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/ttk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/uny.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/vcl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/wgx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/whj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/whr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/whv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/whx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/wib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/wiu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/wmf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/xfc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/yfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/zbx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/qualification/zfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 10
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/aht.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/aht.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1124
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/aht.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1124
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/bcb.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/bcb.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1128
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/bcb.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1128
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/bpi.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/bpi.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 7378
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/bpi.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 7432
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/cbo.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/cbo.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1022
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/cbo.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1076
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/cez.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/cez.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2678
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/cez.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2790
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/dfv.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/dfv.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1140
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/dfv.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1140
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/dnb.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/dnb.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 410
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/dnb.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 374
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/eed.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/eed.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1018
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/eed.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1018
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/epr.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/epr.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1136
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/epr.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1136
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/eps.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/eps.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1087
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/eps.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1087
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ffj.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ffj.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1026
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ffj.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1026
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/flr.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/flr.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 719
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/flr.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 770
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/full_control.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/full_control.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2038
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/full_control.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2038
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/gao.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/gao.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1140
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/gao.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1140
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/kez.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/kez.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2214
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/kez.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2304
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/lyq.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/lyq.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1130
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/lyq.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1184
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ncl.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ncl.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 122
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ncl.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 104
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/nod.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/nod.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 6434
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/nod.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 6434
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ocl.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ocl.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 410
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ocl.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 374
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/phl.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/phl.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3888
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/phl.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 4050
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/rea.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/rea.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1026
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/rea.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1026
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/resume_control.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/resume_control.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2038
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/resume_control.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2038
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/sbr.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/sbr.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1606
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/sbr.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1606
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ssh.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ssh.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1006
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ssh.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1006
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/stw.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/stw.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1624
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/stw.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1552
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/svp.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/svp.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 554
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/svp.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 588
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ttk.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ttk.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1140
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/ttk.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1140
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/uny.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/uny.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2962
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/uny.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3074
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/vcl.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/vcl.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 814
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/vcl.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 868
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wgx.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wgx.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1030
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wgx.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1030
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whj.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whj.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1060
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whj.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1060
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whr.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whr.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 840
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whr.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 894
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whv.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whv.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1074
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whv.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1110
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whx.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whx.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1158
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/whx.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1222
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wib.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wib.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1120
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wib.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1120
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wiu.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wiu.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1404
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wiu.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1350
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wmf.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wmf.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 858
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/wmf.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 818
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/xfc.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/xfc.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 706
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/xfc.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 742
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/yfy.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/yfy.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2084
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/yfy.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1994
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/zbx.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/zbx.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 48
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/zfy.commit.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/zfy.slot0.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2210
+    },
+    {
+      "file": "data/prospective/D/reduced_paths/zfy.slot1.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2120
+    },
+    {
+      "file": "code/prospective/D/c5_reduction.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/reference_states/aht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/bcb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/bpi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/cbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/cez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/prospective/D/reference_states/dfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/dnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/eed.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/prospective/D/reference_states/epr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/eps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/D/reference_states/ffj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/prospective/D/reference_states/flr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/D/reference_states/gao.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/kez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/lyq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/ncl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/nod.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/D/reference_states/ocl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/phl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/rea.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/prospective/D/reference_states/sbr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/ssh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/prospective/D/reference_states/stw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/svp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/ttk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/uny.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/prospective/D/reference_states/vcl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/wgx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/whj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/whr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/whv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/whx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8
+    },
+    {
+      "file": "data/prospective/D/reference_states/wib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/wiu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/wmf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/xfc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/yfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "data/prospective/D/reference_states/zbx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/prospective/D/reference_states/zfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14
+    },
+    {
+      "file": "code/prospective/D/c5_score.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/c5_truth.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/aht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/bcb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/bpi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/cbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/cez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/dfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/dnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/eed.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/epr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/eps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/ffj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/flr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/gao.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/kez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/lyq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/ncl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/nod.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/ocl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/phl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/rea.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/sbr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/ssh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/stw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/svp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/ttk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/uny.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/vcl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/wgx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/whj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/whr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/whv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/whx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/wib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/wiu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/wmf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/xfc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/yfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/zbx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcome_start_times/zfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcomes/aht.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2503
+    },
+    {
+      "file": "data/prospective/D/outcomes/bcb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2547
+    },
+    {
+      "file": "data/prospective/D/outcomes/bpi.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 51376
+    },
+    {
+      "file": "data/prospective/D/outcomes/cbo.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 8562
+    },
+    {
+      "file": "data/prospective/D/outcomes/cez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 22479
+    },
+    {
+      "file": "data/prospective/D/outcomes/dfv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2719
+    },
+    {
+      "file": "data/prospective/D/outcomes/dnb.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2907
+    },
+    {
+      "file": "data/prospective/D/outcomes/eed.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2521
+    },
+    {
+      "file": "data/prospective/D/outcomes/epr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2699
+    },
+    {
+      "file": "data/prospective/D/outcomes/eps.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2700
+    },
+    {
+      "file": "data/prospective/D/outcomes/ffj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2605
+    },
+    {
+      "file": "data/prospective/D/outcomes/flr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2407
+    },
+    {
+      "file": "data/prospective/D/outcomes/gao.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2699
+    },
+    {
+      "file": "data/prospective/D/outcomes/kez.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 19234
+    },
+    {
+      "file": "data/prospective/D/outcomes/lyq.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 9191
+    },
+    {
+      "file": "data/prospective/D/outcomes/nca.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/prospective/D/outcomes/ncl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2716
+    },
+    {
+      "file": "data/prospective/D/outcomes/nod.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 14834
+    },
+    {
+      "file": "data/prospective/D/outcomes/ocl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2603
+    },
+    {
+      "file": "data/prospective/D/outcomes/phl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 29643
+    },
+    {
+      "file": "data/prospective/D/outcomes/rea.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2629
+    },
+    {
+      "file": "data/prospective/D/outcomes/sbr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16412
+    },
+    {
+      "file": "data/prospective/D/outcomes/ssh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2411
+    },
+    {
+      "file": "data/prospective/D/outcomes/stw.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 13507
+    },
+    {
+      "file": "data/prospective/D/outcomes/svp.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2607
+    },
+    {
+      "file": "data/prospective/D/outcomes/ttk.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1356
+    },
+    {
+      "file": "data/prospective/D/outcomes/uny.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 24123
+    },
+    {
+      "file": "data/prospective/D/outcomes/vcl.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 6641
+    },
+    {
+      "file": "data/prospective/D/outcomes/wgx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2389
+    },
+    {
+      "file": "data/prospective/D/outcomes/whj.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2805
+    },
+    {
+      "file": "data/prospective/D/outcomes/whr.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2547
+    },
+    {
+      "file": "data/prospective/D/outcomes/whv.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 9728
+    },
+    {
+      "file": "data/prospective/D/outcomes/whx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 5827
+    },
+    {
+      "file": "data/prospective/D/outcomes/wib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2467
+    },
+    {
+      "file": "data/prospective/D/outcomes/wiu.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 5128
+    },
+    {
+      "file": "data/prospective/D/outcomes/wmf.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 6141
+    },
+    {
+      "file": "data/prospective/D/outcomes/xfc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 7212
+    },
+    {
+      "file": "data/prospective/D/outcomes/yfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 16591
+    },
+    {
+      "file": "data/prospective/D/outcomes/zbx.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2568
+    },
+    {
+      "file": "data/prospective/D/outcomes/zfy.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 13671
+    },
+    {
+      "file": "code/prospective/D/c5_solver.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/D/prepare_c1.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/census.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/census_protocol.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/mesh8_protocol.md",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/nonlinear_beam.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/predictor.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/rootscan.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/score.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/vf_model.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/vf_path.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/atlas/atlas_operators.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/atlas/beam_validation.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/atlas/catalog.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2641
+    },
+    {
+      "file": "code/atlas/geometry_selection.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/atlas/label_projector_repair.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/atlas/merge_thresholds.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/atlas/refined_bloch.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 122724
+    },
+    {
+      "file": "code/atlas/refined_search.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/atlas/run_atlas.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/atlas/symmetry_labels.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/atlas/threshold_rows.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 15978
+    },
+    {
+      "file": "data/census/AMP/lin_baz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/census/AMP/lin_cyc.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 21
+    },
+    {
+      "file": "data/census/AMP/lin_lib.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/census/AMP/lin_mgz.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 21
+    },
+    {
+      "file": "data/census/AMP/lin_smh.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/census/AMP/lin_sqs.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 18
+    },
+    {
+      "file": "data/census/AMP/reproduction/population_lists.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/AMP/reproduction/scores.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 852
+    },
+    {
+      "file": "data/census/AMP/reproduction/stdout.txt",
+      "check": "text_redaction",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/AMP/root_correction_rescore.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 200
+    },
+    {
+      "file": "code/census/AMP/root_correction_rescore.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/census/AMP/score.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/census/AMP/scores.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 852
+    },
+    {
+      "file": "scripts/replay_response_pair.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_engine/census.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_engine/predictor.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_engine/vf_env.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_engine/vf_model.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_engine/vf_path.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_engine_rule.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_path_restart.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_path_solver.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_score.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c2_solver.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c4_common.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c4_predict.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c4_score.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/c4_solver.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/B/diagnostic_initial_recorder.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/B/rule_amended_bracket.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/B/prediction_driver.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/B/rule_initial_bracket.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/atlas/bootstrap.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/atlas/edge_center_atlas.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/atlas/run_atlas.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/acoustic_atlas.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/atlas_support.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/beam_element.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/bloch_frame.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/condensed_factor.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/initial_stress.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/rcsr_loader.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/runtime.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/common/sparse_frames.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/frame_3d/frame.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/inclusions/crystal_reference.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/inclusions/soft_frame.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/truchet_2d/frame.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/computations/validation/beam_validation.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/environment.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/inc_common.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/nonlinear_beam.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/nonlinear_frame.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/dependencies/s1_common.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "code/prospective/score_AB.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "scripts/replay_fold_scaling.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "scripts/replay_scores.py",
+      "check": "syntax_and_arithmetic_structure",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/representative_paths/tfv_graph.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 96
+    },
+    {
+      "file": "data/representative_paths/tfv_states.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/representative_paths/nia_graph.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 100
+    },
+    {
+      "file": "data/representative_paths/nia_states.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/representative_paths/ceq_graph.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 156
+    },
+    {
+      "file": "data/representative_paths/ceq_states.npz",
+      "check": "identical_binary_bytes",
+      "numeric_tokens": 0
+    },
+    {
+      "file": "data/representative_paths/display_states.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 11
+    },
+    {
+      "file": "data/passage_deformation/loaded_wavevector/selection.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 3
+    },
+    {
+      "file": "data/passage_deformation/loaded_wavevector/summary.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 96
+    },
+    {
+      "file": "data/passage_deformation/loaded_wavevector/wfs_points.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 1600
+    },
+    {
+      "file": "data/passage_deformation/loaded_wavevector/mgz_points.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2064
+    },
+    {
+      "file": "data/passage_deformation/loaded_wavevector/dmc_points.json",
+      "check": "exact_json_numeric_tokens",
+      "numeric_tokens": 2780
+    }
+  ],
+  "published": false
+}

@@ -1,0 +1,33 @@
+{
+  "name": "std",
+  "group": "historical",
+  "source": "c4_diagnostics\\std.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.00225203523942528,
+    "minimum_bound": null,
+    "minimum_index": 34,
+    "minimum_neighborhood": [{
+        "rho": 1.0006204033358777,
+        "amplitude": 1.0151905878814764,
+        "stiffness": 0.002453261695484233
+      }, {
+        "rho": 1.0014079034927927,
+        "amplitude": 1.0306193304138194,
+        "stiffness": 0.00225203523942528
+      }, {
+        "rho": 1.0021298273228503,
+        "amplitude": 1.0570277121648815,
+        "stiffness": 0.002293071517681185
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.000804109216649973,
+    "endpoint_refined": true,
+    "used_rows": 408,
+    "total_rows": 408
+  }
+}

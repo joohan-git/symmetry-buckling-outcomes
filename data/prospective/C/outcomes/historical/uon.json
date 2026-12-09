@@ -1,0 +1,29 @@
+{
+  "name": "uon",
+  "group": "historical",
+  "source": "c4_diagnostics\\uon.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0019038530105724616,
+    "minimum_bound": null,
+    "minimum_index": 811,
+    "minimum_neighborhood": [{
+        "rho": 1.2999424619020201,
+        "amplitude": 194.41572885830124,
+        "stiffness": 0.0019038957225328756
+      }, {
+        "rho": 1.2999999999999996,
+        "amplitude": 194.4605883797359,
+        "stiffness": 0.0019038530105724616
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00031987443960224127,
+    "endpoint_refined": true,
+    "used_rows": 812,
+    "total_rows": 812
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "wha",
+  "group": "historical",
+  "source": "c4_diagnostics\\wha.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0012204282886414098,
+    "minimum_bound": null,
+    "minimum_index": 127,
+    "minimum_neighborhood": [{
+        "rho": 1.0371228967149482,
+        "amplitude": 23.9964803549041,
+        "stiffness": 0.0012204296981760143
+      }, {
+        "rho": 1.0375131804570576,
+        "amplitude": 24.244476923563724,
+        "stiffness": 0.0012204282886414098
+      }, {
+        "rho": 1.0379034899006276,
+        "amplitude": 24.492488810902742,
+        "stiffness": 0.0012204333133638994
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0004794243134851328,
+    "endpoint_refined": true,
+    "used_rows": 737,
+    "total_rows": 737
+  }
+}

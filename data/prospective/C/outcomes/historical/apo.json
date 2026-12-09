@@ -1,0 +1,29 @@
+{
+  "name": "apo",
+  "group": "historical",
+  "source": "c4_diagnostics\\apo.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0010259838858523958,
+    "minimum_bound": null,
+    "minimum_index": 1218,
+    "minimum_neighborhood": [{
+        "rho": 1.2997887164573707,
+        "amplitude": 297.1421408338563,
+        "stiffness": 0.0010260166791333145
+      }, {
+        "rho": 1.2999999999999967,
+        "amplitude": 297.3689754627016,
+        "stiffness": 0.0010259838858523958
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00023227447922669064,
+    "endpoint_refined": true,
+    "used_rows": 1219,
+    "total_rows": 1219
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "vcj",
+  "group": "prospective",
+  "source": "c1_paths\\vcj.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0016418698713367872,
+    "minimum_bound": null,
+    "minimum_index": 63,
+    "minimum_neighborhood": [{
+        "rho": 1.007111406851923,
+        "amplitude": 8.34142489466688,
+        "stiffness": 0.0016420239215063034
+      }, {
+        "rho": 1.0074387276517351,
+        "amplitude": 8.58511672225224,
+        "stiffness": 0.0016418698713367872
+      }, {
+        "rho": 1.007765570487749,
+        "amplitude": 8.82890212876385,
+        "stiffness": 0.001641912064657101
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0004427341771173765,
+    "endpoint_refined": false,
+    "used_rows": 836,
+    "total_rows": 836
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "hxc",
+  "group": "prospective",
+  "source": "c1_paths\\hxc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.0065608594613745935,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 1.001332336238439,
+        "amplitude": 1.0006992557542012,
+        "stiffness": 0.01639651440066183
+      }, {
+        "rho": 1.0113323672649133,
+        "amplitude": 1.0106866280842286,
+        "stiffness": 0.0065608594613745935
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "bsn",
+  "group": "prospective",
+  "source": "c1_paths\\bsn.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.9345272345237122,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 1.001341658689303,
+        "amplitude": 1.0003188447204043,
+        "stiffness": 0.9351741750299203
+      }, {
+        "rho": 1.011341709559469,
+        "amplitude": 1.0102983781888126,
+        "stiffness": 0.9345272345237122
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

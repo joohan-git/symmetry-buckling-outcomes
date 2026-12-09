@@ -1,0 +1,33 @@
+{
+  "name": "lvt",
+  "group": "historical",
+  "source": "c4_diagnostics\\lvt.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0019163732226767836,
+    "minimum_bound": null,
+    "minimum_index": 53,
+    "minimum_neighborhood": [{
+        "rho": 0.9773804971474613,
+        "amplitude": 6.92019653745258,
+        "stiffness": -0.0019160895378931377
+      }, {
+        "rho": 0.9771104183185829,
+        "amplitude": 7.164282752190821,
+        "stiffness": -0.0019163732226767836
+      }, {
+        "rho": 0.9768416559809007,
+        "amplitude": 7.4082958470993665,
+        "stiffness": -0.001913361804162041
+      }],
+    "fold_rho": 0.9806204022270845,
+    "dip": 0.042697649451529984,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.201907767229727e-08,
+    "endpoint_refined": true,
+    "used_rows": 809,
+    "total_rows": 809
+  }
+}

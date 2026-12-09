@@ -1,0 +1,105 @@
+{
+  "new_Bloch_events": [{
+      "name": "wku",
+      "rho": 1.0019553752703365,
+      "detected": false,
+      "irrep": "invariant",
+      "atlas_class": "PD+LE",
+      "atlas_kind": "homogeneous_acoustic_tie"
+    }, {
+      "name": "wkx",
+      "rho": 0.6548516278537351,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "thi",
+      "rho": 0.21008833079204042,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "ter",
+      "rho": 0.643467784244273,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "umo",
+      "rho": 0.4846261407106435,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "vmj",
+      "rho": 0.6886622255884288,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "wfe",
+      "rho": 1.0100976924194442,
+      "detected": false,
+      "irrep": "invariant",
+      "atlas_class": "PD+LE",
+      "atlas_kind": "homogeneous_acoustic_tie"
+    }, {
+      "name": "wke",
+      "rho": 0.6010829382226837,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "wkc",
+      "rho": 0.7077566870557405,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "tch",
+      "rho": 0.8948804913587001,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "cai",
+      "rho": 0.9130153361976743,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }, {
+      "name": "gpu",
+      "rho": 0.998928228998551,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "PD+LE",
+      "atlas_kind": "homogeneous_acoustic_tie"
+    }, {
+      "name": "sqq",
+      "rho": 0.6456562050942563,
+      "detected": true,
+      "irrep": "nontrivial",
+      "atlas_class": "micro",
+      "atlas_kind": "Bloch"
+    }],
+  "new_detected_rho_range": [0.21008833079204042, 0.998928228998551],
+  "clopper_pearson_95": {
+    "11/13": [0.5455289443234422, 0.9807933280174715],
+    "0/23": [0.0, 0.14818512891522437],
+    "2/3": [0.09429932405024609, 0.9915962413403874],
+    "20/20": [0.8315665290169146, 1.0],
+    "0/19": [0.0, 0.17646691180696533],
+    "0/8": [0.0, 0.36941664755281917],
+    "0/64": [0.0, 0.05600908938663656],
+    "11/11": [0.7150858470818455, 1.0]
+  }
+}

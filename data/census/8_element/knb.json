@@ -1,0 +1,23 @@
+{
+  "name": "knb",
+  "div": 8,
+  "extra_k": [],
+  "crit_k_scan": [[9.163512020512187e-07, [0.5, 0.5, 0.0]], [9.163512020512416e-07, [0.0, 0.5, 0.0]]],
+  "n": 1065,
+  "cpu_critk": 93.625,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed_8el",
+    "status": "reached_rmax",
+    "p_ref": 7.3218915036579e-07,
+    "cpu": 4192.5625,
+    "reached_r": 1.3001557047528522,
+    "lin_bloch_first": 1.25152250834832,
+    "rss": 247984128
+  },
+  "cpu_total": 4286.1875
+}

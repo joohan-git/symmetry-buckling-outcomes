@@ -1,0 +1,26 @@
+{
+  "atlas_by_radius": {
+    "0.02": {
+      "n": 876,
+      "classes": {
+        "PD+LE": 288,
+        "micro": 508,
+        "PD-only-nonvolumetric": 78,
+        "PD+micro": 2
+      },
+      "PD": ["apo", "bpf", "cco", "ceg", "cep", "ceq", "ces", "cml", "crg", "dag", "dmc", "ecp", "fna", "fnr", "fsk", "fso", "htp", "jhw", "jjt", "jus", "knb", "knc", "lil", "lim", "lom", "lvt", "mab", "mgz", "msp", "ncd", "nia", "nob", "not", "ooc", "oof", "pht", "smb", "snx", "sol", "sqc", "sta", "stb", "stc", "std", "ste", "sur", "tav", "tcb", "tfv", "thl", "txs", "uon", "utp", "vcv", "vcx", "vcy", "vma", "vmy", "vnb", "vne", "wfd", "wff", "wfs", "wft", "wfu", "wfy", "wha", "wjl", "wjo", "wkf", "wma", "wnj", "wys", "xft", "xux", "yyz", "zbb", "zbo"]
+    },
+    "0.05": {
+      "n": 876,
+      "classes": {
+        "PD+LE": 291,
+        "micro": 510,
+        "PD-only-nonvolumetric": 74,
+        "PD+micro": 1
+      },
+      "PD": ["apo", "bpf", "cco", "ceg", "cep", "ceq", "ces", "cml", "crg", "dag", "dmc", "ecp", "fna", "fnr", "fsk", "fso", "htp", "jhw", "jjt", "jus", "knb", "knc", "lil", "lim", "lom", "lvt", "mab", "mgz", "msp", "ncd", "nia", "nob", "not", "ooc", "oof", "pht", "smb", "snx", "sol", "sqc", "sta", "stb", "stc", "std", "ste", "sur", "tav", "tcb", "tfv", "thl", "txs", "uon", "utp", "vcv", "vcx", "vcy", "vma", "vmy", "vnb", "vne", "wfd", "wfs", "wfu", "wfy", "wjl", "wjo", "wkf", "wma", "wys", "xft", "xux", "yyz", "zbb", "zbo"]
+    },
+    "only_002": ["wff", "wft", "wha", "wnj"],
+    "only_005": []
+  }
+}

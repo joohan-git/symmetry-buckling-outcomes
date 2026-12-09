@@ -1,0 +1,33 @@
+{
+  "name": "lim",
+  "group": "historical",
+  "source": "c4_diagnostics\\lim.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.00018477819716542187,
+    "minimum_bound": null,
+    "minimum_index": 100,
+    "minimum_neighborhood": [{
+        "rho": 0.9859832811179304,
+        "amplitude": 18.542924078889147,
+        "stiffness": -0.00018475441264824893
+      }, {
+        "rho": 0.9859548852331368,
+        "amplitude": 18.788721181706997,
+        "stiffness": -0.00018477819716542187
+      }, {
+        "rho": 0.9859265030912511,
+        "amplitude": 19.034558001418944,
+        "stiffness": -0.00018473738191115936
+      }],
+    "fold_rho": 0.9868222007092929,
+    "dip": 0.004947596696201817,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 5.215951004444719e-10,
+    "endpoint_refined": true,
+    "used_rows": 458,
+    "total_rows": 458
+  }
+}

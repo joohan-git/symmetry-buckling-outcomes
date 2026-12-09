@@ -1,0 +1,37 @@
+{
+  "name": "stb",
+  "extra_k": [],
+  "crit_k_scan": [[8.010403401392938e-07, [0.0, 0.5, 0.5]], [8.010403401393481e-07, [0.5, 0.5, 0.5]]],
+  "cpu_critk": 8.96875,
+  "truth": {
+    "first_type": "acoustic",
+    "first_class": "acoustic",
+    "first_r": 1.1448147795436308,
+    "tie_classes": ["acoustic", "non"],
+    "events": [["acoustic", 1.1448147795436308, 42.46084402636904], ["non", 1.1448147795497312, 42.46084402837472]],
+    "source": "recomputed",
+    "status": "stopped_after_first_loss",
+    "p_ref": 6.829817994921265e-07,
+    "cpu": 123.21875,
+    "reached_r": 1.1469874901724293,
+    "lin_bloch_first": 1.1728575208518837
+  },
+  "cpu_truth": 123.21875,
+  "p_inv_ratio": 1.0000000000000324,
+  "cosang": 0.0005073189544533216,
+  "lin": {
+    "inv": 1.0010593715586469,
+    "acoustic": 1.0448215798461133,
+    "non": 1.1269493935922184,
+    "bloch": 1.174307824712203
+  },
+  "amp": {
+    "kind": "fail",
+    "why": "qmax",
+    "r": null,
+    "q": 8.04498698221544
+  },
+  "amp_trace_n": 24,
+  "rss": 263036928,
+  "cpu_pred": 28.578125
+}

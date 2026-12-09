@@ -1,0 +1,33 @@
+{
+  "name": "nia",
+  "group": "historical",
+  "source": "c4_diagnostics\\nia.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.003992592761382698,
+    "minimum_bound": null,
+    "minimum_index": 393,
+    "minimum_neighborhood": [{
+        "rho": 1.2905376386749303,
+        "amplitude": 89.45489895190495,
+        "stiffness": 0.003992593534516477
+      }, {
+        "rho": 1.2913376269698997,
+        "amplitude": 89.70382019864226,
+        "stiffness": 0.003992592761382698
+      }, {
+        "rho": 1.2921380011464463,
+        "amplitude": 89.95274413690535,
+        "stiffness": 0.00399259638738123
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008042895134763306,
+    "endpoint_refined": true,
+    "used_rows": 405,
+    "total_rows": 405
+  }
+}

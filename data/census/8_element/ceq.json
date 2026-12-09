@@ -1,0 +1,23 @@
+{
+  "name": "ceq",
+  "div": 8,
+  "extra_k": [],
+  "crit_k_scan": [[1.816154157700552e-07, [0.5, 0.5, 0.5]], [1.81615415770176e-07, [0.0, 0.5, 0.5]]],
+  "n": 813,
+  "cpu_critk": 58.484375,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed_8el",
+    "status": "reached_rmax",
+    "p_ref": 1.356696009541707e-07,
+    "cpu": 2999.234375,
+    "reached_r": 1.3000350922106443,
+    "lin_bloch_first": 1.3386596149229113,
+    "rss": 172216320
+  },
+  "cpu_total": 3057.734375
+}

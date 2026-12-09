@@ -1,0 +1,29 @@
+{
+  "name": "wkc",
+  "group": "prospective",
+  "source": "c1_paths\\wkc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.2716302249527019,
+    "minimum_bound": "<=",
+    "minimum_index": 15,
+    "minimum_neighborhood": [{
+        "rho": 0.6813281336326712,
+        "amplitude": 0.6809262730912883,
+        "stiffness": 0.32141984740841634
+      }, {
+        "rho": 0.7313234748492302,
+        "amplitude": 0.7308812176722685,
+        "stiffness": 0.2716302249527019
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 16,
+    "total_rows": 16
+  }
+}

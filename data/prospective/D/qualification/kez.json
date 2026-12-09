@@ -1,0 +1,22 @@
+{
+  "name": "kez",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:40.869916+00:00",
+  "n": 759,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "b2d90cd4eaa16d49497e257e54c79324402ab2c29d2df85b80040efbabc41786",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 0.9999999999999998,
+  "p_gamma": 2.231898616700737e-07,
+  "symmetry": {
+    "projector_idempotence": 1.6745646152785684e-16,
+    "K0_invariance": 9.358916855979432e-16,
+    "spectrum_defect": 4.782895972826369e-15,
+    "order": 24,
+    "dim_inv": 29,
+    "dim_non": 730
+  },
+  "cpu": 0.46875,
+  "end_utc": "2026-12-08T06:06:41.359960+00:00"
+}

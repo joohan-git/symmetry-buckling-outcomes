@@ -1,0 +1,29 @@
+{
+  "name": "snx",
+  "group": "historical",
+  "source": "c4_diagnostics\\snx.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0033565157174671933,
+    "minimum_bound": null,
+    "minimum_index": 352,
+    "minimum_neighborhood": [{
+        "rho": 1.2999297117269786,
+        "amplitude": 78.96560051329062,
+        "stiffness": 0.003356572500406911
+      }, {
+        "rho": 1.2999999999999998,
+        "amplitude": 78.98588061594548,
+        "stiffness": 0.0033565157174671933
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008632202056424454,
+    "endpoint_refined": true,
+    "used_rows": 353,
+    "total_rows": 353
+  }
+}

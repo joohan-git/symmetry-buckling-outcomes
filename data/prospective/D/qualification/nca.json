@@ -1,0 +1,22 @@
+{
+  "name": "nca",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:56.950879+00:00",
+  "n": 2091,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "6fe05f011b03bfde1c3383257e0a300223f5bca20204039bbeac4614b4a1b999",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": -3.2633991639961206e-19,
+  "p_gamma": 2.6297088644888875e-06,
+  "symmetry": {
+    "projector_idempotence": 1.6140812046065088e-16,
+    "K0_invariance": 1.8560786844885707e-16,
+    "spectrum_defect": 4.884981308350689e-15,
+    "order": 48,
+    "dim_inv": 39,
+    "dim_non": 2052
+  },
+  "cpu": 5.0,
+  "end_utc": "2026-12-08T06:05:02.262449+00:00"
+}

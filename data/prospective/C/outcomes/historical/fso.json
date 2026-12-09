@@ -1,0 +1,33 @@
+{
+  "name": "fso",
+  "group": "historical",
+  "source": "c4_diagnostics\\fso.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0005172715820052033,
+    "minimum_bound": null,
+    "minimum_index": 426,
+    "minimum_neighborhood": [{
+        "rho": 1.084495077242313,
+        "amplitude": 97.1706648782009,
+        "stiffness": 0.0005172728786494278
+      }, {
+        "rho": 1.084651053576654,
+        "amplitude": 97.41049153950338,
+        "stiffness": 0.0005172715820052033
+      }, {
+        "rho": 1.0848070158908845,
+        "amplitude": 97.6503599612926,
+        "stiffness": 0.0005172717452386578
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00019547291986588,
+    "endpoint_refined": true,
+    "used_rows": 1668,
+    "total_rows": 1668
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "wjl",
+  "group": "historical",
+  "source": "c4_diagnostics\\wjl.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "timeout",
+    "minimum": -0.0010112767017309199,
+    "minimum_bound": "<=",
+    "minimum_index": 50,
+    "minimum_neighborhood": [{
+        "rho": 0.975212284274024,
+        "amplitude": 6.054680789798527,
+        "stiffness": -0.0010111041826649664
+      }, {
+        "rho": 0.9749025112804749,
+        "amplitude": 6.299671836308786,
+        "stiffness": -0.0010112767017309199
+      }, {
+        "rho": 0.9745935858098687,
+        "amplitude": 6.544743008522435,
+        "stiffness": -0.0010095203749329626
+      }],
+    "fold_rho": 0.978446904059283,
+    "dip": null,
+    "dip_lower_bound": 0.08655843371145189,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 1488,
+    "total_rows": 1488
+  }
+}

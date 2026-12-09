@@ -1,0 +1,33 @@
+{
+  "name": "wku",
+  "group": "prospective",
+  "source": "c1_paths\\wku.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.000764502541457794,
+    "minimum_bound": "<=",
+    "minimum_index": 39,
+    "minimum_neighborhood": [{
+        "rho": 1.0020033824578705,
+        "amplitude": 1.6016969609358884,
+        "stiffness": 0.0007683541742067215
+      }, {
+        "rho": 1.0023310159602774,
+        "amplitude": 1.8324713530630956,
+        "stiffness": 0.000764502541457794
+      }, {
+        "rho": 1.0026474067373616,
+        "amplitude": 2.068392126054254,
+        "stiffness": 0.000799120696961555
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 45,
+    "total_rows": 45
+  }
+}

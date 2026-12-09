@@ -1,0 +1,22 @@
+{
+  "name": "svp",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:06.132257+00:00",
+  "n": 1107,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "6b12c6dcf5082139153f32dd6a38497649e0057c63a4a934b5f652f8bce7d849",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": -2.1408721440247515e-17,
+  "p_gamma": 2.212437713106923e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 1.7878882559119027e-16,
+    "spectrum_defect": 4.9960036108132044e-15,
+    "order": 32,
+    "dim_inv": 34,
+    "dim_non": 1073
+  },
+  "cpu": 0.984375,
+  "end_utc": "2026-12-08T06:05:07.188067+00:00"
+}

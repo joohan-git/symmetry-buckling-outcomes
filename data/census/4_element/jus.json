@@ -1,0 +1,35 @@
+{
+  "name": "jus",
+  "extra_k": [[0.4942477592375377, 0.49523707578295867, 0.0017188888425219442]],
+  "crit_k_scan": [[3.995491008703101e-07, [0.5, 0.5, 0.0]], [3.9956091895885147e-07, [0.4942477592375377, 0.49523707578295867, 0.0017188888425219442]]],
+  "cpu_critk": 14.140625,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 2.7830586804201384e-07,
+    "cpu": 799.5,
+    "reached_r": 1.300073468083967,
+    "lin_bloch_first": 1.4356474180055487
+  },
+  "cpu_truth": 799.515625,
+  "p_inv_ratio": 1.0000000000003368,
+  "cosang": 0.07961827120900873,
+  "lin": {
+    "inv": 0.996767477397581,
+    "acoustic": 1.0834518101821897,
+    "bloch": 1.4196472168901215
+  },
+  "amp": {
+    "kind": "fail",
+    "r": null,
+    "why": "branch hop: load fell while lambda_inv rose"
+  },
+  "amp_trace_n": 33,
+  "rss": 308715520,
+  "cpu_pred": 63.984375
+}

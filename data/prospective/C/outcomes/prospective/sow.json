@@ -1,0 +1,29 @@
+{
+  "name": "sow",
+  "group": "prospective",
+  "source": "c1_paths\\sow.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "step_cap",
+    "minimum": -2.9333684667576627e-05,
+    "minimum_bound": "<=",
+    "minimum_index": 4000,
+    "minimum_neighborhood": [{
+        "rho": 1.0242596451919188,
+        "amplitude": 988.1041788688768,
+        "stiffness": -2.930796409084355e-05
+      }, {
+        "rho": 1.0242538153774685,
+        "amplitude": 988.3506969314905,
+        "stiffness": -2.9333684667576627e-05
+      }],
+    "fold_rho": 1.0270596162005594,
+    "dip": null,
+    "dip_lower_bound": 0.002805800823090898,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 4001,
+    "total_rows": 4001
+  }
+}

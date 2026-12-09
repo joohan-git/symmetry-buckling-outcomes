@@ -1,0 +1,33 @@
+{
+  "name": "vcv",
+  "group": "historical",
+  "source": "c4_diagnostics\\vcv.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0015356374631108523,
+    "minimum_bound": null,
+    "minimum_index": 46,
+    "minimum_neighborhood": [{
+        "rho": 0.9969531203330462,
+        "amplitude": 4.4852973388346635,
+        "stiffness": 0.0015358576552470145
+      }, {
+        "rho": 0.9974196495201753,
+        "amplitude": 4.727655455265748,
+        "stiffness": 0.0015356374631108523
+      }, {
+        "rho": 0.9978850147493026,
+        "amplitude": 4.970228287337115,
+        "stiffness": 0.0015383709430837385
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008371332522434383,
+    "endpoint_refined": true,
+    "used_rows": 489,
+    "total_rows": 489
+  }
+}

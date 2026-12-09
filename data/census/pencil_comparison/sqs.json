@@ -1,0 +1,63 @@
+{
+  "name": "sqs",
+  "p_gamma": 1.9783644758131345e-07,
+  "taylor_roots": {
+    "bloch": 0.4955071241731083,
+    "non": 1.0007305978458632,
+    "acoustic": 1.0007287671008405
+  },
+  "atlas_pencil_roots": {
+    "inv": 1.8743226290789492,
+    "non": 1.000000000000131,
+    "bloch": 0.4953448888922677,
+    "acoustic": 1.0
+  },
+  "saved_repair_differences": {
+    "bloch": 0.0,
+    "non": 0.0,
+    "acoustic": 0.0
+  },
+  "zero_eigenvalues": {
+    "inv": 0.9999999999999465,
+    "non": 0.9999999999974686,
+    "bloch": 0.9999999999979217,
+    "acoustic": 0.9999999999998987
+  },
+  "finite_difference_checks": [{
+      "h": 5e-05,
+      "relative_K1_difference": 1.1115538600709794e-08
+    }, {
+      "h": 2e-05,
+      "relative_K1_difference": 3.2791148512075144e-08
+    }],
+  "relative_tangent_family_difference": 0.005957702659000184,
+  "taylor_K1_normalized_extremal": [-0.999269935537463, 0.0006609853148563555],
+  "atlas_K1_normalized_extremal": [-0.9999999999998673, 0.0006603520276579035],
+  "symmetry": {
+    "projector_idempotence": 1.7453386361528454e-16,
+    "K0_invariance": 7.269551155264584e-16,
+    "spectrum_defect": 4.884981308350689e-15,
+    "order": 24,
+    "dim_inv": 23,
+    "dim_non": 538
+  },
+  "cpu": 35.6875,
+  "wall": 41.88998119998723,
+  "memory": {
+    "rss": 241823744,
+    "vms": 259350528,
+    "num_page_faults": 15459527,
+    "peak_wset": 254455808,
+    "wset": 241823744,
+    "peak_paged_pool": 636312,
+    "paged_pool": 636088,
+    "peak_nonpaged_pool": 45008,
+    "nonpaged_pool": 44192,
+    "pagefile": 259350528,
+    "peak_pagefile": 271708160,
+    "private": 259350528
+  },
+  "status": "ok",
+  "implementation_recovery": "Imported scipy.optimize.brentq explicitly; original missing-import error retained separately.",
+  "original_failed_attempt_cpu": 35.84375
+}

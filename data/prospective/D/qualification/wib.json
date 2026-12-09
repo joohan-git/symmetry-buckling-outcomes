@@ -1,0 +1,22 @@
+{
+  "name": "wib",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:04.981382+00:00",
+  "n": 963,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "c8fd4b539a74476b339029fdc4349f9dcf6e8d0c0523d6ef889b22d8ba24a7ba",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 1.1059442899235534e-17,
+  "p_gamma": 3.940024231760633e-07,
+  "symmetry": {
+    "projector_idempotence": 7.833894292622251e-17,
+    "K0_invariance": 2.773195158879598e-16,
+    "spectrum_defect": 8.215650382226158e-15,
+    "order": 16,
+    "dim_inv": 61,
+    "dim_non": 902
+  },
+  "cpu": 0.640625,
+  "end_utc": "2026-12-08T06:05:05.658723+00:00"
+}

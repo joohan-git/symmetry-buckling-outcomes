@@ -1,0 +1,15 @@
+{
+  "family": "ridge logistic; unweighted summed log loss + 0.5*sum(nonintercept_beta^2)",
+  "threshold": 0.5,
+  "feature_names": ["atlas_nontrivial", "log10_sector_gap_clipped_1e-6", "log10_abs_invariant_load_overlap_clipped_1e-6", "log2_point_group_order", "second_root_censored_at_1.6"],
+  "mean": [0.3333333333333333, -1.548425477495118, -2.667764320538075, 3.2995326579825, 0.08108108108108109],
+  "sd": [0.4714045207910313, 1.4406696240223809, 1.4262655653599283, 0.8980916059021683, 0.2729595929287051],
+  "beta": [0.7629513237858987, 1.7922226420588554, 0.6180181747001873, -0.6395287547632575, -0.06036019804013264, -0.29831633859923595],
+  "alpha": 0.02,
+  "training_n": 111,
+  "training_correct": 84,
+  "training_always_correct": 62,
+  "training_irrep_correct": 84,
+  "gradient_max": 6.874955271740646e-09,
+  "optimizer_message": "Desired error not necessarily achieved due to precision loss."
+}

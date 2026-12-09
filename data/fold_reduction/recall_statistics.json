@@ -1,0 +1,313 @@
+{
+  "B_statistics": {
+    "all": {
+      "C2": {
+        "n": 111,
+        "accuracy": 0.7477477477477478,
+        "confusion": [[26, 0, 0, 0], [0, 52, 4, 1], [0, 23, 5, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.9122807017543859, 0.17857142857142858],
+        "macro_recall": 0.6969507101086049,
+        "correct": 83,
+        "covered": 110,
+        "coverage_conditional_accuracy": 0.7545454545454545
+      },
+      "irrep": {
+        "n": 111,
+        "accuracy": 0.5585585585585585,
+        "confusion": [[26, 0, 0, 0], [21, 36, 0, 0], [27, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.631578947368421, 0.0],
+        "macro_recall": 0.543859649122807,
+        "correct": 62,
+        "covered": 111,
+        "coverage_conditional_accuracy": 0.5585585585585585
+      },
+      "LIN": {
+        "n": 111,
+        "accuracy": 0.5585585585585585,
+        "confusion": [[26, 0, 0, 0], [21, 36, 0, 0], [25, 3, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.631578947368421, 0.0],
+        "macro_recall": 0.543859649122807,
+        "correct": 62,
+        "covered": 111,
+        "coverage_conditional_accuracy": 0.5585585585585585
+      },
+      "pencil": {
+        "n": 111,
+        "accuracy": 0.5585585585585585,
+        "confusion": [[26, 0, 0, 0], [21, 36, 0, 0], [27, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.631578947368421, 0.0],
+        "macro_recall": 0.543859649122807,
+        "correct": 62,
+        "covered": 111,
+        "coverage_conditional_accuracy": 0.5585585585585585
+      }
+    },
+    "PD": {
+      "C2": {
+        "n": 72,
+        "accuracy": 0.6666666666666666,
+        "confusion": [[26, 0, 0, 0], [0, 17, 4, 0], [0, 20, 5, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.8095238095238095, 0.2],
+        "macro_recall": 0.6698412698412698,
+        "correct": 48,
+        "covered": 72,
+        "coverage_conditional_accuracy": 0.6666666666666666
+      },
+      "irrep": {
+        "n": 72,
+        "accuracy": 0.3611111111111111,
+        "confusion": [[26, 0, 0, 0], [21, 0, 0, 0], [25, 0, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.0, 0.0],
+        "macro_recall": 0.3333333333333333,
+        "correct": 26,
+        "covered": 72,
+        "coverage_conditional_accuracy": 0.3611111111111111
+      },
+      "LIN": {
+        "n": 72,
+        "accuracy": 0.3611111111111111,
+        "confusion": [[26, 0, 0, 0], [21, 0, 0, 0], [24, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.0, 0.0],
+        "macro_recall": 0.3333333333333333,
+        "correct": 26,
+        "covered": 72,
+        "coverage_conditional_accuracy": 0.3611111111111111
+      },
+      "pencil": {
+        "n": 72,
+        "accuracy": 0.3611111111111111,
+        "confusion": [[26, 0, 0, 0], [21, 0, 0, 0], [25, 0, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.0, 0.0],
+        "macro_recall": 0.3333333333333333,
+        "correct": 26,
+        "covered": 72,
+        "coverage_conditional_accuracy": 0.3611111111111111
+      }
+    },
+    "comparison": {
+      "C2": {
+        "n": 39,
+        "accuracy": 0.8974358974358975,
+        "confusion": [[0, 0, 0, 0], [0, 35, 0, 1], [0, 3, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 0.9722222222222222, 0.0],
+        "macro_recall": 0.4861111111111111,
+        "correct": 35,
+        "covered": 38,
+        "coverage_conditional_accuracy": 0.9210526315789473
+      },
+      "irrep": {
+        "n": 39,
+        "accuracy": 0.9230769230769231,
+        "confusion": [[0, 0, 0, 0], [0, 36, 0, 0], [2, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 1.0, 0.0],
+        "macro_recall": 0.5,
+        "correct": 36,
+        "covered": 39,
+        "coverage_conditional_accuracy": 0.9230769230769231
+      },
+      "LIN": {
+        "n": 39,
+        "accuracy": 0.9230769230769231,
+        "confusion": [[0, 0, 0, 0], [0, 36, 0, 0], [1, 2, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 1.0, 0.0],
+        "macro_recall": 0.5,
+        "correct": 36,
+        "covered": 39,
+        "coverage_conditional_accuracy": 0.9230769230769231
+      },
+      "pencil": {
+        "n": 39,
+        "accuracy": 0.9230769230769231,
+        "confusion": [[0, 0, 0, 0], [0, 36, 0, 0], [2, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 1.0, 0.0],
+        "macro_recall": 0.5,
+        "correct": 36,
+        "covered": 39,
+        "coverage_conditional_accuracy": 0.9230769230769231
+      }
+    },
+    "atlas_invariant": {
+      "C2": {
+        "n": 74,
+        "accuracy": 0.6486486486486487,
+        "confusion": [[26, 0, 0, 0], [0, 17, 4, 0], [0, 22, 5, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.8095238095238095, 0.18518518518518517],
+        "macro_recall": 0.6649029982363316,
+        "correct": 48,
+        "covered": 74,
+        "coverage_conditional_accuracy": 0.6486486486486487
+      },
+      "irrep": {
+        "n": 74,
+        "accuracy": 0.35135135135135137,
+        "confusion": [[26, 0, 0, 0], [21, 0, 0, 0], [27, 0, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.0, 0.0],
+        "macro_recall": 0.3333333333333333,
+        "correct": 26,
+        "covered": 74,
+        "coverage_conditional_accuracy": 0.35135135135135137
+      },
+      "LIN": {
+        "n": 74,
+        "accuracy": 0.35135135135135137,
+        "confusion": [[26, 0, 0, 0], [21, 0, 0, 0], [25, 2, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.0, 0.0],
+        "macro_recall": 0.3333333333333333,
+        "correct": 26,
+        "covered": 74,
+        "coverage_conditional_accuracy": 0.35135135135135137
+      },
+      "pencil": {
+        "n": 74,
+        "accuracy": 0.35135135135135137,
+        "confusion": [[26, 0, 0, 0], [21, 0, 0, 0], [27, 0, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [1.0, 0.0, 0.0],
+        "macro_recall": 0.3333333333333333,
+        "correct": 26,
+        "covered": 74,
+        "coverage_conditional_accuracy": 0.35135135135135137
+      }
+    },
+    "atlas_nontrivial": {
+      "C2": {
+        "n": 37,
+        "accuracy": 0.9459459459459459,
+        "confusion": [[0, 0, 0, 0], [0, 35, 0, 1], [0, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 0.9722222222222222, 0.0],
+        "macro_recall": 0.4861111111111111,
+        "correct": 35,
+        "covered": 36,
+        "coverage_conditional_accuracy": 0.9722222222222222
+      },
+      "irrep": {
+        "n": 37,
+        "accuracy": 0.972972972972973,
+        "confusion": [[0, 0, 0, 0], [0, 36, 0, 0], [0, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 1.0, 0.0],
+        "macro_recall": 0.5,
+        "correct": 36,
+        "covered": 37,
+        "coverage_conditional_accuracy": 0.972972972972973
+      },
+      "LIN": {
+        "n": 37,
+        "accuracy": 0.972972972972973,
+        "confusion": [[0, 0, 0, 0], [0, 36, 0, 0], [0, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 1.0, 0.0],
+        "macro_recall": 0.5,
+        "correct": 36,
+        "covered": 37,
+        "coverage_conditional_accuracy": 0.972972972972973
+      },
+      "pencil": {
+        "n": 37,
+        "accuracy": 0.972972972972973,
+        "confusion": [[0, 0, 0, 0], [0, 36, 0, 0], [0, 1, 0, 0]],
+        "rows": ["fold", "sector_change", "passage"],
+        "columns": ["fold", "sector_change", "passage", "abstain"],
+        "recall": [0.0, 1.0, 0.0],
+        "macro_recall": 0.5,
+        "correct": 36,
+        "covered": 37,
+        "coverage_conditional_accuracy": 0.972972972972973
+      }
+    }
+  },
+  "B_families": {
+    "all": {
+      "equal_family_weight": {
+        "C2": 0.7411003236245958,
+        "irrep": 0.5954692556634306,
+        "LIN": 0.5954692556634306,
+        "pencil": 0.5954692556634306
+      },
+      "leave_one_family_out": {
+        "sta,stb,stc,std,ste": {
+          "C2": 0.7358490566037735,
+          "irrep": 0.5849056603773585,
+          "LIN": 0.5849056603773585,
+          "pencil": 0.5849056603773585
+        },
+        "vcv,vcx,vcy": {
+          "C2": 0.7592592592592593,
+          "irrep": 0.5648148148148148,
+          "LIN": 0.5648148148148148,
+          "pencil": 0.5648148148148148
+        },
+        "wfs,wfu,wfy": {
+          "C2": 0.7407407407407407,
+          "irrep": 0.5740740740740741,
+          "LIN": 0.5740740740740741,
+          "pencil": 0.5740740740740741
+        }
+      }
+    },
+    "PD": {
+      "equal_family_weight": {
+        "C2": 0.645833333333333,
+        "irrep": 0.39583333333333315,
+        "LIN": 0.39583333333333315,
+        "pencil": 0.39583333333333315
+      },
+      "leave_one_family_out": {
+        "sta,stb,stc,std,ste": {
+          "C2": 0.6417910447761194,
+          "irrep": 0.3880597014925373,
+          "LIN": 0.3880597014925373,
+          "pencil": 0.3880597014925373
+        },
+        "vcv,vcx,vcy": {
+          "C2": 0.6811594202898551,
+          "irrep": 0.36231884057971014,
+          "LIN": 0.36231884057971014,
+          "pencil": 0.36231884057971014
+        },
+        "wfs,wfu,wfy": {
+          "C2": 0.6521739130434783,
+          "irrep": 0.37681159420289856,
+          "LIN": 0.37681159420289856,
+          "pencil": 0.37681159420289856
+        }
+      }
+    }
+  },
+  "B_retrospective_pass": false
+}

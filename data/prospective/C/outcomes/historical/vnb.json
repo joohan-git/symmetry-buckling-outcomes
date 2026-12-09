@@ -1,0 +1,33 @@
+{
+  "name": "vnb",
+  "group": "historical",
+  "source": "c4_diagnostics\\vnb.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.001816521820293409,
+    "minimum_bound": null,
+    "minimum_index": 286,
+    "minimum_neighborhood": [{
+        "rho": 1.1034617573819208,
+        "amplitude": 62.53717166560367,
+        "stiffness": 0.0018165263580425944
+      }, {
+        "rho": 1.1038161615462856,
+        "amplitude": 62.78322235467091,
+        "stiffness": 0.001816521820293409
+      }, {
+        "rho": 1.1041706284616815,
+        "amplitude": 63.029273908511655,
+        "stiffness": 0.0018165227013909305
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0004428652860812843,
+    "endpoint_refined": true,
+    "used_rows": 788,
+    "total_rows": 788
+  }
+}

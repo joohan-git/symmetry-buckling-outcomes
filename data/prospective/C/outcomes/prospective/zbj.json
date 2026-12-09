@@ -1,0 +1,33 @@
+{
+  "name": "zbj",
+  "group": "prospective",
+  "source": "c1_paths\\zbj.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0009113071184008784,
+    "minimum_bound": null,
+    "minimum_index": 350,
+    "minimum_neighborhood": [{
+        "rho": 1.0613069941869415,
+        "amplitude": 81.29854467298846,
+        "stiffness": 0.0009113074510434604
+      }, {
+        "rho": 1.0615295689079791,
+        "amplitude": 81.54770374157563,
+        "stiffness": 0.0009113071184008784
+      }, {
+        "rho": 1.0617521624176378,
+        "amplitude": 81.79686485100507,
+        "stiffness": 0.0009113077977289876
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00027706841259345083,
+    "endpoint_refined": false,
+    "used_rows": 1321,
+    "total_rows": 1321
+  }
+}

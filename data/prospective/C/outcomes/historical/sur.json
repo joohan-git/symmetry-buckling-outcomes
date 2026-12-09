@@ -1,0 +1,29 @@
+{
+  "name": "sur",
+  "group": "historical",
+  "source": "c4_diagnostics\\sur.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0013414131567535948,
+    "minimum_bound": null,
+    "minimum_index": 959,
+    "minimum_neighborhood": [{
+        "rho": 1.2999774316313712,
+        "amplitude": 230.7281730587713,
+        "stiffness": 0.0013414411856483757
+      }, {
+        "rho": 1.2999999999999956,
+        "amplitude": 230.7505964148338,
+        "stiffness": 0.0013414131567535948
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00024948726981488534,
+    "endpoint_refined": true,
+    "used_rows": 960,
+    "total_rows": 960
+  }
+}

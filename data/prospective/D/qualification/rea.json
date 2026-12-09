@@ -1,0 +1,22 @@
+{
+  "name": "rea",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:55.019551+00:00",
+  "n": 1005,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "a641c1921471648d94d2d01cf9ce0c88fe79f9b9e1ca098c62230afe1cd94bf7",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 2.0393952672590977e-26,
+  "p_gamma": 1.5123835357959892e-07,
+  "symmetry": {
+    "projector_idempotence": 1.6252000960812617e-16,
+    "K0_invariance": 2.732627262132647e-16,
+    "spectrum_defect": 5.10702591327572e-15,
+    "order": 48,
+    "dim_inv": 21,
+    "dim_non": 984
+  },
+  "cpu": 1.15625,
+  "end_utc": "2026-12-08T06:04:56.177875+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "eed",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:10.368723+00:00",
+  "n": 519,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "4d4dd2b90571c517dba5c467cf1f3e491084520efdb0b70d16124b4c82089740",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 4.734214951911032e-25,
+  "p_gamma": 7.726765208871878e-08,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 1.8868014183254152e-16,
+    "spectrum_defect": 8.881784197001252e-15,
+    "order": 16,
+    "dim_inv": 32,
+    "dim_non": 487
+  },
+  "cpu": 0.203125,
+  "end_utc": "2026-12-08T06:05:10.583500+00:00"
+}

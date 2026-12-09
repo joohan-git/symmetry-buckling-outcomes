@@ -1,0 +1,22 @@
+{
+  "name": "cbo",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:07:01.374583+00:00",
+  "n": 1011,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "d1c29714c60fb06938d0d8aed9a6746a702e2b23d511b7272bae069278a43573",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 0.9999999999999998,
+  "p_gamma": 1.4277537344901122e-07,
+  "symmetry": {
+    "projector_idempotence": 2.1346592706640826e-16,
+    "K0_invariance": 7.097929267646075e-16,
+    "spectrum_defect": 1.3433698597964394e-14,
+    "order": 24,
+    "dim_inv": 43,
+    "dim_non": 968
+  },
+  "cpu": 1.046875,
+  "end_utc": "2026-12-08T06:07:02.471103+00:00"
+}

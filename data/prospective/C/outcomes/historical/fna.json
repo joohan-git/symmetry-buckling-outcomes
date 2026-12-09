@@ -1,0 +1,29 @@
+{
+  "name": "fna",
+  "group": "historical",
+  "source": "c4_diagnostics\\fna.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0011283662198337911,
+    "minimum_bound": null,
+    "minimum_index": 806,
+    "minimum_neighborhood": [{
+        "rho": 1.2996326935789697,
+        "amplitude": 192.912273726515,
+        "stiffness": 0.0011284559812475407
+      }, {
+        "rho": 1.2999999999999998,
+        "amplitude": 193.1585192550451,
+        "stiffness": 0.0011283662198337911
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0003720704039360534,
+    "endpoint_refined": true,
+    "used_rows": 807,
+    "total_rows": 807
+  }
+}

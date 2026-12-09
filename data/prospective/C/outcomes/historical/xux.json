@@ -1,0 +1,33 @@
+{
+  "name": "xux",
+  "group": "historical",
+  "source": "c4_diagnostics\\xux.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0011339873925387861,
+    "minimum_bound": null,
+    "minimum_index": 50,
+    "minimum_neighborhood": [{
+        "rho": 0.9852968358069993,
+        "amplitude": 5.729816071273274,
+        "stiffness": -0.0011318400446776325
+      }, {
+        "rho": 0.9851078179451264,
+        "amplitude": 5.973406769598933,
+        "stiffness": -0.0011339873925387861
+      }, {
+        "rho": 0.9849197254462867,
+        "amplitude": 6.216943913624026,
+        "stiffness": -0.0011325245288013146
+      }],
+    "fold_rho": 0.9869902136665009,
+    "dip": 0.016197020075046753,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 7.490124465103776e-08,
+    "endpoint_refined": true,
+    "used_rows": 335,
+    "total_rows": 335
+  }
+}

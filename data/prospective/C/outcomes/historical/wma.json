@@ -1,0 +1,33 @@
+{
+  "name": "wma",
+  "group": "historical",
+  "source": "c4_diagnostics\\wma.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0016008949103146226,
+    "minimum_bound": null,
+    "minimum_index": 50,
+    "minimum_neighborhood": [{
+        "rho": 1.0012707125706704,
+        "amplitude": 5.330078807993399,
+        "stiffness": 0.0016014917919461888
+      }, {
+        "rho": 1.001763963619539,
+        "amplitude": 5.5732711168393925,
+        "stiffness": 0.0016008949103146226
+      }, {
+        "rho": 1.0022559977193295,
+        "amplitude": 5.8166630163950375,
+        "stiffness": 0.0016013109425783586
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0006510526715304277,
+    "endpoint_refined": true,
+    "used_rows": 581,
+    "total_rows": 581
+  }
+}

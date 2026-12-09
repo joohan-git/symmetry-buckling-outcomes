@@ -1,0 +1,38 @@
+{
+  "name": "umo",
+  "start_utc": "2026-12-07T15:25:27.494051+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 43.046875,
+  "truth": {
+    "first_type": "k:0.5,0.5,0",
+    "first_class": "bloch",
+    "first_r": 0.4846261407106435,
+    "tie_classes": ["bloch"],
+    "events": [["k:0.5,0.5,0", 0.4846261407106435, 0.4845306118708991], ["k:0,0.5,0", 0.48462614071649807, 0.48453061187682145], ["k:0.5,0,0", 0.48462614071720644, 0.4845306118774613]],
+    "source": "recomputed",
+    "status": "stopped_after_first_loss",
+    "p_ref": 8.014770225016042e-08,
+    "cpu": 10.0,
+    "reached_r": 0.5313231815784314,
+    "lin_bloch_first": 0.48446176893158704
+  },
+  "target": true,
+  "cpu": 53.0625,
+  "wall": 57.79321460000938,
+  "end_utc": "2026-12-07T15:26:25.286752+00:00",
+  "memory": {
+    "rss": 199155712,
+    "vms": 248696832,
+    "num_page_faults": 406834120,
+    "peak_wset": 389685248,
+    "wset": 199155712,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 46776,
+    "nonpaged_pool": 44736,
+    "pagefile": 248696832,
+    "peak_pagefile": 407732224,
+    "private": 248696832
+  }
+}

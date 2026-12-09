@@ -1,0 +1,129 @@
+{
+  "cohorts": {
+    "evaluation72": {
+      "n": 72,
+      "counts": {
+        "passage": 25,
+        "fold": 26,
+        "sector_change": 21
+      },
+      "names": ["apo", "bpf", "cco", "ceg", "cep", "ceq", "ces", "cml", "crg", "dag", "dmc", "ecp", "fna", "fnr", "fsk", "fso", "htp", "jhw", "jjt", "jus", "knb", "knc", "lil", "lim", "lom", "lvt", "mab", "mgz", "msp", "ncd", "nia", "nob", "not", "ooc", "oof", "pht", "smb", "snx", "sqc", "sta", "stb", "stc", "std", "ste", "sur", "tav", "tfv", "thl", "txs", "uon", "vcv", "vcx", "vcy", "vma", "vmy", "vnb", "vne", "wfs", "wfu", "wfy", "wha", "wjl", "wjo", "wkf", "wma", "wnj", "wys", "xft", "xux", "yyz", "zbb", "zbo"]
+    },
+    "complete75": {
+      "n": 75,
+      "counts": {
+        "passage": 25,
+        "fold": 26,
+        "sector_change": 24
+      },
+      "names": ["apo", "bpf", "cco", "ceg", "cep", "ceq", "ces", "cml", "crg", "dag", "dmc", "ecp", "fna", "fnr", "fsk", "fso", "htp", "jhw", "jjt", "jus", "knb", "knc", "lil", "lim", "lom", "lvt", "mab", "mgz", "msp", "ncd", "nia", "nob", "not", "ooc", "oof", "pht", "smb", "snx", "sqc", "sta", "stb", "stc", "std", "ste", "sur", "tav", "tfv", "thl", "txs", "uon", "vcv", "vcx", "vcy", "vma", "vmy", "vnb", "vne", "wfd", "wff", "wfs", "wft", "wfu", "wfy", "wha", "wjl", "wjo", "wkf", "wma", "wnj", "wys", "xft", "xux", "yyz", "zbb", "zbo"]
+    },
+    "partial_event76": {
+      "n": 76,
+      "counts": {
+        "passage": 25,
+        "fold": 27,
+        "sector_change": 24
+      },
+      "names": ["apo", "bpf", "cco", "ceg", "cep", "ceq", "ces", "cml", "crg", "dag", "dmc", "ecp", "fna", "fnr", "fsk", "fso", "htp", "jhw", "jjt", "jus", "knb", "knc", "lil", "lim", "lom", "lvt", "mab", "mgz", "msp", "ncd", "nia", "nob", "not", "ooc", "oof", "pht", "smb", "snx", "sol", "sqc", "sta", "stb", "stc", "std", "ste", "sur", "tav", "tfv", "thl", "txs", "uon", "vcv", "vcx", "vcy", "vma", "vmy", "vnb", "vne", "wfd", "wff", "wfs", "wft", "wfu", "wfy", "wha", "wjl", "wjo", "wkf", "wma", "wnj", "wys", "xft", "xux", "yyz", "zbb", "zbo"]
+    },
+    "all78": {
+      "n": 78,
+      "strict_censored": ["sol", "tcb", "utp"],
+      "strict_bounds": {
+        "fold": [26, 29],
+        "sector_change": [24, 27],
+        "passage": [25, 28]
+      },
+      "partial_event_unknown": ["tcb", "utp"],
+      "partial_event_bounds": {
+        "fold": [27, 29],
+        "sector_change": [24, 26],
+        "passage": [25, 27]
+      }
+    },
+    "excluded_records": {
+      "sol": {
+        "first_type": "inv",
+        "first_class": "inv",
+        "first_r": 0.9930031125720834,
+        "tie_classes": ["inv"],
+        "events": [["inv", 0.9930031125720834, 2.6269845528575795], ["fold", 0.9930031125720914, 2.6269845533166825]],
+        "source": "recomputed",
+        "status": "timeout",
+        "p_ref": 7.278403858506056e-07,
+        "cpu": 1500.34375,
+        "reached_r": 1.2496331755497823,
+        "lin_bloch_first": 1.077076416663768
+      },
+      "tcb": {
+        "first_type": "none",
+        "first_class": "none",
+        "first_r": null,
+        "tie_classes": ["none"],
+        "events": [],
+        "source": "recomputed",
+        "status": "step_cap",
+        "p_ref": 1.8883494233869442e-07,
+        "cpu": 218.609375,
+        "reached_r": 1.1524758523104,
+        "lin_bloch_first": 2.6959222833479037
+      },
+      "utp": {
+        "first_type": "none",
+        "first_class": "none",
+        "first_r": null,
+        "tie_classes": ["none"],
+        "events": [],
+        "source": "recomputed",
+        "status": "step_cap",
+        "p_ref": 2.4334649788916078e-08,
+        "cpu": 537.25,
+        "reached_r": 1.077812167461413,
+        "lin_bloch_first": 1.0544179787539427
+      },
+      "wfd": {
+        "first_type": "non",
+        "first_class": "non",
+        "first_r": 1.0599286514450688,
+        "tie_classes": ["non"],
+        "events": [["non", 1.0599286514450688, 7.493788869528256]],
+        "source": "recomputed",
+        "status": "stopped_after_first_loss",
+        "p_ref": 1.2981574821054258e-06,
+        "cpu": 68.9375,
+        "reached_r": 1.0630967343384672,
+        "lin_bloch_first": 1.9023381960125278
+      },
+      "wff": {
+        "first_type": "acoustic",
+        "first_class": "acoustic",
+        "first_r": 1.0011190685980174,
+        "tie_classes": ["acoustic", "non"],
+        "events": [["acoustic", 1.0011190685980174, 2.318245366282516], ["non", 1.0011190685662448, 2.3182453698521734]],
+        "source": "recomputed",
+        "status": "stopped_after_first_loss",
+        "p_ref": 1.8672271389522885e-06,
+        "cpu": 49.03125,
+        "reached_r": 1.0036507299458337,
+        "lin_bloch_first": 1.1376765940591862
+      },
+      "wft": {
+        "first_type": "acoustic",
+        "first_class": "acoustic",
+        "first_r": 0.9915626036996525,
+        "tie_classes": ["acoustic", "non"],
+        "events": [["acoustic", 0.9915626036996525, 1.5065522616704368], ["non", 0.9915626036997263, 1.5065522616915685], ["fold", 0.9916300900872782, 1.6455836995381214], ["inv", 0.9916300900872801, 1.6455836995806796]],
+        "source": "recomputed",
+        "status": "stopped_after_first_loss",
+        "p_ref": 1.5005403138783495e-06,
+        "cpu": 63.453125,
+        "reached_r": 0.9937546630907849,
+        "lin_bloch_first": 1.248251154254795
+      }
+    },
+    "LIN_all78_strict_correct_bounds": [26, 29],
+    "LIN_evaluation75_strict_correct_bounds": [26, 29],
+    "LIN_all78_partial_event_correct_bounds": [27, 29]
+  }
+}

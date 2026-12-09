@@ -1,0 +1,33 @@
+{
+  "name": "pht",
+  "group": "historical",
+  "source": "c4_diagnostics\\pht.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0007124653664500637,
+    "minimum_bound": null,
+    "minimum_index": 41,
+    "minimum_neighborhood": [{
+        "rho": 0.9908933162979627,
+        "amplitude": 2.997512813160492,
+        "stiffness": -0.0007056532101872
+      }, {
+        "rho": 0.9907521833580988,
+        "amplitude": 3.2425843102245397,
+        "stiffness": -0.0007124653664500637
+      }, {
+        "rho": 0.990616040036438,
+        "amplitude": 3.4874651771971608,
+        "stiffness": -0.000689949591437292
+      }],
+    "fold_rho": 0.9912703083648505,
+    "dip": 0.0014283135792061419,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 3.5303726644286826e-06,
+    "endpoint_refined": true,
+    "used_rows": 56,
+    "total_rows": 56
+  }
+}

@@ -1,0 +1,14 @@
+name,rho,detected,irrep,atlas_class,atlas_kind
+wku,1.0019553752703365,False,invariant,PD+LE,homogeneous_acoustic_tie
+wkx,0.6548516278537351,True,nontrivial,micro,Bloch
+thi,0.21008833079204042,True,nontrivial,micro,Bloch
+ter,0.643467784244273,True,nontrivial,micro,Bloch
+umo,0.4846261407106435,True,nontrivial,micro,Bloch
+vmj,0.6886622255884288,True,nontrivial,micro,Bloch
+wfe,1.0100976924194442,False,invariant,PD+LE,homogeneous_acoustic_tie
+wke,0.6010829382226837,True,nontrivial,micro,Bloch
+wkc,0.7077566870557405,True,nontrivial,micro,Bloch
+tch,0.8948804913587001,True,nontrivial,micro,Bloch
+cai,0.9130153361976743,True,nontrivial,micro,Bloch
+gpu,0.998928228998551,True,nontrivial,PD+LE,homogeneous_acoustic_tie
+sqq,0.6456562050942563,True,nontrivial,micro,Bloch

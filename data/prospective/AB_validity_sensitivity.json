@@ -1,0 +1,19 @@
+{
+  "AB_partial_event_sensitivity": {
+    "n": 37,
+    "outcomes": {
+      "passage": 10,
+      "sector_change": 23,
+      "fold": 4
+    },
+    "C1": 31,
+    "irrep_binary": 32,
+    "always_trust": 25,
+    "fold_selector_correct": 34,
+    "never_fold_correct": 33,
+    "fold_recall": [2, 4],
+    "sow_rho": 1.0270596162005594,
+    "C2_class_correct": 23,
+    "symmetry_class_correct": 24
+  }
+}

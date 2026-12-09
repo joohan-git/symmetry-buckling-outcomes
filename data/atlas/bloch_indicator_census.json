@@ -1,0 +1,9 @@
+{
+  "bloch": {
+    "matrix": [[20, 0], [8, 83]],
+    "misses": ["fna", "std", "txs", "uon", "vcv", "vmy", "wha", "wma"],
+    "sensitivity": 0.7142857142857143,
+    "specificity": 1.0,
+    "tie_extra": ["alj", "elb"]
+  }
+}

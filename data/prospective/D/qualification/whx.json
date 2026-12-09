@@ -1,0 +1,22 @@
+{
+  "name": "whx",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:54.038622+00:00",
+  "n": 963,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "714e79cb0ddb666e4b803498b8978f72a9f3d51955cbe14ddb459a81d415000a",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 0.9999999999999999,
+  "p_gamma": 1.9739817387349116e-07,
+  "symmetry": {
+    "projector_idempotence": 7.595299335475556e-17,
+    "K0_invariance": 2.3307096569607645e-16,
+    "spectrum_defect": 1.1435297153639112e-14,
+    "order": 16,
+    "dim_inv": 61,
+    "dim_non": 902
+  },
+  "cpu": 0.640625,
+  "end_utc": "2026-12-08T06:06:54.699774+00:00"
+}

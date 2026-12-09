@@ -1,0 +1,207 @@
+{
+  "utc": "2026-12-07T15:34:51.056143+00:00",
+  "protocol_sha256": "[internal checksum omitted]",
+  "files": [{
+      "name": "hex",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "gwg",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "bsn",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": true
+    }, {
+      "name": "sit",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": true
+    }, {
+      "name": "vmr",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "ecu",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "vcs",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "cai",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "sow",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "zbj",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "ncj",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "smk",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "fsb",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "feb",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "tcg",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "bpq",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "loh",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "yfh",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "nkc",
+      "sha256": "[internal checksum omitted]",
+      "status": "numerical_abstention",
+      "nonblind": false
+    }, {
+      "name": "hxc",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "ske",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": true
+    }, {
+      "name": "vmj",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "pyr",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "rna",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "umo",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "vcj",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "vni",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "tch",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "wkc",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "wke",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "wkx",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "wfe",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "eld",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "pys",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "ter",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "thi",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "gpu",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "sqq",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "wku",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": false
+    }, {
+      "name": "thn",
+      "sha256": "[internal checksum omitted]",
+      "status": "complete",
+      "nonblind": true
+    }],
+  "all_outcomes_unread": true,
+  "known_nonblind": ["thn", "ske", "sit", "bsn"]
+}

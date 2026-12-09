@@ -1,0 +1,29 @@
+{
+  "name": "cml",
+  "group": "historical",
+  "source": "c4_diagnostics\\cml.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0011418304762113138,
+    "minimum_bound": null,
+    "minimum_index": 1051,
+    "minimum_neighborhood": [{
+        "rho": 1.2997514204973506,
+        "amplitude": 258.3590339813099,
+        "stiffness": 0.0011419272271104499
+      }, {
+        "rho": 1.2999999999999978,
+        "amplitude": 258.58255503285295,
+        "stiffness": 0.0011418304762113138
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0002775063842637149,
+    "endpoint_refined": true,
+    "used_rows": 1052,
+    "total_rows": 1052
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "ecu",
+  "group": "prospective",
+  "source": "c1_paths\\ecu.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -9.834452740424321e-05,
+    "minimum_bound": null,
+    "minimum_index": 39,
+    "minimum_neighborhood": [{
+        "rho": 0.9973731897387,
+        "amplitude": 1.8275071578820998,
+        "stiffness": -2.9775824854961243e-05
+      }, {
+        "rho": 0.9973531237258799,
+        "amplitude": 2.0613954388026308,
+        "stiffness": -9.834452740424321e-05
+      }, {
+        "rho": 0.9973272147092339,
+        "amplitude": 2.298930633364385,
+        "stiffness": -9.216710209320261e-05
+      }],
+    "fold_rho": 0.9973741297116231,
+    "dip": 6.992092876989542e-05,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 4.899434507987799e-06,
+    "endpoint_refined": false,
+    "used_rows": 43,
+    "total_rows": 823
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "cez",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:33.504161+00:00",
+  "n": 771,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "bfbe7b50318f10d8203d5507d2a9e70ef2e1d9f1044046fc5da8d14ba4c9c320",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 0.9999999999999998,
+  "p_gamma": 1.662276505478056e-07,
+  "symmetry": {
+    "projector_idempotence": 1.484344470491904e-16,
+    "K0_invariance": 8.716074046041529e-16,
+    "spectrum_defect": 5.329070518200751e-15,
+    "order": 24,
+    "dim_inv": 29,
+    "dim_non": 742
+  },
+  "cpu": 0.421875,
+  "end_utc": "2026-12-08T06:05:33.948013+00:00"
+}

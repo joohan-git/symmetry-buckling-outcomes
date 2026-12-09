@@ -1,0 +1,29 @@
+{
+  "name": "cai",
+  "group": "prospective",
+  "source": "c1_paths\\cai.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.7274585642838011,
+    "minimum_bound": "<=",
+    "minimum_index": 22,
+    "minimum_neighborhood": [{
+        "rho": 0.9113428522373145,
+        "amplitude": 0.9104369100930028,
+        "stiffness": 0.7304152026853689
+      }, {
+        "rho": 0.9213429065973849,
+        "amplitude": 0.9204169891179113,
+        "stiffness": 0.7274585642838011
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 23,
+    "total_rows": 23
+  }
+}

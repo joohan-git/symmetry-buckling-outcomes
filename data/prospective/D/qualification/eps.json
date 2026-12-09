@@ -1,0 +1,22 @@
+{
+  "name": "eps",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:42.278088+00:00",
+  "n": 759,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "2e81d2ff6c69972513c2ad9bbfbddfa15691f413bfd6123383e087b85afaab8c",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 1.0901252653367475e-29,
+  "p_gamma": 2.707132324493455e-07,
+  "symmetry": {
+    "projector_idempotence": 1.1890302582288282e-16,
+    "K0_invariance": 2.1481515907984418e-16,
+    "spectrum_defect": 4.107825191113079e-15,
+    "order": 48,
+    "dim_inv": 14,
+    "dim_non": 745
+  },
+  "cpu": 0.640625,
+  "end_utc": "2026-12-08T06:04:42.936002+00:00"
+}

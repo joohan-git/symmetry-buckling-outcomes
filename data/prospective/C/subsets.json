@@ -1,0 +1,32 @@
+{
+  "C4": {
+    "historical": {
+      "total": 72,
+      "complete_observations": 67,
+      "pairs": 66,
+      "incomplete_reasons": {
+        "step_cap": 1,
+        "timeout": 4
+      },
+      "incomplete_names": ["msp", "nob", "wjl", "yyz", "zbo"],
+      "rejected_predictions": ["vcy"],
+      "negative_paired_names": ["bpf", "cco", "ceg", "ces", "ecp", "htp", "jhw", "knc", "lim", "lom", "lvt", "ncd", "ooc", "oof", "pht", "smb", "sqc", "tav", "tfv", "vcx", "wkf", "wnj", "wys", "xft", "xux"],
+      "negative_complete_rejected": []
+    },
+    "prospective": {
+      "total": 40,
+      "complete_observations": 12,
+      "pairs": 10,
+      "incomplete_reasons": {
+        "stopped_after_first_loss": 23,
+        "step_cap": 2,
+        "timeout": 2,
+        "fold_passed": 1
+      },
+      "incomplete_names": ["ske", "bsn", "nkc", "wku", "wkx", "sow", "thi", "ter", "vni", "umo", "bpq", "vmj", "wfe", "wke", "fsb", "wkc", "smk", "gwg", "tch", "yfh", "hex", "pyr", "loh", "cai", "gpu", "hxc", "rna", "sqq"],
+      "rejected_predictions": ["tcg", "ecu"],
+      "negative_paired_names": [],
+      "negative_complete_rejected": ["tcg", "ecu"]
+    }
+  }
+}

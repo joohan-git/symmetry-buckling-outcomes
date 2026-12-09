@@ -1,0 +1,33 @@
+{
+  "name": "cco",
+  "group": "historical",
+  "source": "c4_diagnostics\\cco.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.004399529875414576,
+    "minimum_bound": null,
+    "minimum_index": 38,
+    "minimum_neighborhood": [{
+        "rho": 0.9822267765976759,
+        "amplitude": 2.2086071518119437,
+        "stiffness": -0.004322639805745851
+      }, {
+        "rho": 0.9810789312690474,
+        "amplitude": 2.4505422440031404,
+        "stiffness": -0.004399529875414576
+      }, {
+        "rho": 0.9799714363892165,
+        "amplitude": 2.693433196052987,
+        "stiffness": -0.0043622086956699325
+      }],
+    "fold_rho": 0.9856644076308203,
+    "dip": 0.029222214596373197,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 4.795368514498577e-07,
+    "endpoint_refined": true,
+    "used_rows": 125,
+    "total_rows": 125
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "bpf",
+  "group": "historical",
+  "source": "c4_diagnostics\\bpf.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.001160835685952758,
+    "minimum_bound": null,
+    "minimum_index": 71,
+    "minimum_neighborhood": [{
+        "rho": 0.9681219144757426,
+        "amplitude": 11.840881703594926,
+        "stiffness": -0.0011606233402401897
+      }, {
+        "rho": 0.9679381471159801,
+        "amplitude": 12.085431505154936,
+        "stiffness": -0.001160835685952758
+      }, {
+        "rho": 0.9677545697863963,
+        "amplitude": 12.330038224617022,
+        "stiffness": -0.0011604885123809076
+      }],
+    "fold_rho": 0.972159286128103,
+    "dip": 0.07893350970944868,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.4110025087509257e-09,
+    "endpoint_refined": true,
+    "used_rows": 2407,
+    "total_rows": 2407
+  }
+}

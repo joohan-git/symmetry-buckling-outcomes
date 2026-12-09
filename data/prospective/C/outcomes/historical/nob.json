@@ -1,0 +1,33 @@
+{
+  "name": "nob",
+  "group": "historical",
+  "source": "c4_diagnostics\\nob.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "timeout",
+    "minimum": -0.0002830466174274248,
+    "minimum_bound": "<=",
+    "minimum_index": 110,
+    "minimum_neighborhood": [{
+        "rho": 0.9887872771835348,
+        "amplitude": 20.812279330489577,
+        "stiffness": -0.0002830375876963665
+      }, {
+        "rho": 0.9887463160347197,
+        "amplitude": 21.058197579767963,
+        "stiffness": -0.0002830466174274248
+      }, {
+        "rho": 0.9887053667007069,
+        "amplitude": 21.304148903807246,
+        "stiffness": -0.0002830228444954478
+      }],
+    "fold_rho": 0.9905199622748164,
+    "dip": null,
+    "dip_lower_bound": 0.07979378244566393,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 3786,
+    "total_rows": 3786
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "cep",
+  "group": "historical",
+  "source": "c4_diagnostics\\cep.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0027181151880231865,
+    "minimum_bound": null,
+    "minimum_index": 473,
+    "minimum_neighborhood": [{
+        "rho": 1.299743909489292,
+        "amplitude": 110.11983038599605,
+        "stiffness": 0.00271864557421764
+      }, {
+        "rho": 1.2999999999999998,
+        "amplitude": 110.24181812794127,
+        "stiffness": 0.0027181151880231865
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0005223553502993195,
+    "endpoint_refined": true,
+    "used_rows": 474,
+    "total_rows": 474
+  }
+}

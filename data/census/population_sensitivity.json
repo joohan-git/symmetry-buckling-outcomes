@@ -1,0 +1,425 @@
+{
+  "leave_one_space_group_out": {
+    "P 62 2 2": {
+      "n_PD": 70,
+      "n_other": 37,
+      "correct_PD": 25,
+      "correct_other": 34,
+      "difference": 0.5617760617760619,
+      "p": 1.0107637408760248e-08
+    },
+    "I m m m": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "C c c m": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "P b c n": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5516483516483517,
+      "p": 6.69617331771646e-09
+    },
+    "P m n a": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5659340659340659,
+      "p": 4.463759711142118e-09
+    },
+    "C m c a": {
+      "n_PD": 70,
+      "n_other": 38,
+      "correct_PD": 24,
+      "correct_other": 35,
+      "difference": 0.5781954887218045,
+      "p": 3.435049488990389e-09
+    },
+    "I 1 2/a 1": {
+      "n_PD": 71,
+      "n_other": 37,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5797487628473543,
+      "p": 1.9793320806804584e-09
+    },
+    "P 63/m": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5709642470205851,
+      "p": 2.062340591364592e-09
+    },
+    "P 6/m c c": {
+      "n_PD": 72,
+      "n_other": 37,
+      "correct_PD": 26,
+      "correct_other": 34,
+      "difference": 0.5578078078078079,
+      "p": 1.147636845698004e-08
+    },
+    "I 41/a m d:2": {
+      "n_PD": 70,
+      "n_other": 38,
+      "correct_PD": 24,
+      "correct_other": 35,
+      "difference": 0.5781954887218045,
+      "p": 3.435049488990389e-09
+    },
+    "P n n n:2": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "P 64 2 2": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "C 1 2/m 1": {
+      "n_PD": 69,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5607580824972129,
+      "p": 4.849019100143667e-09
+    },
+    "I -4": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "P -3 m 1": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5709642470205851,
+      "p": 2.062340591364592e-09
+    },
+    "P 32 2 1": {
+      "n_PD": 70,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5759398496240601,
+      "p": 1.1323492328170358e-09
+    },
+    "P -4 n 2": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5709642470205851,
+      "p": 2.062340591364592e-09
+    },
+    "C 1 2/c 1": {
+      "n_PD": 67,
+      "n_other": 39,
+      "correct_PD": 24,
+      "correct_other": 36,
+      "difference": 0.5648679678530426,
+      "p": 4.348897576474404e-09
+    },
+    "P b c a": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "I -4 2 m": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "P 42/m n m": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5659340659340659,
+      "p": 4.463759711142118e-09
+    },
+    "P 1 21 1": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "P -4 21 c": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5516483516483517,
+      "p": 6.69617331771646e-09
+    },
+    "P -6 m 2": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "I 41 2 2": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "P 42/m m c": {
+      "n_PD": 71,
+      "n_other": 37,
+      "correct_PD": 25,
+      "correct_other": 34,
+      "difference": 0.566806242862581,
+      "p": 1.0063738302618825e-08
+    },
+    "I -4 m 2": {
+      "n_PD": 71,
+      "n_other": 38,
+      "correct_PD": 25,
+      "correct_other": 35,
+      "difference": 0.5689399555226093,
+      "p": 4.142103509497286e-09
+    },
+    "P 1 21/c 1": {
+      "n_PD": 68,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5407239819004526,
+      "p": 1.537987044137926e-08
+    },
+    "C m c m": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5659340659340659,
+      "p": 4.463759711142118e-09
+    },
+    "P 61 2 2": {
+      "n_PD": 67,
+      "n_other": 36,
+      "correct_PD": 24,
+      "correct_other": 33,
+      "difference": 0.558457711442786,
+      "p": 2.1655287716856374e-08
+    },
+    "I 41 m d": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5709642470205851,
+      "p": 2.062340591364592e-09
+    },
+    "C 1 2 1": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "P 63/m m c": {
+      "n_PD": 65,
+      "n_other": 37,
+      "correct_PD": 26,
+      "correct_other": 34,
+      "difference": 0.518918918918919,
+      "p": 2.00691320379251e-07
+    },
+    "P 4/m m m": {
+      "n_PD": 72,
+      "n_other": 35,
+      "correct_PD": 26,
+      "correct_other": 32,
+      "difference": 0.5531746031746032,
+      "p": 2.6864667824737524e-08
+    },
+    "C m c 21": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "R 3 m:H": {
+      "n_PD": 71,
+      "n_other": 38,
+      "correct_PD": 25,
+      "correct_other": 35,
+      "difference": 0.5689399555226093,
+      "p": 4.142103509497286e-09
+    },
+    "P a -3": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5862573099415205,
+      "p": 7.859500743403809e-10
+    },
+    "R -3 m:H": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5516483516483517,
+      "p": 6.69617331771646e-09
+    },
+    "I 21 21 21": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "P 6/m m m": {
+      "n_PD": 71,
+      "n_other": 33,
+      "correct_PD": 26,
+      "correct_other": 30,
+      "difference": 0.5428937259923174,
+      "p": 1.3612086638875358e-07
+    },
+    "P n m a": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "P -6 2 c": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5516483516483517,
+      "p": 6.69617331771646e-09
+    },
+    "P -3 1 c": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "R 3 2:H": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5709642470205851,
+      "p": 2.062340591364592e-09
+    },
+    "P 1 2/c 1": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5709642470205851,
+      "p": 2.062340591364592e-09
+    },
+    "I 4 3 2": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    },
+    "I m m a": {
+      "n_PD": 69,
+      "n_other": 38,
+      "correct_PD": 24,
+      "correct_other": 35,
+      "difference": 0.5732265446224256,
+      "p": 3.6349728993690986e-09
+    },
+    "P -6 2 m": {
+      "n_PD": 70,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5659340659340659,
+      "p": 4.463759711142118e-09
+    },
+    "P 4/m n c": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 25,
+      "correct_other": 36,
+      "difference": 0.5709642470205851,
+      "p": 2.062340591364592e-09
+    },
+    "P -3 1 m": {
+      "n_PD": 71,
+      "n_other": 39,
+      "correct_PD": 26,
+      "correct_other": 36,
+      "difference": 0.5568797399783316,
+      "p": 5.437903830374558e-09
+    },
+    "P n n a": {
+      "n_PD": 72,
+      "n_other": 38,
+      "correct_PD": 26,
+      "correct_other": 35,
+      "difference": 0.5599415204678362,
+      "p": 5.509311389218993e-09
+    }
+  },
+  "difference_range": [0.518918918918919, 0.5862573099415205],
+  "max_leave_group_p": 2.00691320379251e-07,
+  "drop_sqc_sensitivity": {
+    "n_PD": 71,
+    "n_other": 39,
+    "correct_PD": 25,
+    "correct_other": 36,
+    "difference": 0.5709642470205851,
+    "p": 2.062340591364592e-09
+  },
+  "knc_sqc_point_matches": 0,
+  "knc_sqc_edge_matches": [],
+  "scope": "geometric equivalence restricted to metric-preserving signed axis permutations; same linear pressure is not proof of duplicate topology"
+}

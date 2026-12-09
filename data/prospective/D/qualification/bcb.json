@@ -1,0 +1,22 @@
+{
+  "name": "bcb",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:09.948493+00:00",
+  "n": 675,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "eaec0b307a6cf64cf6c1e68e04678513f8d9178c7ccf2704bfcdaea8e4cf1013",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 4.920821635549163e-25,
+  "p_gamma": 2.7611040056008738e-08,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 3.1559071300012257e-16,
+    "spectrum_defect": 6.106226635438361e-15,
+    "order": 16,
+    "dim_inv": 42,
+    "dim_non": 633
+  },
+  "cpu": 0.3125,
+  "end_utc": "2026-12-08T06:05:10.280928+00:00"
+}

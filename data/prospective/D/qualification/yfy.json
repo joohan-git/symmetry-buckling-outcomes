@@ -1,0 +1,22 @@
+{
+  "name": "yfy",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:47.407343+00:00",
+  "n": 819,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "9dd5eefb630cfbd37db4bdbcb8773bfec2e7000ae4de130deb546095065b10b6",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 2.7030192820580104e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 2.311564546225621e-16,
+    "spectrum_defect": 6.439293542825908e-15,
+    "order": 32,
+    "dim_inv": 26,
+    "dim_non": 793
+  },
+  "cpu": 0.484375,
+  "end_utc": "2026-12-08T06:04:47.939339+00:00"
+}

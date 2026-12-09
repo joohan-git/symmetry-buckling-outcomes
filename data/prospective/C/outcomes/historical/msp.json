@@ -1,0 +1,33 @@
+{
+  "name": "msp",
+  "group": "historical",
+  "source": "c4_diagnostics\\msp.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "step_cap",
+    "minimum": -0.0005601491665861891,
+    "minimum_bound": "<=",
+    "minimum_index": 3427,
+    "minimum_neighborhood": [{
+        "rho": 0.9007866500009688,
+        "amplitude": 826.7144704459735,
+        "stiffness": -0.0005601490878099425
+      }, {
+        "rho": 0.9006737566819113,
+        "amplitude": 826.9530177270638,
+        "stiffness": -0.0005601491665861891
+      }, {
+        "rho": 0.9005608532379163,
+        "amplitude": 827.1915658263858,
+        "stiffness": -0.0005601491162312052
+      }],
+    "fold_rho": 1.072325286259273,
+    "dip": null,
+    "dip_lower_bound": 0.23720864831493316,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 4001,
+    "total_rows": 4001
+  }
+}

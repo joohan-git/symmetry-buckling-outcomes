@@ -1,0 +1,33 @@
+{
+  "name": "tav",
+  "group": "historical",
+  "source": "c4_diagnostics\\tav.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0042006809349743905,
+    "minimum_bound": null,
+    "minimum_index": 41,
+    "minimum_neighborhood": [{
+        "rho": 0.9904335102362016,
+        "amplitude": 2.175358511407135,
+        "stiffness": -0.0041871306752616685
+      }, {
+        "rho": 0.9894364676005717,
+        "amplitude": 2.4196899899182416,
+        "stiffness": -0.0042006809349743905
+      }, {
+        "rho": 0.9884923064994419,
+        "amplitude": 2.665066439622028,
+        "stiffness": -0.0041489814239208216
+      }],
+    "fold_rho": 0.9949730870011255,
+    "dip": 0.045153902972659754,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 1.0566214869722756e-07,
+    "endpoint_refined": true,
+    "used_rows": 343,
+    "total_rows": 343
+  }
+}

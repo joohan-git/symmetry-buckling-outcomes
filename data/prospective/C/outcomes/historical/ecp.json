@@ -1,0 +1,33 @@
+{
+  "name": "ecp",
+  "group": "historical",
+  "source": "c4_diagnostics\\ecp.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0041705201885090856,
+    "minimum_bound": null,
+    "minimum_index": 38,
+    "minimum_neighborhood": [{
+        "rho": 0.9852869980846315,
+        "amplitude": 2.0320688426455695,
+        "stiffness": -0.00406791932158585
+      }, {
+        "rho": 0.9841674072173867,
+        "amplitude": 2.2709837871557657,
+        "stiffness": -0.0041705201885090856
+      }, {
+        "rho": 0.9830931286373307,
+        "amplitude": 2.5117341641357327,
+        "stiffness": -0.004136654331192665
+      }],
+    "fold_rho": 0.9882808338982475,
+    "dip": 0.024413200737706475,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 5.888565342004881e-07,
+    "endpoint_refined": true,
+    "used_rows": 110,
+    "total_rows": 110
+  }
+}

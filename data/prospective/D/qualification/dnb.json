@@ -1,0 +1,22 @@
+{
+  "name": "dnb",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:43.044364+00:00",
+  "n": 1299,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "31f89939e7ff18ee2c7c52815c23a75cc9c57ea5f72db42f175e34c6a4f1991b",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 8.008401894736727e-29,
+  "p_gamma": 6.600277205142477e-07,
+  "symmetry": {
+    "projector_idempotence": 1.407464569439306e-16,
+    "K0_invariance": 2.7320921114599944e-16,
+    "spectrum_defect": 4.218847493575595e-15,
+    "order": 96,
+    "dim_inv": 14,
+    "dim_non": 1285
+  },
+  "cpu": 2.453125,
+  "end_utc": "2026-12-08T06:04:45.548973+00:00"
+}

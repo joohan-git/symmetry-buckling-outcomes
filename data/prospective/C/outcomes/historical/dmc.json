@@ -1,0 +1,29 @@
+{
+  "name": "dmc",
+  "group": "historical",
+  "source": "c4_diagnostics\\dmc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.00045307951890895064,
+    "minimum_bound": null,
+    "minimum_index": 2903,
+    "minimum_neighborhood": [{
+        "rho": 1.29993886576768,
+        "amplitude": 711.3211401005495,
+        "stiffness": 0.0004530960331356513
+      }, {
+        "rho": 1.3000000000000007,
+        "amplitude": 711.4316375691611,
+        "stiffness": 0.00045307951890895064
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00013664567480753398,
+    "endpoint_refined": true,
+    "used_rows": 2904,
+    "total_rows": 2904
+  }
+}

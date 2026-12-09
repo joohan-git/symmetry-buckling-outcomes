@@ -1,0 +1,22 @@
+{
+  "name": "aht",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:56.211565+00:00",
+  "n": 1011,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "299ce00a52eddfa5049f8379c699b5c067f73bfdb4249255785899fae9b617bc",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 2.1489199682122444e-26,
+  "p_gamma": 4.740821090422014e-08,
+  "symmetry": {
+    "projector_idempotence": 8.438205549487629e-17,
+    "K0_invariance": 4.226996484245812e-16,
+    "spectrum_defect": 1.0769163338864018e-14,
+    "order": 16,
+    "dim_inv": 64,
+    "dim_non": 947
+  },
+  "cpu": 0.6875,
+  "end_utc": "2026-12-08T06:04:56.917602+00:00"
+}

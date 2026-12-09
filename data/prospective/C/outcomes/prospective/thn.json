@@ -1,0 +1,33 @@
+{
+  "name": "thn",
+  "group": "prospective",
+  "source": "c1_paths\\thn.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0008463065964061222,
+    "minimum_bound": null,
+    "minimum_index": 59,
+    "minimum_neighborhood": [{
+        "rho": 1.0322287845699485,
+        "amplitude": 5.513811297343846,
+        "stiffness": 0.0008528017761421502
+      }, {
+        "rho": 1.03249546470417,
+        "amplitude": 5.758308686901916,
+        "stiffness": 0.0008463065964061222
+      }, {
+        "rho": 1.0327609413709118,
+        "amplitude": 6.002878302682501,
+        "stiffness": 0.0008476443209927292
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0009850739983026102,
+    "endpoint_refined": false,
+    "used_rows": 429,
+    "total_rows": 429
+  }
+}

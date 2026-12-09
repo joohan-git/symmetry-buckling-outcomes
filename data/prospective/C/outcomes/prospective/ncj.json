@@ -1,0 +1,33 @@
+{
+  "name": "ncj",
+  "group": "prospective",
+  "source": "c1_paths\\ncj.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0019688531997597448,
+    "minimum_bound": null,
+    "minimum_index": 107,
+    "minimum_neighborhood": [{
+        "rho": 1.023070371057457,
+        "amplitude": 19.501016994064752,
+        "stiffness": 0.0019688787839881794
+      }, {
+        "rho": 1.0234048120356023,
+        "amplitude": 19.74694512047482,
+        "stiffness": 0.0019688531997597448
+      }, {
+        "rho": 1.0237392185155032,
+        "amplitude": 19.99290916650825,
+        "stiffness": 0.001968854215249296
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.000485366442598556,
+    "endpoint_refined": false,
+    "used_rows": 800,
+    "total_rows": 800
+  }
+}

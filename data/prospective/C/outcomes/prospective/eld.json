@@ -1,0 +1,33 @@
+{
+  "name": "eld",
+  "group": "prospective",
+  "source": "c1_paths\\eld.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 6.349342093972123e-05,
+    "minimum_bound": null,
+    "minimum_index": 42,
+    "minimum_neighborhood": [{
+        "rho": 1.0018602206390277,
+        "amplitude": 1.0047172836608973,
+        "stiffness": 6.505893988213506e-05
+      }, {
+        "rho": 1.001878239478722,
+        "amplitude": 1.0077473871769353,
+        "stiffness": 6.349342093972123e-05
+      }, {
+        "rho": 1.0018969255748775,
+        "amplitude": 1.0128746116222904,
+        "stiffness": 7.048309234377094e-05
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00046398564183358637,
+    "endpoint_refined": false,
+    "used_rows": 799,
+    "total_rows": 799
+  }
+}

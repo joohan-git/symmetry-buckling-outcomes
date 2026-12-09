@@ -1,0 +1,29 @@
+{
+  "name": "ter",
+  "group": "prospective",
+  "source": "c1_paths\\ter.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.3893325871102129,
+    "minimum_bound": "<=",
+    "minimum_index": 14,
+    "minimum_neighborhood": [{
+        "rho": 0.6313464401454146,
+        "amplitude": 0.6306505068837869,
+        "stiffness": 0.434105692260625
+      }, {
+        "rho": 0.6813481004457365,
+        "amplitude": 0.6805403581997644,
+        "stiffness": 0.3893325871102129
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 15,
+    "total_rows": 15
+  }
+}

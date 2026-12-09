@@ -1,0 +1,65 @@
+{
+  "C2_subsets": [{
+      "name": "All",
+      "drawn": 40,
+      "valid": 36,
+      "classes": {
+        "passage": 10,
+        "sector_change": 23,
+        "fold": 3
+      },
+      "C2": 23,
+      "irrep": 23,
+      "always_change": 23
+    }, {
+      "name": "Outcomes unknown at C2 specification",
+      "drawn": 36,
+      "valid": 32,
+      "classes": {
+        "passage": 8,
+        "sector_change": 21,
+        "fold": 3
+      },
+      "C2": 21,
+      "irrep": 21,
+      "always_change": 21
+    }, {
+      "name": "Predictions precede outcomes",
+      "drawn": 26,
+      "valid": 23,
+      "classes": {
+        "sector_change": 14,
+        "passage": 6,
+        "fold": 3
+      },
+      "C2": 15,
+      "irrep": 16,
+      "always_change": 14
+    }, {
+      "name": "Procedurally blind only",
+      "drawn": 10,
+      "valid": 9,
+      "classes": {
+        "passage": 2,
+        "sector_change": 7
+      },
+      "C2": 6,
+      "irrep": 5,
+      "always_change": 7
+    }, {
+      "name": "Known outcomes",
+      "drawn": 4,
+      "valid": 4,
+      "classes": {
+        "passage": 2,
+        "sector_change": 2
+      },
+      "C2": 2,
+      "irrep": 2,
+      "always_change": 2
+    }],
+  "implementation_counts": {
+    "85bc7c701076766658aaff4080871503587b2b4bafa7f74e35663a1116ec5ea5": 14,
+    "f9d04f79240c6cd29f66276a2178f22626c6df46776fe3b9af7e7617135f3bb2": 26
+  }
+}

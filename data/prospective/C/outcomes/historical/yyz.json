@@ -1,0 +1,33 @@
+{
+  "name": "yyz",
+  "group": "historical",
+  "source": "c4_diagnostics\\yyz.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "timeout",
+    "minimum": 0.0003332978701707316,
+    "minimum_bound": "<=",
+    "minimum_index": 1560,
+    "minimum_neighborhood": [{
+        "rho": 1.1133640379046734,
+        "amplitude": 380.75055383818136,
+        "stiffness": 0.0003332979006669202
+      }, {
+        "rho": 1.1134592032516455,
+        "amplitude": 380.99782721202223,
+        "stiffness": 0.0003332978701707316
+      }, {
+        "rho": 1.1135543882505168,
+        "amplitude": 381.24510124472977,
+        "stiffness": 0.00033329790511923377
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 2750,
+    "total_rows": 2750
+  }
+}

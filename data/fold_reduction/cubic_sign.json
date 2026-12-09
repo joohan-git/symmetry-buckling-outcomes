@@ -1,0 +1,11 @@
+{
+  "cubic_negative": {
+    "total": 36,
+    "classes": {
+      "fold": 25,
+      "passage": 5,
+      "sector_change": 6
+    },
+    "names": ["bpf", "cco", "ceg", "ces", "crg", "ecp", "htp", "jhw", "knb", "knc", "lim", "lom", "lvt", "ncd", "nob", "ooc", "oof", "smb", "sqc", "tav", "tfv", "vcv", "vcx", "vcy", "vma", "vmy", "vne", "wjl", "wkf", "wma", "wnj", "wys", "xft", "xux", "yyz", "zbo"]
+  }
+}

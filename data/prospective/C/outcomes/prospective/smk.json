@@ -1,0 +1,29 @@
+{
+  "name": "smk",
+  "group": "prospective",
+  "source": "c1_paths\\smk.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.855977247175189,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 1.0013386088779361,
+        "amplitude": 1.0004437896993954,
+        "stiffness": 0.8574006766799531
+      }, {
+        "rho": 1.0113386533974158,
+        "amplitude": 1.0104258828005086,
+        "stiffness": 0.855977247175189
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

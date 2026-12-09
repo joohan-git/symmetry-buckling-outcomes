@@ -1,0 +1,28 @@
+{
+  "window_sensitivity": [{
+      "window_end": 1.05,
+      "fold": 26,
+      "sector_change": 8,
+      "passage": 38
+    }, {
+      "window_end": 1.1,
+      "fold": 26,
+      "sector_change": 16,
+      "passage": 30
+    }, {
+      "window_end": 1.2,
+      "fold": 26,
+      "sector_change": 18,
+      "passage": 28
+    }, {
+      "window_end": 1.25,
+      "fold": 26,
+      "sector_change": 21,
+      "passage": 25
+    }, {
+      "window_end": 1.3,
+      "fold": 26,
+      "sector_change": 21,
+      "passage": 25
+    }]
+}

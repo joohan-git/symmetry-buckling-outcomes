@@ -1,0 +1,29 @@
+{
+  "name": "vni",
+  "group": "prospective",
+  "source": "c1_paths\\vni.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.0019555453798040363,
+    "minimum_bound": "<=",
+    "minimum_index": 358,
+    "minimum_neighborhood": [{
+        "rho": 1.1226814417188156,
+        "amplitude": 82.55760496010917,
+        "stiffness": 0.0019556294764182533
+      }, {
+        "rho": 1.1230795755246326,
+        "amplitude": 82.80647203944497,
+        "stiffness": 0.0019555453798040363
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 359,
+    "total_rows": 359
+  }
+}

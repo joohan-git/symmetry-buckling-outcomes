@@ -1,0 +1,38 @@
+{
+  "name": "zbj",
+  "start_utc": "2026-12-07T16:49:48.523647+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 21.828125,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 1.7432963854094492e-07,
+    "cpu": 415.375,
+    "reached_r": 1.3002536717290651,
+    "lin_bloch_first": 1.0183316361941976
+  },
+  "target": false,
+  "cpu": 437.46875,
+  "wall": 444.4211672000238,
+  "end_utc": "2026-12-07T16:57:12.942852+00:00",
+  "memory": {
+    "rss": 184832000,
+    "vms": 230977536,
+    "num_page_faults": 1012215030,
+    "peak_wset": 389685248,
+    "wset": 184832000,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 44192,
+    "pagefile": 230977536,
+    "peak_pagefile": 407732224,
+    "private": 230977536
+  }
+}

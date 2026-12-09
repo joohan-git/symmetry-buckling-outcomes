@@ -1,0 +1,29 @@
+{
+  "name": "loh",
+  "group": "prospective",
+  "source": "c1_paths\\loh.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.07819835386070742,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 1.0009569881147813,
+        "amplitude": 1.0023550489598352,
+        "stiffness": 0.08723088433042059
+      }, {
+        "rho": 1.0108159069600666,
+        "amplitude": 1.0126618236966187,
+        "stiffness": 0.07819835386070742
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

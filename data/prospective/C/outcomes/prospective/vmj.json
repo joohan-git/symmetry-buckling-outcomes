@@ -1,0 +1,29 @@
+{
+  "name": "vmj",
+  "group": "prospective",
+  "source": "c1_paths\\vmj.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.26789002317373656,
+    "minimum_bound": "<=",
+    "minimum_index": 15,
+    "minimum_neighborhood": [{
+        "rho": 0.6804965677140128,
+        "amplitude": 0.686736446898522,
+        "stiffness": 0.3179151094354996
+      }, {
+        "rho": 0.7298902164695067,
+        "amplitude": 0.7394227837980242,
+        "stiffness": 0.26789002317373656
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 16,
+    "total_rows": 16
+  }
+}

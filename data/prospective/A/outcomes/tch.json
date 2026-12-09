@@ -1,0 +1,38 @@
+{
+  "name": "tch",
+  "start_utc": "2026-12-07T16:20:21.459816+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 64.765625,
+  "truth": {
+    "first_type": "k:0.333293,0.333345,-0.00230381",
+    "first_class": "bloch",
+    "first_r": 0.8948804913587001,
+    "tie_classes": ["bloch"],
+    "events": [["k:0.333293,0.333345,-0.00230381", 0.8948804913587001, 0.8923496006054694], ["k:0.665343,-0.331096,-0.00284189", 0.894884858259107, 0.8923539428823124]],
+    "source": "recomputed",
+    "status": "stopped_after_first_loss",
+    "p_ref": 4.088260410756974e-06,
+    "cpu": 23.140625,
+    "reached_r": 0.9013910669093843,
+    "lin_bloch_first": 0.890951390438305
+  },
+  "target": true,
+  "cpu": 87.9375,
+  "wall": 92.80501630000072,
+  "end_utc": "2026-12-07T16:21:54.270777+00:00",
+  "memory": {
+    "rss": 244191232,
+    "vms": 291540992,
+    "num_page_faults": 773993113,
+    "peak_wset": 389685248,
+    "wset": 244191232,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 45416,
+    "pagefile": 291540992,
+    "peak_pagefile": 407732224,
+    "private": 291540992
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "ceq",
+  "extra_k": [],
+  "crit_k_scan": [[1.816232912398278e-07, [0.5, 0.0, 0.5]], [1.8162329123985507e-07, [0.0, 0.5, 0.5]]],
+  "cpu_critk": 2.953125,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 1.3567293603380409e-07,
+    "cpu": 241.03125,
+    "reached_r": 1.300209881406447,
+    "lin_bloch_first": 1.3386847557760142
+  },
+  "cpu_truth": 241.03125,
+  "p_inv_ratio": 1.0000000000003013,
+  "cosang": 0.009084905066295688,
+  "lin": {
+    "inv": 1.0004259242566507,
+    "bloch": 1.339413479201503,
+    "acoustic": 1.5966572593946058
+  },
+  "amp": {
+    "kind": "fail",
+    "r": null,
+    "why": "branch hop: load fell while lambda_inv rose"
+  },
+  "amp_trace_n": 35,
+  "rss": 202670080,
+  "cpu_pred": 16.8125
+}

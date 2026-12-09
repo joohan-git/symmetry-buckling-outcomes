@@ -1,0 +1,33 @@
+{
+  "name": "stb",
+  "group": "historical",
+  "source": "c4_diagnostics\\stb.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0031819345820288075,
+    "minimum_bound": null,
+    "minimum_index": 35,
+    "minimum_neighborhood": [{
+        "rho": 1.0008703179919891,
+        "amplitude": 1.0467591021367626,
+        "stiffness": 0.0032767119751895726
+      }, {
+        "rho": 1.001857547914029,
+        "amplitude": 1.0845632367817775,
+        "stiffness": 0.0031819345820288075
+      }, {
+        "rho": 1.002841674964443,
+        "amplitude": 1.146437349940132,
+        "stiffness": 0.003338314971512239
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008040170629008969,
+    "endpoint_refined": true,
+    "used_rows": 407,
+    "total_rows": 407
+  }
+}

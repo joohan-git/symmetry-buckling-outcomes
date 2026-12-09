@@ -1,0 +1,19 @@
+{
+  "C5": {
+    "valid": 32,
+    "completed": 15,
+    "completed_correct": 15,
+    "baseline_completed_correct": 14,
+    "abstentions": 17,
+    "prediction_status_counts": {
+      "numerical_abstention": 25,
+      "complete": 15
+    },
+    "missing_continuous": ["ttk"],
+    "accepted_prediction_steps": {
+      "minimum": 55,
+      "maximum": 375,
+      "median": 60.0
+    }
+  }
+}

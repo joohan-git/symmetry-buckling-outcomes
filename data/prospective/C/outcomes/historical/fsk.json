@@ -1,0 +1,33 @@
+{
+  "name": "fsk",
+  "group": "historical",
+  "source": "c4_diagnostics\\fsk.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0010220532844960996,
+    "minimum_bound": null,
+    "minimum_index": 219,
+    "minimum_neighborhood": [{
+        "rho": 1.0275875371275105,
+        "amplitude": 50.20792402054799,
+        "stiffness": 0.0010220610240925826
+      }, {
+        "rho": 1.027857981887534,
+        "amplitude": 50.45654816826524,
+        "stiffness": 0.0010220532844960996
+      }, {
+        "rho": 1.0281284038399892,
+        "amplitude": 50.70517400137801,
+        "stiffness": 0.0010220540205597007
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0004024465023275692,
+    "endpoint_refined": true,
+    "used_rows": 1051,
+    "total_rows": 1051
+  }
+}

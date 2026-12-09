@@ -1,0 +1,33 @@
+{
+  "name": "zbb",
+  "group": "historical",
+  "source": "c4_diagnostics\\zbb.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0006002319548756693,
+    "minimum_bound": null,
+    "minimum_index": 885,
+    "minimum_neighborhood": [{
+        "rho": 1.2198746382785417,
+        "amplitude": 214.7771362593505,
+        "stiffness": 0.0006002321024867664
+      }, {
+        "rho": 1.2201186466314389,
+        "amplitude": 215.0265684751352,
+        "stiffness": 0.0006002319548756693
+      }, {
+        "rho": 1.22036267814922,
+        "amplitude": 215.27600013410938,
+        "stiffness": 0.0006002319904090269
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.000254142519615419,
+    "endpoint_refined": true,
+    "used_rows": 1208,
+    "total_rows": 1208
+  }
+}

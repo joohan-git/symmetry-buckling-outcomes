@@ -1,0 +1,23 @@
+{
+  "name": "cep",
+  "div": 8,
+  "extra_k": [],
+  "crit_k_scan": [[1.9856380374086526e-07, [0.5, 0.5, 0.5]], [1.9856380374100907e-07, [0.5, 0.0, 0.5]]],
+  "n": 813,
+  "cpu_critk": 51.703125,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed_8el",
+    "status": "reached_rmax",
+    "p_ref": 1.83150374461638e-07,
+    "cpu": 1818.8125,
+    "reached_r": 1.3000789904046879,
+    "lin_bloch_first": 1.0841572359572529,
+    "rss": 226013184
+  },
+  "cpu_total": 1870.515625
+}

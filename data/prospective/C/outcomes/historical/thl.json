@@ -1,0 +1,29 @@
+{
+  "name": "thl",
+  "group": "historical",
+  "source": "c4_diagnostics\\thl.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0007654582346271739,
+    "minimum_bound": null,
+    "minimum_index": 1316,
+    "minimum_neighborhood": [{
+        "rho": 1.2998258957036117,
+        "amplitude": 320.09482977784614,
+        "stiffness": 0.0007656171556918173
+      }, {
+        "rho": 1.3000000000000003,
+        "amplitude": 320.31653970796606,
+        "stiffness": 0.0007654582346271739
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00019500053891241542,
+    "endpoint_refined": true,
+    "used_rows": 1317,
+    "total_rows": 1317
+  }
+}

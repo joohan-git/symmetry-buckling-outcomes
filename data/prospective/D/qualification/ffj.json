@@ -1,0 +1,22 @@
+{
+  "name": "ffj",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:03.167747+00:00",
+  "n": 789,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "9c2deeb5276eedc2a2596b4696789db5a1d391b73976156594c5a15b2b238bc6",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 4.385045428271777e-27,
+  "p_gamma": 1.4598500046794434e-08,
+  "symmetry": {
+    "projector_idempotence": 1.6140811507277746e-16,
+    "K0_invariance": 2.750317965249233e-16,
+    "spectrum_defect": 8.104628079763643e-15,
+    "order": 24,
+    "dim_inv": 33,
+    "dim_non": 756
+  },
+  "cpu": 0.640625,
+  "end_utc": "2026-12-08T06:05:03.837740+00:00"
+}

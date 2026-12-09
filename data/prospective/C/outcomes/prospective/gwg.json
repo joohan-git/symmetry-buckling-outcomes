@@ -1,0 +1,33 @@
+{
+  "name": "gwg",
+  "group": "prospective",
+  "source": "c1_paths\\gwg.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "step_cap",
+    "minimum": 0.0003070258662159719,
+    "minimum_bound": "<=",
+    "minimum_index": 1727,
+    "minimum_neighborhood": [{
+        "rho": 1.071812043247037,
+        "amplitude": 426.22200069531453,
+        "stiffness": 0.0003070258767610582
+      }, {
+        "rho": 1.071857613505115,
+        "amplitude": 426.47169915053047,
+        "stiffness": 0.0003070258662159719
+      }, {
+        "rho": 1.0719031851369154,
+        "amplitude": 426.7213977304163,
+        "stiffness": 0.00030702587316369526
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 4001,
+    "total_rows": 4001
+  }
+}

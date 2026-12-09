@@ -1,0 +1,178 @@
+{
+  "D_original": {
+    "valid": 32,
+    "outcomes": {
+      "sector_change": 23,
+      "fold": 8,
+      "passage": 1
+    },
+    "correct": {
+      "prediction": 15,
+      "irrep": 27,
+      "always_change": 23
+    },
+    "paired": {
+      "irrep": {
+        "gains": 1,
+        "losses": 13,
+        "p": 0.0018310546875
+      },
+      "always_change": {
+        "gains": 2,
+        "losses": 10,
+        "p": 0.03857421875
+      }
+    },
+    "completed_predictions": 15,
+    "baseline_on_completed": 14
+  },
+  "D_strict": {
+    "valid": 24,
+    "outcomes": {
+      "sector_change": 20,
+      "passage": 1,
+      "fold": 3
+    },
+    "correct": {
+      "prediction": 14,
+      "irrep": 21,
+      "always_change": 20
+    },
+    "paired": {
+      "irrep": {
+        "gains": 1,
+        "losses": 8,
+        "p": 0.0390625
+      },
+      "always_change": {
+        "gains": 2,
+        "losses": 8,
+        "p": 0.109375
+      }
+    },
+    "completed_predictions": 14,
+    "baseline_on_completed": 13,
+    "censored": 16,
+    "excluded": [{
+        "name": "yfy",
+        "status": "censored_cpu_cap",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "xfc",
+        "status": "censored_cpu_cap",
+        "old_observed": "fold",
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "ncl",
+        "status": "censored_cpu_cap",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "phl",
+        "status": "censored_cpu_cap",
+        "old_observed": "fold",
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "cez",
+        "status": "censored_cpu_cap",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "uny",
+        "status": "censored_cpu_cap",
+        "old_observed": "sector_change",
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "ttk",
+        "status": "c5_invalid_branch",
+        "old_observed": "sector_change",
+        "prediction": "sector_change",
+        "irrep": "sector_change"
+      }, {
+        "name": "stw",
+        "status": "timeout",
+        "old_observed": "fold",
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "vcl",
+        "status": "censored_cpu_cap",
+        "old_observed": "fold",
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "lyq",
+        "status": "censored_cpu_cap",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "nca",
+        "status": "censored_no_reference",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "sector_change"
+      }, {
+        "name": "bpi",
+        "status": "timeout",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "zbx",
+        "status": "censored_cpu_cap",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "kez",
+        "status": "timeout",
+        "old_observed": "fold",
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "cbo",
+        "status": "censored_cpu_cap",
+        "old_observed": null,
+        "prediction": "abstain",
+        "irrep": "fold"
+      }, {
+        "name": "wmf",
+        "status": "censored_cpu_cap",
+        "old_observed": "sector_change",
+        "prediction": "abstain",
+        "irrep": "fold"
+      }],
+    "fold_recall": [2, 3],
+    "passage_recall": [0, 1],
+    "censoring": {
+      "assignments": 43046721,
+      "paired": {
+        "irrep": {
+          "tables": [[1, 8], [1, 9], [1, 10], [1, 11], [1, 12], [1, 13], [1, 14], [1, 15], [1, 16], [1, 17], [1, 18], [1, 19], [1, 20], [1, 21], [1, 22], [1, 23]],
+          "any_superior_significant": false
+        },
+        "always_change": {
+          "tables": [[2, 8], [2, 9], [2, 10], [2, 11], [2, 12], [2, 13], [2, 14], [2, 15], [2, 16], [2, 17], [2, 18], [2, 19], [2, 20], [2, 21], [2, 22], [2, 23]],
+          "any_superior_significant": false
+        }
+      },
+      "fold_recall_bounds": [0.10526315789473684, 0.6666666666666666],
+      "passage_recall_bounds": [0, 0],
+      "gates": {
+        "beats_irrep": "FAIL",
+        "beats_always_change": "FAIL",
+        "passage_recall": "FAIL",
+        "fold_recall": "INCONCLUSIVE",
+        "coverage": "INCONCLUSIVE"
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "AMP": {
+    "PD": {
+      "n": 72,
+      "correct": 34,
+      "fallback": 33,
+      "load_n": 46,
+      "median": 0.0014371958558727083,
+      "mean": 0.025026701261013855,
+      "maximum": 0.18636995054336136,
+      "within2": 36,
+      "within5": 38,
+      "combined2": 33,
+      "combined5": 33,
+      "failures": ["apo", "ceq", "cml", "crg", "dag", "dmc", "fnr", "fsk", "fso", "jus", "knb", "lil", "lim", "mab", "mgz", "msp", "not", "stb", "sur", "thl", "vcy", "vma", "vmy", "vnb", "vne", "wfs", "wfy", "wha", "wjo", "wma", "xux", "yyz", "zbo"],
+      "flagged": ["apo", "cep", "ceq", "ces", "cml", "crg", "dag", "dmc", "fnr", "fsk", "fso", "jjt", "jus", "knb", "lil", "lim", "mab", "mgz", "msp", "not", "stb", "stc", "sur", "thl", "vcv", "vcy", "vma", "vmy", "vnb", "vne", "wfs", "wfu", "wfy", "wha", "wjo", "wma", "wnj", "xux", "yyz", "zbb", "zbo"]
+    },
+    "comparison": {
+      "n": 39,
+      "correct": 36,
+      "fallback": 3,
+      "load_n": 36,
+      "median": 0.0006598327129097026,
+      "mean": 0.04298265769778689,
+      "maximum": 0.7927537976683033,
+      "within2": 31,
+      "within5": 32,
+      "combined2": 31,
+      "combined5": 32,
+      "failures": ["cyc", "pyu", "tfz"],
+      "flagged": ["cyc", "elb", "pyu", "sqs", "tfz", "vmn", "wjw", "wjz", "wlj"]
+    },
+    "pooled": {
+      "n": 111,
+      "correct": 70,
+      "fallback": 36,
+      "load_n": 82,
+      "median": 0.0008213390339754656,
+      "mean": 0.03290980408691421,
+      "maximum": 0.7927537976683033,
+      "within2": 67,
+      "within5": 70,
+      "combined2": 64,
+      "combined5": 65,
+      "failures": ["apo", "ceq", "cml", "crg", "cyc", "dag", "dmc", "fnr", "fsk", "fso", "jus", "knb", "lil", "lim", "mab", "mgz", "msp", "not", "pyu", "stb", "sur", "tfz", "thl", "vcy", "vma", "vmy", "vnb", "vne", "wfs", "wfy", "wha", "wjo", "wma", "xux", "yyz", "zbo"],
+      "flagged": ["apo", "cep", "ceq", "ces", "cml", "crg", "cyc", "dag", "dmc", "elb", "fnr", "fsk", "fso", "jjt", "jus", "knb", "lil", "lim", "mab", "mgz", "msp", "not", "pyu", "sqs", "stb", "stc", "sur", "tfz", "thl", "vcv", "vcy", "vma", "vmn", "vmy", "vnb", "vne", "wfs", "wfu", "wfy", "wha", "wjo", "wjw", "wjz", "wlj", "wma", "wnj", "xux", "yyz", "zbb", "zbo"]
+    },
+    "development": {
+      "n": 3,
+      "correct": 1,
+      "fallback": 1,
+      "load_n": 3,
+      "median": 0.012587852904079266,
+      "mean": 0.02276491929874051,
+      "maximum": 0.055318452092021464,
+      "within2": 2,
+      "within5": 2,
+      "combined2": 1,
+      "combined5": 1,
+      "failures": ["wfd"],
+      "flagged": ["wfd", "wft"]
+    }
+  },
+  "AMP_development": [{
+      "name": "wfd",
+      "pop": "PD",
+      "cal": true,
+      "truth": "non",
+      "truth_tie": ["non"],
+      "truth_r": 1.0599286514450688,
+      "truth_r_type": "non",
+      "lin": "inv",
+      "lin_r": 1.0012950391191437,
+      "lin_kind_miss": true,
+      "lin_err": -0.055318452092021464,
+      "pred": "inv",
+      "pred_r": 1.0012950391191437,
+      "pred_flag": "FAIL->LIN",
+      "pred_kind_ok": false,
+      "pred_err": -0.055318452092021464,
+      "lin_noninv": {
+        "inv": 1.0012950391191437,
+        "acoustic": 1.0746240510395544,
+        "non": 1.1168429850360955
+      }
+    }, {
+      "name": "wff",
+      "pop": "PD",
+      "cal": true,
+      "truth": "acoustic",
+      "truth_tie": ["acoustic", "non"],
+      "truth_r": 1.0011190685980174,
+      "truth_r_type": "acoustic",
+      "lin": "inv",
+      "lin_r": 1.0017912856620135,
+      "lin_kind_miss": true,
+      "lin_err": 0.0006714656478750136,
+      "pred": "acoustic",
+      "pred_r": 1.0137210081729982,
+      "pred_flag": "earlyLIN",
+      "pred_kind_ok": true,
+      "pred_err": 0.012587852904079266,
+      "lin_noninv": {
+        "inv": 1.0017912856620135,
+        "acoustic": 1.0137210081729982,
+        "non": 1.1401682280564318,
+        "bloch": 1.1401237309793322
+      }
+    }, {
+      "name": "wft",
+      "pop": "PD",
+      "cal": true,
+      "truth": "acoustic",
+      "truth_tie": ["acoustic", "non"],
+      "truth_r": 0.9915626036996525,
+      "truth_r_type": "acoustic",
+      "lin": "inv",
+      "lin_r": 1.0010698497322064,
+      "lin_kind_miss": true,
+      "lin_err": 0.009588145011803606,
+      "pred": "inv",
+      "pred_r": 0.9911774283305941,
+      "pred_flag": "",
+      "pred_kind_ok": false,
+      "pred_err": -0.0003884529001207948,
+      "lin_noninv": {
+        "inv": 1.0010698497322064,
+        "non": 1.2177575359054782,
+        "acoustic": 1.217637966626622,
+        "bloch": 1.2515742674493755
+      }
+    }]
+}

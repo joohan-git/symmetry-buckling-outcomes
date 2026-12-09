@@ -1,0 +1,29 @@
+{
+  "name": "sqq",
+  "group": "prospective",
+  "source": "c1_paths\\sqq.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.613800416802856,
+    "minimum_bound": "<=",
+    "minimum_index": 14,
+    "minimum_neighborhood": [{
+        "rho": 0.6313376103825576,
+        "amplitude": 0.6308588202808535,
+        "stiffness": 0.6421673772177328
+      }, {
+        "rho": 0.6813390453824264,
+        "amplitude": 0.6807821722553548,
+        "stiffness": 0.613800416802856
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 15,
+    "total_rows": 15
+  }
+}

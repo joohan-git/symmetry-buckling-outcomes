@@ -1,0 +1,38 @@
+{
+  "name": "sow",
+  "start_utc": "2026-12-07T14:30:44.146739+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 20.546875,
+  "truth": {
+    "first_type": "fold",
+    "first_class": "inv",
+    "first_r": 1.0270596162005594,
+    "tie_classes": ["inv"],
+    "events": [["fold", 1.0270596162005594, 760.9221442168581], ["inv", 1.0270596162005587, 760.9221442779283]],
+    "source": "recomputed",
+    "status": "step_cap",
+    "p_ref": 9.654350239812526e-08,
+    "cpu": 1319.078125,
+    "reached_r": 1.0242538153774685,
+    "lin_bloch_first": 1.4356016183667977
+  },
+  "target": true,
+  "cpu": 1340.5,
+  "wall": 1365.061967799964,
+  "end_utc": "2026-12-07T14:53:29.208121+00:00",
+  "memory": {
+    "rss": 196050944,
+    "vms": 228245504,
+    "num_page_faults": 214965377,
+    "peak_wset": 389685248,
+    "wset": 196050944,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 46776,
+    "nonpaged_pool": 44328,
+    "pagefile": 228245504,
+    "peak_pagefile": 407732224,
+    "private": 228245504
+  }
+}

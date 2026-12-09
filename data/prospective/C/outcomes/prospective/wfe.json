@@ -1,0 +1,33 @@
+{
+  "name": "wfe",
+  "group": "prospective",
+  "source": "c1_paths\\wfe.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.0004027989438042586,
+    "minimum_bound": "<=",
+    "minimum_index": 38,
+    "minimum_neighborhood": [{
+        "rho": 0.9993757851230445,
+        "amplitude": 1.4196708796995847,
+        "stiffness": 0.0004202612017960816
+      }, {
+        "rho": 0.9995633435971956,
+        "amplitude": 1.6311157129694107,
+        "stiffness": 0.0004027989438042586
+      }, {
+        "rho": 0.9997597234623368,
+        "amplitude": 1.8593423549235253,
+        "stiffness": 0.00047857284223354216
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 70,
+    "total_rows": 70
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "D_common": {
+    "valid": 24,
+    "minimum_valid": 32,
+    "folds": 3,
+    "minimum_folds": 3,
+    "passages": 1,
+    "minimum_passages": 5,
+    "coverage": "FAIL",
+    "paired_symmetry": "FAIL",
+    "paired_constant": "FAIL",
+    "passage_recall": "FAIL",
+    "fold_recall": "INCONCLUSIVE",
+    "protocol_overall": "INCONCLUSIVE"
+  }
+}

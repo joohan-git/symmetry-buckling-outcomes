@@ -1,0 +1,29 @@
+{
+  "name": "nkc",
+  "group": "prospective",
+  "source": "c1_paths\\nkc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.9243786520510902,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 1.0013196500389563,
+        "amplitude": 1.0012202105698247,
+        "stiffness": 0.9251263610540903
+      }, {
+        "rho": 1.0113196549870573,
+        "amplitude": 1.01121822041406,
+        "stiffness": 0.9243786520510902
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

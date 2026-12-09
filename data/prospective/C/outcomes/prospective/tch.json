@@ -1,0 +1,29 @@
+{
+  "name": "tch",
+  "group": "prospective",
+  "source": "c1_paths\\tch.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.5540033437277297,
+    "minimum_bound": "<=",
+    "minimum_index": 20,
+    "minimum_neighborhood": [{
+        "rho": 0.8913909111405957,
+        "amplitude": 0.888879658996449,
+        "stiffness": 0.5589449941974197
+      }, {
+        "rho": 0.9013910669093843,
+        "amplitude": 0.8988233330104842,
+        "stiffness": 0.5540033437277297
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 21,
+    "total_rows": 21
+  }
+}

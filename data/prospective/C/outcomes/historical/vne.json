@@ -1,0 +1,33 @@
+{
+  "name": "vne",
+  "group": "historical",
+  "source": "c4_diagnostics\\vne.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0007160772836792588,
+    "minimum_bound": null,
+    "minimum_index": 41,
+    "minimum_neighborhood": [{
+        "rho": 0.9922527289941601,
+        "amplitude": 3.091400645150188,
+        "stiffness": 0.0007226780702472364
+      }, {
+        "rho": 0.9924811757752867,
+        "amplitude": 3.330645383454586,
+        "stiffness": 0.0007160772836792588
+      }, {
+        "rho": 0.9927076369882303,
+        "amplitude": 3.5704634597786136,
+        "stiffness": 0.0007229390322738193
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008730640553775704,
+    "endpoint_refined": true,
+    "used_rows": 513,
+    "total_rows": 513
+  }
+}

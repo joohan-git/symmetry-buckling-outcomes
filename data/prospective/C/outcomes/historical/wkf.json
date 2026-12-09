@@ -1,0 +1,33 @@
+{
+  "name": "wkf",
+  "group": "historical",
+  "source": "c4_diagnostics\\wkf.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0019870061268337973,
+    "minimum_bound": null,
+    "minimum_index": 39,
+    "minimum_neighborhood": [{
+        "rho": 0.9864938432135407,
+        "amplitude": 2.544622897349946,
+        "stiffness": -0.0019384543099203845
+      }, {
+        "rho": 0.9859603999076426,
+        "amplitude": 2.790383656826267,
+        "stiffness": -0.0019870061268337973
+      }, {
+        "rho": 0.9854348777621604,
+        "amplitude": 3.0361308786243164,
+        "stiffness": -0.001982614869173973
+      }],
+    "fold_rho": 0.9879998270885056,
+    "dip": 0.013494290299615574,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 4.65327170351415e-07,
+    "endpoint_refined": true,
+    "used_rows": 112,
+    "total_rows": 112
+  }
+}

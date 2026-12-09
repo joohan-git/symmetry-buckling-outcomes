@@ -1,0 +1,29 @@
+{
+  "name": "fsb",
+  "group": "prospective",
+  "source": "c1_paths\\fsb.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.48649868050973655,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 1.0013047104537958,
+        "amplitude": 1.0013316357942086,
+        "stiffness": 0.491582177857673
+      }, {
+        "rho": 1.0113043545315707,
+        "amplitude": 1.0113460756837633,
+        "stiffness": 0.48649868050973655
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

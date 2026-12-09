@@ -1,0 +1,22 @@
+{
+  "name": "wiu",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:02.384020+00:00",
+  "n": 963,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "40af13bd7f777f56b6ee624fe0ab8f3b3d117aa032f31bd9548f85f6cad5057b",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": -1.6523854427888442e-18,
+  "p_gamma": 7.608869352011835e-07,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 4.962158485688581e-16,
+    "spectrum_defect": 8.215650382226158e-15,
+    "order": 16,
+    "dim_inv": 61,
+    "dim_non": 902
+  },
+  "cpu": 0.671875,
+  "end_utc": "2026-12-08T06:05:03.074005+00:00"
+}

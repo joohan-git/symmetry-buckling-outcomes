@@ -1,0 +1,33 @@
+{
+  "name": "mab",
+  "group": "historical",
+  "source": "c4_diagnostics\\mab.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.001334847612485208,
+    "minimum_bound": null,
+    "minimum_index": 995,
+    "minimum_neighborhood": [{
+        "rho": 1.2051158945907225,
+        "amplitude": 241.33295731273492,
+        "stiffness": 0.0013348478417927862
+      }, {
+        "rho": 1.2053065961882752,
+        "amplitude": 241.5823344720594,
+        "stiffness": 0.001334847612485208
+      }, {
+        "rho": 1.205497316191925,
+        "amplitude": 241.83171197459345,
+        "stiffness": 0.0013348476382384802
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.00020357543543503276,
+    "endpoint_refined": true,
+    "used_rows": 1478,
+    "total_rows": 1478
+  }
+}

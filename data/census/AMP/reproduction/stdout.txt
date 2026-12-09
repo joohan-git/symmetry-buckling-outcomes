@@ -1,0 +1,88 @@
+
+== PD-only (excl. calibration nets): n=72; truth first loss with loss<=1.30: 47, none: 25; classes: {'inv': 26, 'non': 7, 'bloch': 8, 'acoustic': 6, 'none': 25}
+LIN kind/sector misorders: 46/72
+LIN load error (truth has loss): median 0.0158 mean 0.0369 max 0.1864; within2% 27/47; within5% 35/47
+AMP load error (truth has loss): median 0.0014 mean 0.0250 max 0.1864; within2% 36/46; within5% 38/46
+LIN sector correct 26/72; AMP sector correct 34/72; AMP FAIL(fallback) 33
+sector+load within 2%: AMP 33/72  LIN 22/72;  within 5%: AMP 33/72  LIN 25/72
+
+== others (40 random): n=39; truth first loss with loss<=1.30: 36, none: 3; classes: {'inv': 0, 'non': 12, 'bloch': 20, 'acoustic': 4, 'none': 3}
+LIN kind/sector misorders: 4/39
+LIN load error (truth has loss): median 0.0004 mean 0.0237 max 0.5382; within2% 32/36; within5% 33/36
+AMP load error (truth has loss): median 0.0012 mean 0.0435 max 0.5382; within2% 28/36; within5% 30/36
+LIN sector correct 35/39; AMP sector correct 35/39; AMP FAIL(fallback) 3
+sector+load within 2%: AMP 28/39  LIN 32/39;  within 5%: AMP 30/39  LIN 33/39
+
+== pooled evaluation: n=111; truth first loss with loss<=1.30: 83, none: 28; classes: {'inv': 26, 'non': 19, 'bloch': 28, 'acoustic': 10, 'none': 28}
+LIN kind/sector misorders: 50/111
+LIN load error (truth has loss): median 0.0098 mean 0.0312 max 0.5382; within2% 59/83; within5% 68/83
+AMP load error (truth has loss): median 0.0012 mean 0.0331 max 0.5382; within2% 64/82; within5% 68/82
+LIN sector correct 61/111; AMP sector correct 69/111; AMP FAIL(fallback) 36
+sector+load within 2%: AMP 61/111  LIN 54/111;  within 5%: AMP 63/111  LIN 58/111
+
+== calibration (wft,wff,wfd): n=3; truth first loss with loss<=1.30: 3, none: 0; classes: {'inv': 0, 'non': 1, 'bloch': 0, 'acoustic': 2, 'none': 0}
+LIN kind/sector misorders: 3/3
+LIN load error (truth has loss): median 0.0096 mean 0.0219 max 0.0553; within2% 2/3; within5% 2/3
+AMP load error (truth has loss): median 0.0126 mean 0.0228 max 0.0553; within2% 2/3; within5% 2/3
+LIN sector correct 0/3; AMP sector correct 1/3; AMP FAIL(fallback) 1
+sector+load within 2%: AMP 1/3  LIN 0/3;  within 5%: AMP 1/3  LIN 0/3
+
+unresolved truth: [('sol', 'timeout'), ('tcb', 'step_cap'), ('utp', 'step_cap'), ('zbc', 'timeout')] 
+errors: []
+
+FAILURES (AMP sector wrong or load err>2% or FAIL):
+ apo   PD cal=False truth=none['none'] r=None | LIN inv 0.9997423248385453 | AMP inv 0.9997423248385453 FAIL->LIN
+ baz   other cal=False truth=bloch['bloch'] r=0.44651094679255426 | LIN bloch 0.5 | AMP bloch 0.5 earlyLIN
+ cep   PD cal=False truth=none['none'] r=None | LIN inv 1.0005754635187936 | AMP bloch 1.0847917633129278 earlyLIN
+ ceq   PD cal=False truth=none['none'] r=None | LIN inv 1.0004259242566507 | AMP inv 1.0004259242566507 FAIL->LIN
+ ces   PD cal=False truth=inv['inv'] r=0.9832671470301746 | LIN inv 0.9996907378267467 | AMP none None 
+ cml   PD cal=False truth=none['none'] r=None | LIN inv 0.958496541294687 | AMP inv 0.958496541294687 FAIL->LIN
+ crg   PD cal=False truth=none['none'] r=None | LIN inv 0.9985042196960833 | AMP inv 0.9985042196960833 FAIL->LIN
+ cyc   other cal=False truth=acoustic['acoustic', 'non'] r=1.0827351431775518 | LIN inv 0.5 | AMP inv 0.5 FAIL->LIN
+ dag   PD cal=False truth=acoustic['acoustic', 'non'] r=1.2294724426591617 | LIN inv 1.000335724326348 | AMP inv 1.000335724326348 FAIL->LIN
+ dmc   PD cal=False truth=none['none'] r=None | LIN inv 0.9967481374128819 | AMP inv 0.9967481374128819 FAIL->LIN
+ elb   other cal=False truth=non['bloch', 'non'] r=1.0017977981985213 | LIN non 1.0014414734264252 | AMP non 0.5522036261141573 
+ fnr   PD cal=False truth=non['non'] r=1.090292065354122 | LIN inv 1.0010182777970407 | AMP inv 1.0010182777970407 FAIL->LIN
+ fsk   PD cal=False truth=none['none'] r=None | LIN inv 0.9823226888832345 | AMP inv 0.9823226888832345 FAIL->LIN
+ fso   PD cal=False truth=none['none'] r=None | LIN inv 0.9963402053490947 | AMP inv 0.9963402053490947 FAIL->LIN
+ jjt   PD cal=False truth=none['none'] r=None | LIN inv 1.000443552812007 | AMP inv 1.0185477416662954 
+ jus   PD cal=False truth=none['none'] r=None | LIN inv 0.996767477397581 | AMP inv 0.996767477397581 FAIL->LIN
+ knb   PD cal=False truth=none['none'] r=None | LIN inv 1.001336141744644 | AMP inv 1.001336141744644 FAIL->LIN
+ lib   other cal=False truth=bloch['bloch'] r=0.48415644010577086 | LIN bloch 0.5 | AMP bloch 0.5 earlyLIN
+ lil   PD cal=False truth=none['none'] r=None | LIN inv 0.9999977288331817 | AMP inv 0.9999977288331817 FAIL->LIN
+ lim   PD cal=False truth=inv['inv'] r=0.9868222007092929 | LIN inv 0.9999156334824132 | AMP inv 0.9999156334824132 FAIL->LIN
+ mab   PD cal=False truth=none['none'] r=None | LIN inv 1.0001941598753092 | AMP inv 1.0001941598753092 FAIL->LIN
+ mgz   PD cal=False truth=none['none'] r=None | LIN inv 0.5 | AMP inv 0.5 FAIL->LIN
+ msp   PD cal=False truth=non['non'] r=1.0721647866176212 | LIN inv 0.9998562084219634 | AMP inv 0.9998562084219634 FAIL->LIN
+ not   PD cal=False truth=none['none'] r=None | LIN inv 0.9980239141305042 | AMP inv 0.9980239141305042 FAIL->LIN
+ pyu   other cal=False truth=none['none'] r=None | LIN inv 1.0017306200800917 | AMP inv 1.0017306200800917 FAIL->LIN
+ smh   other cal=False truth=bloch['bloch'] r=0.445682498323158 | LIN bloch 0.5 | AMP bloch 0.5 earlyLIN
+ sqs   other cal=False truth=bloch['bloch'] r=0.4955820179810412 | LIN bloch 0.5 | AMP bloch 0.46379582934279384 
+ stb   PD cal=False truth=acoustic['acoustic', 'non'] r=1.1448147795436308 | LIN inv 1.0010593715586469 | AMP inv 1.0010593715586469 FAIL->LIN
+ stc   PD cal=False truth=non['acoustic', 'non'] r=1.1226049695398546 | LIN inv 1.0010594500716048 | AMP acoustic 1.03849502333885 earlyLIN
+ sur   PD cal=False truth=non['non'] r=1.0473073781993074 | LIN inv 1.0003503726064167 | AMP inv 1.0003503726064167 FAIL->LIN
+ tfz   other cal=False truth=bloch['bloch'] r=0.520614060252676 | LIN bloch 0.5205652740513583 | AMP bloch 0.5205652740513583 FAIL->LIN
+ thl   PD cal=False truth=none['none'] r=None | LIN inv 0.9994108200148314 | AMP inv 0.9994108200148314 FAIL->LIN
+ vcv   PD cal=False truth=bloch['bloch'] r=1.2074418056190412 | LIN inv 1.0015097293240283 | AMP inv 0.9902419303097676 
+ vcy   PD cal=False truth=acoustic['acoustic', 'non'] r=1.05045917383831 | LIN inv 1.0015269896515466 | AMP inv 1.0015269896515466 FAIL->LIN
+ vma   PD cal=False truth=none['none'] r=None | LIN inv 1.000597220838481 | AMP inv 1.000597220838481 FAIL->LIN
+ vmn   other cal=False truth=none['none'] r=None | LIN acoustic 0.9994181358880435 | AMP acoustic 0.9994181358880435 earlyLIN
+ vmy   PD cal=False truth=bloch['bloch'] r=1.2060312060503744 | LIN inv 1.00144851785862 | AMP inv 1.00144851785862 FAIL->LIN
+ vnb   PD cal=False truth=none['none'] r=None | LIN inv 1.0010442715602905 | AMP inv 1.0010442715602905 FAIL->LIN
+ vne   PD cal=False truth=acoustic['acoustic', 'non'] r=1.0547482470934793 | LIN inv 1.0012981067822926 | AMP inv 1.0012981067822926 FAIL->LIN
+ wfd   PD cal=True truth=non['non'] r=1.0599286514450688 | LIN inv 1.0012950391191437 | AMP inv 1.0012950391191437 FAIL->LIN
+ wfs   PD cal=False truth=none['none'] r=None | LIN inv 1.0016007878532072 | AMP inv 1.0016007878532072 FAIL->LIN
+ wft   PD cal=True truth=acoustic['acoustic', 'non'] r=0.9915626036996525 | LIN inv 1.0010698497322064 | AMP inv 0.9911774283305941 
+ wfu   PD cal=False truth=none['none'] r=None | LIN inv 1.0010095939087962 | AMP inv 1.002881262280372 
+ wfy   PD cal=False truth=none['none'] r=None | LIN inv 1.001076893574403 | AMP inv 1.001076893574403 FAIL->LIN
+ wha   PD cal=False truth=bloch['bloch'] r=1.0168492888224703 | LIN inv 1.001627877183547 | AMP inv 1.001627877183547 FAIL->LIN
+ wjo   PD cal=False truth=none['none'] r=None | LIN inv 1.0006545669717324 | AMP inv 1.0006545669717324 FAIL->LIN
+ wjw   other cal=False truth=bloch['bloch'] r=0.857893128980431 | LIN bloch 0.8574617568609577 | AMP bloch 0.7577753599792784 
+ wjz   other cal=False truth=bloch['bloch'] r=0.5790258643011634 | LIN bloch 0.5789497137607066 | AMP bloch 0.5535027309240239 
+ wlj   other cal=False truth=none['none'] r=None | LIN acoustic 0.9997213524401124 | AMP inv 0.9633548775211123 
+ wma   PD cal=False truth=bloch['bloch'] r=1.0013445572066864 | LIN inv 1.0005981548773093 | AMP inv 1.0005981548773093 FAIL->LIN
+ wnj   PD cal=False truth=non['acoustic', 'non'] r=0.9898406269874666 | LIN inv 0.9991273713037863 | AMP inv 0.9731026879403302 
+ xux   PD cal=False truth=inv['inv'] r=0.9869902136665009 | LIN inv 1.000183896873636 | AMP inv 1.000183896873636 FAIL->LIN
+ yyz   PD cal=False truth=none['none'] r=None | LIN inv 0.9955114864090161 | AMP inv 0.9955114864090161 FAIL->LIN
+ zbb   PD cal=False truth=none['none'] r=None | LIN inv 0.9949779935151246 | AMP bloch 1.0057898627946522 earlyLIN
+ zbo   PD cal=False truth=none['none'] r=None | LIN acoustic 0.9557613047812631 | AMP acoustic 0.9557613047812631 FAIL->LIN

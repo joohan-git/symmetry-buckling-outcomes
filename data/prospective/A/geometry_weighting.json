@@ -1,0 +1,21 @@
+{
+  "signature_scope": "same lattice Gram matrix, metric-preserving signed axis permutations, fractional origin shift, node relabeling, undirected edge orientation; not arbitrary lattice basis/isomorphism",
+  "graph_count": 873,
+  "all_duplicate_groups": [["qok", "rok"]],
+  "evaluation_duplicate_groups": [],
+  "original": {
+    "n": 111,
+    "table": [[26, 46], [36, 3]],
+    "p": 5.282351148135056e-09
+  },
+  "deduplicated": {
+    "n": 111,
+    "table": [[26, 46], [36, 3]],
+    "p": 5.282351148135056e-09
+  },
+  "missing_case_bounds": {
+    "PD": [0.3466666666666667, 0.38666666666666666],
+    "other": [0.9, 0.925]
+  },
+  "test_pool": 715
+}

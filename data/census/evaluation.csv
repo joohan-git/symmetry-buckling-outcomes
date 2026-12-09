@@ -1,0 +1,112 @@
+name,pop,irrep,space_group,truth,truth_type,truth_r,tie,lin,lin_r,correct,err
+alh,other,nontrivial,P 6/m m m,bloch,"k:0.336059,0.332927,0.497914",0.6031133377092339,['bloch'],bloch,0.6037294836169623,True,0.0010216088240870835
+alj,other,nontrivial,P 6/m m m,non,non,0.9877709381316581,"['bloch', 'non']",non,1.0014686459372837,True,0.013867291774684487
+apo,PD,invariant,P b c n,none,none,,['none'],inv,0.9997423248385453,False,
+baz,other,nontrivial,P 63/m m c,bloch,"k:0.5,0,0",0.44651094679255426,['bloch'],bloch,0.4464932638455889,True,-3.9602493717927345e-05
+bbc,other,nontrivial,P 4/m m m,non,non,1.0006479399635628,['non'],non,1.0004006226512283,True,-0.00024715716932721676
+bbl,other,nontrivial,I 21 21 21,non,non,1.0008765461304152,['non'],non,1.0007787150396208,True,-9.774541243134927e-05
+bpf,PD,invariant,P 1 2/c 1,inv,inv,0.9721592861281027,['inv'],inv,0.998158067506173,True,0.026743334913373884
+bpt,other,nontrivial,P n n n:2,bloch,"k:0.496555,0.49817,0.0270967",0.9822994796058562,['bloch'],bloch,0.9787857902052093,True,-0.0035770042370955046
+cco,PD,invariant,C m c m,inv,inv,0.9856644076308154,['inv'],inv,1.001229255521953,True,0.015791224447831986
+ceg,PD,invariant,P -3 m 1,inv,fold,0.9830565495091149,['inv'],inv,1.000357354578851,True,0.017598992731776564
+cep,PD,invariant,P -3 1 m,none,none,,['none'],inv,1.0005754635187936,False,
+ceq,PD,invariant,P -6 2 m,none,none,,['none'],inv,1.0004259242566507,False,
+ces,PD,invariant,P -6 2 m,inv,fold,0.9832671470301746,['inv'],inv,0.9996907378267467,True,0.016703080995004616
+cml,PD,invariant,C m c 21,none,none,,['none'],inv,0.958496541294687,False,
+crg,PD,invariant,C 1 2/m 1,none,none,,['none'],inv,0.9985042196960833,False,
+csm,other,nontrivial,P 6/m m m,bloch,"k:0.334287,0.330533,0.501013",0.7955432166652765,['bloch'],bloch,0.7957729422681062,True,0.0002887657112993214
+cyc,other,nontrivial,P 42/m m c,acoustic,acoustic,1.0827351431775518,"['acoustic', 'non']",acoustic,0.22439274655461347,True,-0.7927537976683033
+dag,PD,invariant,P 42/m n m,acoustic,acoustic,1.2294724426591617,"['acoustic', 'non']",inv,1.000335724326348,False,-0.18636995054336136
+dmc,PD,invariant,P 1 21/c 1,none,none,,['none'],inv,0.9967481374128819,False,
+ecp,PD,invariant,P 63/m,inv,inv,0.988280833898268,['inv'],inv,1.0011473114004867,True,0.01301904991060776
+ecq,other,nontrivial,P 6/m c c,bloch,"k:0,0.5,0",0.6529690692732257,['bloch'],bloch,0.6529159317071911,True,-8.137838151167642e-05
+elb,other,nontrivial,C m c a,non,non,1.0017977981985213,"['bloch', 'non']",non,1.0014414734264252,True,-0.00035568532166563305
+epx,other,nontrivial,I -4 m 2,non,non,1.001042864391627,['non'],non,1.0012029255310713,True,0.0001598943912772821
+ete,other,nontrivial,P 64 2 2,bloch,"k:-1.21638e-05,-4.46223e-06,0.321633",0.9985715796032947,['bloch'],bloch,0.9983487451375858,True,-0.00022315322232324686
+fna,PD,invariant,P 61 2 2,bloch,"k:0.269656,-8.57286e-06,-5.86385e-06",1.0114902934197594,['bloch'],inv,1.0008007068709541,False,-0.010568155343008478
+fnr,PD,invariant,P 63/m m c,non,non,1.090292065354122,['non'],inv,1.0010182777970407,False,-0.08188061749131925
+fsk,PD,invariant,P n m a,none,none,,['none'],inv,0.9823226888832345,False,
+fso,PD,invariant,P 1 21 1,none,none,,['none'],inv,0.9963402053490947,False,
+htp,PD,invariant,I m m a,inv,fold,0.9869981073774957,['inv'],inv,1.0002648850895068,True,0.013441543213554619
+jhw,PD,invariant,P 4/m n c,inv,fold,0.987325280381648,['inv'],inv,1.0003894167795122,True,0.01323184634026009
+jjt,PD,invariant,P -6 2 c,none,none,,['none'],inv,1.000443552812007,False,
+jus,PD,invariant,C m c m,none,none,,['none'],inv,0.996767477397581,False,
+knb,PD,invariant,P 6/m m m,none,none,,['none'],inv,1.001336141744644,False,
+knc,PD,invariant,P 42/m m c,inv,fold,0.9987734266833906,['inv'],inv,1.0007906977078391,True,0.002019748393934817
+lib,other,nontrivial,P 4/m m m,bloch,"k:0.5,0.5,0",0.48415644010577086,['bloch'],bloch,0.4840360090321239,True,-0.0002487441324143802
+lil,PD,invariant,I m m a,none,none,,['none'],inv,0.9999977288331817,False,
+lim,PD,invariant,I m m a,inv,fold,0.9868222007092929,['inv'],inv,0.9999156334824132,True,0.013268279497268276
+lom,PD,invariant,C m c a,inv,inv,0.9888643905371833,['inv'],inv,0.9989274729789174,True,0.010176402890053948
+lvt,PD,invariant,I 41/a m d:2,inv,fold,0.9806204022270845,['inv'],inv,1.000052392369129,True,0.019816016572684392
+mab,PD,invariant,P m n a,none,none,,['none'],inv,1.0001941598753092,False,
+mgz,PD,invariant,P 63/m m c,none,none,,['none'],inv,0.17435262424728,False,
+msp,PD,invariant,C 1 2/c 1,non,non,1.0721647866176212,['non'],inv,0.9998562084219634,False,-0.06744166484311709
+ncd,PD,invariant,P 42/m n m,inv,fold,0.9908551364734711,['inv'],inv,1.0011555228043392,True,0.010395451314435311
+nia,PD,invariant,P 63/m m c,non,non,1.0655960732867151,"['acoustic', 'non']",inv,1.0010575912584803,False,-0.060565615476765866
+nob,PD,invariant,P m n a,inv,fold,0.9905199622748164,['inv'],inv,0.99976716803029,True,0.00933570862543398
+not,PD,invariant,P 1 21/c 1,none,none,,['none'],inv,0.9980239141305042,False,
+ooc,PD,invariant,C 1 2/m 1,inv,fold,0.991417190895531,['inv'],inv,1.0011437797477678,True,0.009810793015855301
+oof,PD,invariant,C 1 2/c 1,inv,fold,0.9971136486314468,['inv'],inv,1.0010893355534072,True,0.003987195368769791
+pht,PD,invariant,P 62 2 2,inv,inv,0.9912703083648552,['inv'],inv,1.001042302885818,True,0.009858052277468277
+ptg,other,nontrivial,P 62 2 2,bloch,"k:0,0,0.5",0.9829519163329113,['bloch'],bloch,0.9847385208609685,True,0.0018175909710034244
+pyu,other,invariant,P a -3,none,none,,['none'],inv,1.0017306200800917,False,
+scn,other,nontrivial,I m m m,non,non,1.000738142884462,"['acoustic', 'non']",acoustic,1.000209300720827,True,-0.0005284520904845769
+shg,other,nontrivial,P 6/m m m,non,non,0.9837435996105893,['non'],non,0.987294279992272,True,0.0036093555100009667
+smb,PD,invariant,R 3 m:H,inv,inv,0.9795897885717879,['inv'],inv,1.0008258007805346,True,0.021678474455831376
+smh,other,nontrivial,P 61 2 2,bloch,"k:0.5,0,0",0.445682498323158,['bloch'],bloch,0.44565693815117724,True,-5.735062982481498e-05
+snw,other,nontrivial,I 41/a m d:2,non,non,1.000565670890556,['non'],non,1.001176600613918,True,0.0006105843335784122
+snx,PD,invariant,P 63/m m c,non,non,1.0225011426335162,"['acoustic', 'non']",inv,1.0011731740730914,False,-0.020858625649545326
+sqc,PD,invariant,I 41/a m d:2,inv,fold,0.9987734266838443,['inv'],inv,1.000790697099555,True,0.002019747784448578
+sqs,other,nontrivial,P 6/m m m,bloch,"k:0.5,0.5,0",0.4955820179810412,['bloch'],bloch,0.4955071241731083,True,-0.00015112293266406063
+srb,other,nontrivial,I m m a,non,non,1.000635754493065,['non'],non,0.9995307733949812,True,-0.0011042790477177045
+ssa,other,nontrivial,P 63/m m c,bloch,"k:0,0.5,0",0.9916888152217614,['bloch'],bloch,0.9914133973165867,True,-0.00027772613842891314
+sse,other,nontrivial,P 4/m m m,non,non,1.0005214214888023,"['acoustic', 'non']",acoustic,1.0002947881192576,True,-0.00022651525962069652
+sta,PD,invariant,P 63/m m c,acoustic,acoustic,1.0513164269079176,"['acoustic', 'non']",inv,1.001059451170014,False,-0.04780385281881039
+stb,PD,invariant,R -3 m:H,acoustic,acoustic,1.1448147795436308,"['acoustic', 'non']",inv,1.0010593715586469,False,-0.12557088758261015
+stc,PD,invariant,R -3 m:H,non,non,1.1226049695398546,"['acoustic', 'non']",inv,1.0010594500716048,False,-0.10827096152805216
+std,PD,invariant,P 63/m m c,bloch,"k:0.5,0.5,0",1.0601692659752844,['bloch'],inv,1.0010594538756583,False,-0.05575507043702976
+ste,PD,invariant,P 63/m m c,acoustic,acoustic,1.0329516154163163,"['acoustic', 'non']",inv,1.0010512398638542,False,-0.030882739400726944
+sur,PD,invariant,C c c m,non,non,1.0473073781993074,['non'],inv,1.0003503726064167,False,-0.044835935056264486
+sus,other,nontrivial,P 4/m m m,acoustic,acoustic,1.0010986257306451,"['acoustic', 'non']",acoustic,1.0011008221964048,True,2.194055314097554e-06
+tav,PD,invariant,C 1 2/c 1,inv,inv,0.9949730870010924,['inv'],inv,1.0006312713804548,True,0.005686771283851089
+tfv,PD,invariant,P -4 n 2,inv,inv,0.9980951406622288,['inv'],inv,1.0004540234195145,True,0.0023633846726480723
+tfz,other,nontrivial,P 6/m m m,bloch,"k:0,0.5,0",0.520614060252676,['bloch'],bloch,0.5205652740513583,True,-9.370895840576932e-05
+thl,PD,invariant,P 1 21/c 1,none,none,,['none'],inv,0.9994108200148314,False,
+tpr,other,nontrivial,P -6 m 2,bloch,"k:0.5,0.5,0",0.8268719085175975,['bloch'],bloch,0.826758636043419,True,-0.00013698914307236354
+tpt,other,nontrivial,P 6/m c c,bloch,"k:0.500045,-0.000237761,0.345081",0.805810886282683,['bloch'],bloch,0.8054349289265904,True,-0.00046655780219972964
+txs,PD,invariant,P -6 2 c,bloch,"k:0,0.5,0",1.0028819650151264,['bloch'],inv,1.000560595660779,False,-0.002314698474323751
+uoc,other,nontrivial,I 41 2 2,non,non,1.000643566371638,"['acoustic', 'non']",acoustic,1.000365381582073,True,-0.0002780058743331315
+uon,PD,invariant,P 62 2 2,bloch,"k:0,0,0.5",1.0545425980725005,['bloch'],inv,1.000220188614034,False,-0.051512769192783026
+utx,other,nontrivial,I 4 3 2,non,non,1.0022058495309445,['non'],non,1.001412890898045,True,-0.0007912133353348283
+vcr,other,nontrivial,P n n a,acoustic,acoustic,1.001670123214352,"['acoustic', 'non']",acoustic,1.0010385603130254,True,-0.0006305098721520741
+vcv,PD,invariant,P b c n,bloch,"k:0.5,0.5,0",1.2074418056190412,['bloch'],inv,1.0015097293240283,False,-0.1705523821824556
+vcx,PD,invariant,C m c a,inv,fold,0.9929719942409473,['inv'],inv,1.0010639145981117,True,0.00814919293202232
+vcy,PD,invariant,P b c a,acoustic,acoustic,1.05045917383831,"['acoustic', 'non']",inv,1.0015269896515466,False,-0.0465817096041613
+vma,PD,invariant,C 1 2/c 1,none,none,,['none'],inv,1.000597220838481,False,
+vml,other,nontrivial,I 1 2/a 1,bloch,"k:0.5,0.5,0",0.7513941683331492,['bloch'],bloch,0.7511340659554014,True,-0.0003461596971463532
+vmn,other,invariant,I 1 2/a 1,none,none,,['none'],acoustic,0.9994181358880435,False,
+vmy,PD,invariant,I 1 2/a 1,bloch,"k:0,0.5,0.5",1.2060312060503744,['bloch'],inv,1.00144851785862,False,-0.16963299719394587
+vnb,PD,invariant,C 1 2/c 1,none,none,,['none'],inv,1.0010442715602905,False,
+vne,PD,invariant,P 1 21/c 1,acoustic,acoustic,1.0547482470934793,"['acoustic', 'non']",inv,1.0012981067822926,False,-0.05067573277175552
+wfs,PD,invariant,I -4 2 m,none,none,,['none'],inv,1.0016007878532072,False,
+wfu,PD,invariant,P -4 21 c,none,none,,['none'],inv,1.0010095939087962,False,
+wfy,PD,invariant,I -4,none,none,,['none'],inv,1.001076893574403,False,
+wha,PD,invariant,P -4 21 c,bloch,"k:0.5,0,0",1.0168492888224703,['bloch'],inv,1.001627877183547,False,-0.014969191409427096
+wji,other,nontrivial,P 61 2 2,bloch,"k:0.5,0,0",0.8591466997223667,['bloch'],bloch,0.8589288767699298,True,-0.0002535340617699777
+wjl,PD,invariant,P 61 2 2,inv,inv,0.9784469040592823,['inv'],inv,0.999453303027438,True,0.021469125080785245
+wjo,PD,invariant,P 61 2 2,none,none,,['none'],inv,1.0006545669717324,False,
+wjw,other,nontrivial,P 62 2 2,bloch,"k:0.50025,-0.00052508,0.582055",0.857893128980431,['bloch'],bloch,0.8574617568609577,True,-0.0005028273393283822
+wjz,other,nontrivial,P 61 2 2,bloch,"k:0.5,0.5,0",0.5790258643011634,['bloch'],bloch,0.5789497137607066,True,-0.000131514920406417
+wkf,PD,invariant,P 61 2 2,inv,fold,0.9879998270885056,['inv'],inv,1.0009866644697256,True,0.01314457454865181
+wlj,other,nontrivial,P 32 2 1,none,none,,['none'],acoustic,0.9997213524401124,False,
+wma,PD,invariant,P 32 2 1,bloch,"k:0.5,0.5,0",1.0013445572066864,['bloch'],inv,1.0005981548773093,False,-0.0007454000963057483
+wmk,other,nontrivial,P -3 1 c,bloch,"k:0.000574057,-0.105787,-0.000496745",0.9969491753387228,['bloch'],bloch,0.9969066592957431,True,-4.2646148902591996e-05
+wnj,PD,invariant,P 32 2 1,non,non,0.9898406269874666,"['acoustic', 'non']",inv,0.9991273713037863,False,0.009382060165163741
+wys,PD,invariant,R 3 2:H,inv,inv,0.929078035413963,['inv'],inv,0.9957791283641795,True,0.07179277779449045
+wyt,other,nontrivial,R 3 m:H,bloch,"k:0.5,0,0.5",0.8294109816432476,['bloch'],bloch,0.8290294413982815,True,-0.0004600134956136426
+xft,PD,invariant,I 41 m d,inv,fold,0.99075743153451,['inv'],inv,1.000586901220964,True,0.009921166749392807
+xux,PD,invariant,I -4 m 2,inv,fold,0.9869902136665009,['inv'],inv,1.000183896873636,True,0.013367592732376643
+yyz,PD,invariant,P 61 2 2,none,none,,['none'],inv,0.9955114864090161,False,
+zbb,PD,invariant,C 1 2/m 1,none,none,,['none'],inv,0.9949779935151246,False,
+zbo,PD,invariant,C 1 2 1,none,none,,['none'],acoustic,0.9557613047812631,False,
+zlg,other,nontrivial,P 42/m m c,acoustic,acoustic,1.0008989783371807,"['acoustic', 'non']",acoustic,1.0005889600537539,True,-0.00030973983402582395

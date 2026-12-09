@@ -1,0 +1,38 @@
+{
+  "name": "rna",
+  "start_utc": "2026-12-07T17:24:58.771213+00:00",
+  "status": "censored",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 47.34375,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "timeout",
+    "p_ref": 2.5763277740378998e-08,
+    "cpu": 1500.71875,
+    "reached_r": 1.0773527024909682,
+    "lin_bloch_first": 1.037420618099598
+  },
+  "target": null,
+  "cpu": 1548.5625,
+  "wall": 1569.6335186000215,
+  "end_utc": "2026-12-07T17:51:08.401929+00:00",
+  "memory": {
+    "rss": 210391040,
+    "vms": 256729088,
+    "num_page_faults": 1376518194,
+    "peak_wset": 389685248,
+    "wset": 210391040,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 44736,
+    "pagefile": 256729088,
+    "peak_pagefile": 417038336,
+    "private": 256729088
+  }
+}

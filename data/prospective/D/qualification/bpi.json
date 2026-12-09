@@ -1,0 +1,22 @@
+{
+  "name": "bpi",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:15.447288+00:00",
+  "n": 531,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "bf400b4fb25f5d4a477046059eb0a39a33afbc2b773b0534da98d63f90eabe3a",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0000000000000002,
+  "p_gamma": 2.0581326782849683e-08,
+  "symmetry": {
+    "projector_idempotence": 0.0,
+    "K0_invariance": 6.563055803817059e-16,
+    "spectrum_defect": 3.7414515929867775e-14,
+    "order": 8,
+    "dim_inv": 68,
+    "dim_non": 463
+  },
+  "cpu": 0.25,
+  "end_utc": "2026-12-08T06:06:15.702468+00:00"
+}

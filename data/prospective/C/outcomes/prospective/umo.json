@@ -1,0 +1,29 @@
+{
+  "name": "umo",
+  "group": "prospective",
+  "source": "c1_paths\\umo.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.8554721093874452,
+    "minimum_bound": "<=",
+    "minimum_index": 11,
+    "minimum_neighborhood": [{
+        "rho": 0.48132268036849823,
+        "amplitude": 0.4812284459318928,
+        "stiffness": 0.8690717445676421
+      }, {
+        "rho": 0.5313231815784314,
+        "amplitude": 0.5312084176977043,
+        "stiffness": 0.8554721093874452
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 12,
+    "total_rows": 12
+  }
+}

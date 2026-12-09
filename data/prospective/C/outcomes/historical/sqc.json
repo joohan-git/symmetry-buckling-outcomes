@@ -1,0 +1,33 @@
+{
+  "name": "sqc",
+  "group": "historical",
+  "source": "c4_diagnostics\\sqc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.007087539154982515,
+    "minimum_bound": null,
+    "minimum_index": 45,
+    "minimum_neighborhood": [{
+        "rho": 0.9890099834044606,
+        "amplitude": 1.9843224151925694,
+        "stiffness": -0.007011731928860225
+      }, {
+        "rho": 0.9873731764969179,
+        "amplitude": 2.2276422880553453,
+        "stiffness": -0.007087539154982515
+      }, {
+        "rho": 0.9858436235017302,
+        "amplitude": 2.473304400322755,
+        "stiffness": -0.007039510713610517
+      }],
+    "fold_rho": 0.9987734266838443,
+    "dip": 0.09035709882367549,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.5834031913696265e-08,
+    "endpoint_refined": true,
+    "used_rows": 715,
+    "total_rows": 715
+  }
+}

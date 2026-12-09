@@ -1,0 +1,22 @@
+{
+  "name": "uny",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:46.254245+00:00",
+  "n": 759,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "233c47f9d56e23dd70805b754c345afd164c9ebf7a203031d32ee0512a8ab9ad",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 1.7274163621046016e-07,
+  "symmetry": {
+    "projector_idempotence": 9.66199854385749e-17,
+    "K0_invariance": 8.008007273728416e-16,
+    "spectrum_defect": 4.884981308350689e-15,
+    "order": 36,
+    "dim_inv": 21,
+    "dim_non": 738
+  },
+  "cpu": 0.4375,
+  "end_utc": "2026-12-08T06:05:46.683038+00:00"
+}

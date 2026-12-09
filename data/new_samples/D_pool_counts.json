@@ -1,0 +1,26 @@
+{
+  "D_pool": {
+    "source_names": 2535,
+    "counts": {
+      "excluded": 893,
+      "joint_sources": 60,
+      "remaining_atlas_invariant": 0,
+      "new_reference_order": 1640,
+      "old_nontrivial_order": 0,
+      "old_invariant_order": 0
+    },
+    "selected": ["yfy", "ssh", "xfc", "eps", "ncl", "dnb", "phl", "epr", "cez", "nod", "uny", "ttk", "zfy", "gao", "stw", "dfv", "whj", "rea", "vcl", "aht", "lyq", "nca", "sbr", "wiu", "bpi", "ffj", "whv", "whr", "zbx", "wib", "kez", "svp", "whx", "ocl", "cbo", "flr", "wgx", "bcb", "wmf", "eed"],
+    "outside_atlas": ["aht", "bcb", "bpi", "cbo", "cez", "dfv", "dnb", "eed", "epr", "eps", "ffj", "flr", "gao", "kez", "lyq", "nca", "ncl", "nod", "ocl", "phl", "rea", "sbr", "ssh", "stw", "svp", "ttk", "uny", "vcl", "wgx", "whj", "whr", "whv", "whx", "wib", "wiu", "wmf", "xfc", "yfy", "zbx", "zfy"],
+    "strata": {
+      "invariant": ["yfy", "xfc", "ncl", "phl", "cez", "uny", "zfy", "stw", "whj", "vcl", "lyq", "sbr", "bpi", "whv", "zbx", "kez", "whx", "cbo", "wgx", "wmf"],
+      "nontrivial": ["ssh", "eps", "dnb", "epr", "nod", "ttk", "gao", "dfv", "rea", "aht", "nca", "wiu", "ffj", "whr", "wib", "svp", "ocl", "flr", "bcb", "eed"]
+    },
+    "screening": {
+      "examined": 350,
+      "eligible": 139,
+      "invariant": 20,
+      "nontrivial": 119,
+      "excluded": 211
+    }
+  }
+}

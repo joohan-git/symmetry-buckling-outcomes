@@ -1,0 +1,38 @@
+{
+  "name": "fsb",
+  "start_utc": "2026-12-07T16:02:20.740446+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 26.578125,
+  "truth": {
+    "first_type": "acoustic",
+    "first_class": "acoustic",
+    "first_r": 1.0011811681148697,
+    "tie_classes": ["acoustic", "non"],
+    "events": [["acoustic", 1.0011811681148697, 1.0012079167695793], ["non", 1.0011811681192295, 1.001207916773938], ["k:0.00400797,-0.00269761,-2.83189e-06", 1.0012034776617265, 1.0012302582118484], ["k:0.0015039,-0.0107472,2.8257e-05", 1.001379348008355, 1.0014063801733715]],
+    "source": "recomputed",
+    "status": "stopped_after_first_loss",
+    "p_ref": 2.527362106011746e-07,
+    "cpu": 17.09375,
+    "reached_r": 1.0113043545315707,
+    "lin_bloch_first": 1.0000222653136739
+  },
+  "target": true,
+  "cpu": 43.734375,
+  "wall": 47.92200940003386,
+  "end_utc": "2026-12-07T16:03:08.662262+00:00",
+  "memory": {
+    "rss": 200187904,
+    "vms": 247537664,
+    "num_page_faults": 675107594,
+    "peak_wset": 389685248,
+    "wset": 200187904,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 45280,
+    "pagefile": 247537664,
+    "peak_pagefile": 407732224,
+    "private": 247537664
+  }
+}

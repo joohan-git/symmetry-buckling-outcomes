@@ -1,0 +1,33 @@
+{
+  "name": "zbo",
+  "group": "historical",
+  "source": "c4_diagnostics\\zbo.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "timeout",
+    "minimum": 0.0008970733980238534,
+    "minimum_bound": "<=",
+    "minimum_index": 418,
+    "minimum_neighborhood": [{
+        "rho": 1.0824003334711056,
+        "amplitude": 100.01879452354844,
+        "stiffness": 0.0008970735889829677
+      }, {
+        "rho": 1.0826737953510068,
+        "amplitude": 100.26819951769505,
+        "stiffness": 0.0008970733980238534
+      }, {
+        "rho": 1.082947275713422,
+        "amplitude": 100.51760542127379,
+        "stiffness": 0.0008970743872351566
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 1139,
+    "total_rows": 1139
+  }
+}

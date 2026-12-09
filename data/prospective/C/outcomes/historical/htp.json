@@ -1,0 +1,33 @@
+{
+  "name": "htp",
+  "group": "historical",
+  "source": "c4_diagnostics\\htp.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0015421767678586319,
+    "minimum_bound": null,
+    "minimum_index": 44,
+    "minimum_neighborhood": [{
+        "rho": 0.9853119968694724,
+        "amplitude": 4.065264951546826,
+        "stiffness": -0.0015310182623171722
+      }, {
+        "rho": 0.9850169572869985,
+        "amplitude": 4.309323259564717,
+        "stiffness": -0.0015421767678586319
+      }, {
+        "rho": 0.9847240261088341,
+        "amplitude": 4.553222537529868,
+        "stiffness": -0.0015415189202051451
+      }],
+    "fold_rho": 0.9869981073774957,
+    "dip": 0.015842115286615832,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 1.0505592318299506e-07,
+    "endpoint_refined": true,
+    "used_rows": 216,
+    "total_rows": 216
+  }
+}

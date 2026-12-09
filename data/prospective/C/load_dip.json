@@ -1,0 +1,16 @@
+{
+  "C4_dip": {
+    "historical": {
+      "n": 66,
+      "median": 0.0,
+      "p90": 0.29028798065063377,
+      "zero_pairs": 41
+    },
+    "prospective": {
+      "n": 10,
+      "median": 0.0,
+      "p90": 0.0,
+      "zero_pairs": 10
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "vmr",
+  "group": "prospective",
+  "source": "c1_paths\\vmr.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0018769623626616301,
+    "minimum_bound": null,
+    "minimum_index": 435,
+    "minimum_neighborhood": [{
+        "rho": 1.1519930730671255,
+        "amplitude": 99.62953517253187,
+        "stiffness": 0.0018769689231462497
+      }, {
+        "rho": 1.1523720115207023,
+        "amplitude": 99.87483988345916,
+        "stiffness": 0.0018769623626616301
+      }, {
+        "rho": 1.152751051184849,
+        "amplitude": 100.12014631851154,
+        "stiffness": 0.0018769629028223202
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.000453319894021309,
+    "endpoint_refined": false,
+    "used_rows": 794,
+    "total_rows": 794
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "whr",
+  "status": "numerical_abstention",
+  "class3": "abstain",
+  "continuous_complete": false,
+  "error": "TimeoutError('Registered per-net prediction CPU cap')",
+  "traceback": "TimeoutError",
+  "utc": "2026-12-08T09:02:58.608731+00:00",
+  "irrep": "nontrivial"
+}

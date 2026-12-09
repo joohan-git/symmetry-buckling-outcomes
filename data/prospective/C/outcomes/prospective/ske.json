@@ -1,0 +1,29 @@
+{
+  "name": "ske",
+  "group": "prospective",
+  "source": "c1_paths\\ske.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": false,
+    "reason": "stopped_after_first_loss",
+    "minimum": 0.3813355047890412,
+    "minimum_bound": "<=",
+    "minimum_index": 31,
+    "minimum_neighborhood": [{
+        "rho": 1.001341353852101,
+        "amplitude": 1.0003199159806668,
+        "stiffness": 0.387449812918769
+      }, {
+        "rho": 1.011341392904684,
+        "amplitude": 1.010299821848157,
+        "stiffness": 0.3813355047890412
+      }],
+    "fold_rho": null,
+    "dip": null,
+    "dip_lower_bound": 0.0,
+    "endpoint_bracket_width": null,
+    "endpoint_refined": false,
+    "used_rows": 32,
+    "total_rows": 32
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "PD_paired": {
+    "gains": 22,
+    "losses": 0,
+    "p": 4.76837158203125e-07,
+    "baseline_correctness_identical": true
+  }
+}

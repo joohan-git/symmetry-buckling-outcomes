@@ -1,0 +1,33 @@
+{
+  "name": "vcx",
+  "group": "historical",
+  "source": "c4_diagnostics\\vcx.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0014882067304848802,
+    "minimum_bound": null,
+    "minimum_index": 40,
+    "minimum_neighborhood": [{
+        "rho": 0.9919513800506622,
+        "amplitude": 2.417693083794444,
+        "stiffness": -0.001477348909614372
+      }, {
+        "rho": 0.9916024664597574,
+        "amplitude": 2.661167392541645,
+        "stiffness": -0.0014882067304848802
+      }, {
+        "rho": 0.9912688239282492,
+        "amplitude": 2.9051047450600733,
+        "stiffness": -0.0014529121077168968
+      }],
+    "fold_rho": 0.9929719942409473,
+    "dip": 0.00477560295522983,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.820436090678058e-06,
+    "endpoint_refined": true,
+    "used_rows": 67,
+    "total_rows": 67
+  }
+}

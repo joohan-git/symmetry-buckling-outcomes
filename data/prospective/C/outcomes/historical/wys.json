@@ -1,0 +1,33 @@
+{
+  "name": "wys",
+  "group": "historical",
+  "source": "c4_diagnostics\\wys.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.004542400819494708,
+    "minimum_bound": null,
+    "minimum_index": 47,
+    "minimum_neighborhood": [{
+        "rho": 0.9190489346995496,
+        "amplitude": 6.760552450561452,
+        "stiffness": -0.004535548819634027
+      }, {
+        "rho": 0.9181742580741638,
+        "amplitude": 7.004312496259205,
+        "stiffness": -0.004542400819494708
+      }, {
+        "rho": 0.9173013350697052,
+        "amplitude": 7.248123989468348,
+        "stiffness": -0.004541257134229393
+      }],
+    "fold_rho": 0.929078035413961,
+    "dip": 0.2219506935833968,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 2.9394716105635155e-08,
+    "endpoint_refined": true,
+    "used_rows": 1612,
+    "total_rows": 1612
+  }
+}

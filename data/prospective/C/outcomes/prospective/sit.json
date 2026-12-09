@@ -1,0 +1,33 @@
+{
+  "name": "sit",
+  "group": "prospective",
+  "source": "c1_paths\\sit.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0007428015021769189,
+    "minimum_bound": null,
+    "minimum_index": 346,
+    "minimum_neighborhood": [{
+        "rho": 1.2304269295661838,
+        "amplitude": 84.41575357306425,
+        "stiffness": 0.0007428015708796582
+      }, {
+        "rho": 1.2317303025108992,
+        "amplitude": 84.66524973371824,
+        "stiffness": 0.0007428015021769189
+      }, {
+        "rho": 1.2330346545765776,
+        "amplitude": 84.91474654813425,
+        "stiffness": 0.0007428059091339062
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0013642762668772956,
+    "endpoint_refined": false,
+    "used_rows": 399,
+    "total_rows": 399
+  }
+}

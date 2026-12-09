@@ -1,0 +1,22 @@
+{
+  "name": "wmf",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:07:25.138762+00:00",
+  "n": 1083,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "ff0f30edc7411f3fc686999109308da44dd258d86ad9cc1984c2a624ddf048cb",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 6.66070365344907e-07,
+  "symmetry": {
+    "projector_idempotence": 1.6036419627083893e-16,
+    "K0_invariance": 7.709668952199514e-16,
+    "spectrum_defect": 5.10702591327572e-15,
+    "order": 18,
+    "dim_inv": 62,
+    "dim_non": 1021
+  },
+  "cpu": 0.8125,
+  "end_utc": "2026-12-08T06:07:25.983523+00:00"
+}

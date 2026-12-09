@@ -1,0 +1,35 @@
+{
+  "name": "yyz",
+  "extra_k": [],
+  "crit_k_scan": [[4.4603984028915777e-07, [0.0, 0.5, 0.0]], [4.4603984028945174e-07, [0.5, 0.0, 0.0]]],
+  "cpu_critk": 5.34375,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 3.144880810502721e-07,
+    "cpu": 1469.6875,
+    "reached_r": 1.3001192969477307,
+    "lin_bloch_first": 1.4183044355752756
+  },
+  "cpu_truth": 1469.6875,
+  "p_inv_ratio": 0.9999999999991785,
+  "cosang": 0.08590809427003879,
+  "lin": {
+    "inv": 0.9955114864090161,
+    "acoustic": 1.1931521092924506,
+    "bloch": 1.4175486573518297
+  },
+  "amp": {
+    "kind": "fail",
+    "why": "steps",
+    "r": null
+  },
+  "amp_trace_n": 55,
+  "rss": 254160896,
+  "cpu_pred": 42.390625
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ecu",
+  "start_utc": "2026-12-07T16:45:16.390465+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 13.921875,
+  "truth": {
+    "first_type": "inv",
+    "first_class": "inv",
+    "first_r": 0.9973741297116199,
+    "tie_classes": ["inv"],
+    "events": [["inv", 0.9973741297116199, 1.7793783367314226], ["fold", 0.9973741297116231, 1.7793783368153548]],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 1.0597650438442675e-06,
+    "cpu": 222.03125,
+    "reached_r": 1.3001635950369637,
+    "lin_bloch_first": 1.039395998334716
+  },
+  "target": true,
+  "cpu": 236.1875,
+  "wall": 241.69262709998293,
+  "end_utc": "2026-12-07T16:49:18.082238+00:00",
+  "memory": {
+    "rss": 182435840,
+    "vms": 227864576,
+    "num_page_faults": 957495848,
+    "peak_wset": 389685248,
+    "wset": 182435840,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 44192,
+    "pagefile": 227864576,
+    "peak_pagefile": 407732224,
+    "private": 227864576
+  }
+}

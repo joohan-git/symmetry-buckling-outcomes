@@ -1,0 +1,33 @@
+{
+  "name": "crg",
+  "group": "historical",
+  "source": "c4_diagnostics\\crg.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0004202617875921525,
+    "minimum_bound": null,
+    "minimum_index": 257,
+    "minimum_neighborhood": [{
+        "rho": 1.0133493424926834,
+        "amplitude": 57.89090306213423,
+        "stiffness": 0.0004202631380147572
+      }, {
+        "rho": 1.0134538961954354,
+        "amplitude": 58.139808402507406,
+        "stiffness": 0.0004202617875921525
+      }, {
+        "rho": 1.0135584532804787,
+        "amplitude": 58.3887178468173,
+        "stiffness": 0.0004202618615624359
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0001699630406013508,
+    "endpoint_refined": true,
+    "used_rows": 2396,
+    "total_rows": 2396
+  }
+}

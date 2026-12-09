@@ -1,0 +1,33 @@
+{
+  "name": "vmy",
+  "group": "historical",
+  "source": "c4_diagnostics\\vmy.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0014840668952590163,
+    "minimum_bound": null,
+    "minimum_index": 45,
+    "minimum_neighborhood": [{
+        "rho": 0.9959433246032631,
+        "amplitude": 4.256612454168763,
+        "stiffness": 0.0014871267965499567
+      }, {
+        "rho": 0.9963978072689794,
+        "amplitude": 4.49867415032133,
+        "stiffness": 0.0014840668952590163
+      }, {
+        "rho": 0.99685023746165,
+        "amplitude": 4.740976381399183,
+        "stiffness": 0.0014850468774741583
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008380932935412311,
+    "endpoint_refined": true,
+    "used_rows": 492,
+    "total_rows": 492
+  }
+}

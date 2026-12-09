@@ -1,0 +1,16 @@
+{
+  "pool_accounting": {
+    "atlas": 876,
+    "PD": 78,
+    "size_excluded": ["cal", "esg", "hjm", "zsd"],
+    "eligible": 794,
+    "comparison_removed": 40,
+    "prior_removed": ["ali", "bpb", "cds", "dib", "did", "dif", "diq", "fkm", "fsd", "fsl", "hbr", "hcd", "ilc", "kdd", "kkm", "lhb", "mcn", "mgq", "msw", "mys", "nin", "pfm", "ska", "skc", "srd", "svh", "svi", "tfn", "ths", "ttm", "vbn", "vmi", "vmx", "wix", "wnl", "xaq", "zmc", "zra"],
+    "equivalent_removed": ["rok"],
+    "remaining": 715,
+    "invariant_initial": 107,
+    "invariant_census_other": ["pyu", "vmn", "zbc"],
+    "invariant_size_excluded": ["esg"],
+    "eligible_invariant": 25
+  }
+}

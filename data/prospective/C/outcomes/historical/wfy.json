@@ -1,0 +1,29 @@
+{
+  "name": "wfy",
+  "group": "historical",
+  "source": "c4_diagnostics\\wfy.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0036458141884441885,
+    "minimum_bound": null,
+    "minimum_index": 279,
+    "minimum_neighborhood": [{
+        "rho": 1.2998675703142395,
+        "amplitude": 60.78913359730041,
+        "stiffness": 0.003645921331417964
+      }, {
+        "rho": 1.2999999999999985,
+        "amplitude": 60.818237119446295,
+        "stiffness": 0.0036458141884441885
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0011307061229430815,
+    "endpoint_refined": true,
+    "used_rows": 280,
+    "total_rows": 280
+  }
+}

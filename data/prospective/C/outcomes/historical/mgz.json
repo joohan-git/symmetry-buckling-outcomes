@@ -1,0 +1,29 @@
+{
+  "name": "mgz",
+  "group": "historical",
+  "source": "c4_diagnostics\\mgz.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0017580374964999699,
+    "minimum_bound": null,
+    "minimum_index": 254,
+    "minimum_neighborhood": [{
+        "rho": 1.2996780132886183,
+        "amplitude": 61.776347022453734,
+        "stiffness": 0.0017592032192645345
+      }, {
+        "rho": 1.3000000000000016,
+        "amplitude": 61.80963601700108,
+        "stiffness": 0.0017580374964999699
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0023393846057391254,
+    "endpoint_refined": true,
+    "used_rows": 255,
+    "total_rows": 255
+  }
+}

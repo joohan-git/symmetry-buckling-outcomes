@@ -1,0 +1,38 @@
+{
+  "name": "pyr",
+  "start_utc": "2026-12-07T16:36:51.859910+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 43.265625,
+  "truth": {
+    "first_type": "non",
+    "first_class": "non",
+    "first_r": 1.0009829191525585,
+    "tie_classes": ["acoustic", "non"],
+    "events": [["non", 1.0009829191525585, 1.0214879610856937], ["acoustic", 1.0009829192128652, 1.0214879612010854]],
+    "source": "recomputed",
+    "status": "stopped_after_first_loss",
+    "p_ref": 2.3342143391276863e-07,
+    "cpu": 31.4375,
+    "reached_r": 1.0059027275162178,
+    "lin_bloch_first": 1.0302549482275163
+  },
+  "target": true,
+  "cpu": 74.75,
+  "wall": 79.24252539995359,
+  "end_utc": "2026-12-07T16:38:11.098161+00:00",
+  "memory": {
+    "rss": 209190912,
+    "vms": 254869504,
+    "num_page_faults": 883102226,
+    "peak_wset": 389685248,
+    "wset": 209190912,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 44736,
+    "pagefile": 254869504,
+    "peak_pagefile": 407732224,
+    "private": 254869504
+  }
+}

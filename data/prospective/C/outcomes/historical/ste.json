@@ -1,0 +1,33 @@
+{
+  "name": "ste",
+  "group": "historical",
+  "source": "c4_diagnostics\\ste.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.003994279305814807,
+    "minimum_bound": null,
+    "minimum_index": 392,
+    "minimum_neighborhood": [{
+        "rho": 1.2908003805049049,
+        "amplitude": 89.58061689194591,
+        "stiffness": 0.003994283468603473
+      }, {
+        "rho": 1.2916008436443749,
+        "amplitude": 89.82953951978924,
+        "stiffness": 0.003994279305814807
+      }, {
+        "rho": 1.2924016924257955,
+        "amplitude": 90.07846483194996,
+        "stiffness": 0.003994279568485129
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008047619588487098,
+    "endpoint_refined": true,
+    "used_rows": 404,
+    "total_rows": 404
+  }
+}

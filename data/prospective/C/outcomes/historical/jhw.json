@@ -1,0 +1,33 @@
+{
+  "name": "jhw",
+  "group": "historical",
+  "source": "c4_diagnostics\\jhw.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0015347420081116801,
+    "minimum_bound": null,
+    "minimum_index": 45,
+    "minimum_neighborhood": [{
+        "rho": 0.9855601448701525,
+        "amplitude": 4.356018076310669,
+        "stiffness": -0.0015251823738707663
+      }, {
+        "rho": 0.9852799743635023,
+        "amplitude": 4.600671557642067,
+        "stiffness": -0.0015347420081116801
+      }, {
+        "rho": 0.9850015981884404,
+        "amplitude": 4.845110424211518,
+        "stiffness": -0.0015345844619790096
+      }],
+    "fold_rho": 0.987325280381648,
+    "dip": 0.017519427668526544,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 5.6216408084175384e-08,
+    "endpoint_refined": true,
+    "used_rows": 252,
+    "total_rows": 252
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gao",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:52.808267+00:00",
+  "n": 771,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "fbb005a2347227923b6f386158cbd8aca602ed9fae3b905ce51c8d4277fe1fd8",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 1.5430127009826791e-28,
+  "p_gamma": 9.165674496444132e-08,
+  "symmetry": {
+    "projector_idempotence": 1.26604876205492e-16,
+    "K0_invariance": 9.73191552937983e-17,
+    "spectrum_defect": 2.6645352591003757e-15,
+    "order": 48,
+    "dim_inv": 14,
+    "dim_non": 757
+  },
+  "cpu": 0.671875,
+  "end_utc": "2026-12-08T06:04:53.527278+00:00"
+}

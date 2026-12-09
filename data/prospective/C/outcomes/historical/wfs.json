@@ -1,0 +1,33 @@
+{
+  "name": "wfs",
+  "group": "historical",
+  "source": "c4_diagnostics\\wfs.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0025258135732087847,
+    "minimum_bound": null,
+    "minimum_index": 153,
+    "minimum_neighborhood": [{
+        "rho": 1.095080713499887,
+        "amplitude": 30.314856239226796,
+        "stiffness": 0.0025258154480813583
+      }, {
+        "rho": 1.0958538744123492,
+        "amplitude": 30.56312043737067,
+        "stiffness": 0.0025258135732087847
+      }, {
+        "rho": 1.0966273373104793,
+        "amplitude": 30.811397522711367,
+        "stiffness": 0.00252582218273586
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0009031391655329735,
+    "endpoint_refined": true,
+    "used_rows": 400,
+    "total_rows": 400
+  }
+}

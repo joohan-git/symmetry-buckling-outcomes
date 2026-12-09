@@ -1,0 +1,33 @@
+{
+  "name": "lom",
+  "group": "historical",
+  "source": "c4_diagnostics\\lom.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0012621281191409835,
+    "minimum_bound": null,
+    "minimum_index": 39,
+    "minimum_neighborhood": [{
+        "rho": 0.9881089960790941,
+        "amplitude": 2.4080121562634518,
+        "stiffness": -0.0012359476755585334
+      }, {
+        "rho": 0.9877890716934568,
+        "amplitude": 2.6459583018865738,
+        "stiffness": -0.0012621281191409835
+      }, {
+        "rho": 0.9874789566965203,
+        "amplitude": 2.884882377290744,
+        "stiffness": -0.0012352523983615053
+      }],
+    "fold_rho": 0.9888643905372055,
+    "dip": 0.0038255443504653375,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 3.7640377281711324e-06,
+    "endpoint_refined": true,
+    "used_rows": 60,
+    "total_rows": 60
+  }
+}

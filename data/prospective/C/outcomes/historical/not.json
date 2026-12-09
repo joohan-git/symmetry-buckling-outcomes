@@ -1,0 +1,29 @@
+{
+  "name": "not",
+  "group": "historical",
+  "source": "c4_diagnostics\\not.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.00038648689251639544,
+    "minimum_bound": null,
+    "minimum_index": 2358,
+    "minimum_neighborhood": [{
+        "rho": 1.2999688708838386,
+        "amplitude": 573.1075039122582,
+        "stiffness": 0.0003865536895611886
+      }, {
+        "rho": 1.3,
+        "amplitude": 573.1869460884581,
+        "stiffness": 0.00038648689251639544
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 9.248489158864004e-05,
+    "endpoint_refined": true,
+    "used_rows": 2359,
+    "total_rows": 2359
+  }
+}

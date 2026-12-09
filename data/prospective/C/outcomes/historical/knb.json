@@ -1,0 +1,33 @@
+{
+  "name": "knb",
+  "group": "historical",
+  "source": "c4_diagnostics\\knb.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.002055845715663746,
+    "minimum_bound": null,
+    "minimum_index": 45,
+    "minimum_neighborhood": [{
+        "rho": 1.0012537325514117,
+        "amplitude": 3.951883785449434,
+        "stiffness": 0.0020564690070407387
+      }, {
+        "rho": 1.0017503608938494,
+        "amplitude": 4.195227214239789,
+        "stiffness": 0.002055845715663746
+      }, {
+        "rho": 1.0022432932707084,
+        "amplitude": 4.438601617252203,
+        "stiffness": 0.0020591831759272108
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.000749228274972813,
+    "endpoint_refined": true,
+    "used_rows": 520,
+    "total_rows": 520
+  }
+}

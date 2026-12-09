@@ -1,0 +1,225 @@
+{
+  "scaling": {
+    "all25": {
+      "n": 25,
+      "slope": 1.0172598156841972,
+      "pearson_r": 0.962083397705914,
+      "log10_span": 1.651480213794172,
+      "ratio_min": 0.6753922429033266,
+      "ratio_median": 1.1090377320979408,
+      "ratio_max": 2.1645737965397003
+    },
+    "pair_once24": {
+      "n": 24,
+      "slope": 0.967316017744062,
+      "pearson_r": 0.9614674526714682,
+      "log10_span": 1.651480213794172,
+      "ratio_min": 0.6753922429678667,
+      "ratio_median": 1.1358770650215555,
+      "ratio_max": 2.1645737965397003
+    },
+    "without_pair23": {
+      "n": 23,
+      "slope": 0.8927440709817849,
+      "pearson_r": 0.9659058346491551,
+      "log10_span": 1.651480213794172,
+      "ratio_min": 0.9327912242972325,
+      "ratio_median": 1.1627163979451702,
+      "ratio_max": 2.1645737965397003
+    }
+  },
+  "PD_indicator_intervals": {
+    "8": [0, 0.36941664755281917],
+    "64": [0, 0.05600908938663656]
+  },
+  "geometry": {
+    "graphs": {
+      "knc": {
+        "vertices": 12,
+        "edges": 32,
+        "degree_multiplicities": {
+          "4": 8,
+          "8": 4
+        },
+        "cell": [[1.4605958847768918, 0.0, 0.0], [0.0, 1.4605958847768918, 0.0], [0.0, -0.0, 4.618786986585998]],
+        "edge_length_range": [1.0, 1.0],
+        "undirected_vectors": [{
+            "vector": [0.365148971194, -0.730297942388, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.365148971194, -0.730297942388, 0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.365148971194, 0.730297942388, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.365148971194, 0.730297942388, 0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, -0.365148971194, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, -0.365148971194, 0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, 0.365148971194, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, 0.365148971194, 0.577348373323],
+            "multiplicity": 4
+          }],
+        "local_star_signatures": [{
+            "signature": {
+              "degree": 4,
+              "gram_upper": [-1.0, -1.0, -0.0666701693, -0.0666701693, 0.0666701693, 0.0666701693],
+              "inversion_symmetric": true
+            },
+            "multiplicity": 8
+          }, {
+            "signature": {
+              "degree": 8,
+              "gram_upper": [-0.8666662288, -0.8666662288, -0.8666662288, -0.8666662288, -0.3333377116, -0.3333377116, -0.3333377116, -0.3333377116, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.0666701693, -0.0666701693, -0.0666701693, -0.0666701693, 0.2000039405, 0.2000039405, 0.2000039405, 0.2000039405, 0.7333324577, 0.7333324577, 0.7333324577, 0.7333324577],
+              "inversion_symmetric": false
+            },
+            "multiplicity": 2
+          }, {
+            "signature": {
+              "degree": 8,
+              "gram_upper": [-1.0, -1.0, -1.0, -1.0, -0.7333324577, -0.7333324577, -0.7333324577, -0.7333324577, -0.3333377116, -0.3333377116, -0.3333377116, -0.3333377116, -0.0666701693, -0.0666701693, -0.0666701693, -0.0666701693, 0.0666701693, 0.0666701693, 0.0666701693, 0.0666701693, 0.3333377116, 0.3333377116, 0.3333377116, 0.3333377116, 0.7333324577, 0.7333324577, 0.7333324577, 0.7333324577],
+              "inversion_symmetric": true
+            },
+            "multiplicity": 2
+          }]
+      },
+      "sqc": {
+        "vertices": 12,
+        "edges": 32,
+        "degree_multiplicities": {
+          "4": 8,
+          "8": 4
+        },
+        "cell": [[1.4605958847768918, 0.0, 0.0], [0.0, 1.4605958847768918, 0.0], [0.0, -0.0, 4.618786986585998]],
+        "edge_length_range": [1.0, 1.0],
+        "undirected_vectors": [{
+            "vector": [0.365148971194, -0.730297942388, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.365148971194, -0.730297942388, 0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.365148971194, 0.730297942388, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.365148971194, 0.730297942388, 0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, -0.365148971194, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, -0.365148971194, 0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, 0.365148971194, -0.577348373323],
+            "multiplicity": 4
+          }, {
+            "vector": [0.730297942388, 0.365148971194, 0.577348373323],
+            "multiplicity": 4
+          }],
+        "local_star_signatures": [{
+            "signature": {
+              "degree": 4,
+              "gram_upper": [-1.0, -1.0, -0.0666701693, -0.0666701693, 0.0666701693, 0.0666701693],
+              "inversion_symmetric": true
+            },
+            "multiplicity": 8
+          }, {
+            "signature": {
+              "degree": 8,
+              "gram_upper": [-0.8666662288, -0.8666662288, -0.8666662288, -0.8666662288, -0.3333377116, -0.3333377116, -0.3333377116, -0.3333377116, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.3333311442, -0.0666701693, -0.0666701693, -0.0666701693, -0.0666701693, 0.2000039405, 0.2000039405, 0.2000039405, 0.2000039405, 0.7333324577, 0.7333324577, 0.7333324577, 0.7333324577],
+              "inversion_symmetric": false
+            },
+            "multiplicity": 4
+          }]
+      }
+    },
+    "quotient_multigraph_isomorphic": true,
+    "quotient_mapping": {
+      "0": 0,
+      "8": 10,
+      "5": 3,
+      "7": 4,
+      "2": 7,
+      "11": 9,
+      "1": 2,
+      "3": 6,
+      "9": 8,
+      "4": 1,
+      "6": 5,
+      "10": 11
+    },
+    "same_undirected_beam_vector_multiset": true,
+    "scope": "Quotient graph omits cell translations. Edge vectors and local-star signatures are geometric diagnostics, not a proof of equality of loaded equilibria or full spectra.",
+    "fold_motif": {
+      "states": {
+        "knc": {
+          "rho": 0.9987728255909445,
+          "cell_strain": [0.0008197556120180343, 0.0008197556120180478, -0.002852667059918123, 6.4814691474646304e-18, 1.7859943836940067e-17, 1.17439438159445e-17],
+          "parent_nonaffine_translation_max": 5.99106554677933e-17,
+          "degree8_rotation_max": 8.250799700692611e-17,
+          "degree4_rotation_magnitudes": [0.0021528014864450142, 0.002152801486445075, 0.0021528014864450767, 0.002152801486445022, 0.0021528014864450316, 0.002152801486445039, 0.0021528014864450502, 0.0021528014864450515]
+        },
+        "sqc": {
+          "rho": 0.9987728255907882,
+          "cell_strain": [0.0008197556121374251, 0.0008197556121371558, -0.002852667060157327, -4.422340324059806e-18, 5.097343236836048e-18, -8.597913412992917e-19],
+          "parent_nonaffine_translation_max": 1.1627556096581148e-16,
+          "degree8_rotation_max": 2.0657641279591533e-17,
+          "degree4_rotation_magnitudes": [0.00215280148665541, 0.0021528014866553807, 0.0021528014866554167, 0.002152801486655394, 0.002152801486655368, 0.0021528014866553724, 0.0021528014866554063, 0.002152801486655376]
+        }
+      },
+      "max_nonaffine_profile_difference": 2.1040244199688196e-13,
+      "max_normalized_mode_profile_difference": 1.0749179324420766e-12,
+      "cell_strain_max_difference": 2.392040558685249e-13,
+      "interpretation": "At the refined folds all 64 parent beams share a single local deformation profile under signed Cartesian axis permutations; degree-four joints rotate, degree-eight joints do not, and parent nonaffine translations vanish. Equal local beam deformations and cell strains explain the matched fold configurations; this check does not establish equality of the whole nonlinear branches or competing spectra."
+    }
+  },
+  "reference_matched_group": [{
+      "name": "sta",
+      "pop": "PD",
+      "irrep": "invariant",
+      "space_group": "P 63/m m c",
+      "truth": "acoustic",
+      "truth_type": "acoustic",
+      "truth_r": "1.0513164269079176",
+      "tie": "['acoustic', 'non']",
+      "lin": "inv",
+      "lin_r": "1.001059451170014",
+      "correct": "False",
+      "err": "-0.04780385281881039"
+    }, {
+      "name": "stc",
+      "pop": "PD",
+      "irrep": "invariant",
+      "space_group": "R -3 m:H",
+      "truth": "non",
+      "truth_type": "non",
+      "truth_r": "1.1226049695398546",
+      "tie": "['acoustic', 'non']",
+      "lin": "inv",
+      "lin_r": "1.0010594500716048",
+      "correct": "False",
+      "err": "-0.10827096152805216"
+    }, {
+      "name": "std",
+      "pop": "PD",
+      "irrep": "invariant",
+      "space_group": "P 63/m m c",
+      "truth": "bloch",
+      "truth_type": "k:0.5,0.5,0",
+      "truth_r": "1.0601692659752844",
+      "tie": "['bloch']",
+      "lin": "inv",
+      "lin_r": "1.0010594538756583",
+      "correct": "False",
+      "err": "-0.05575507043702976"
+    }]
+}

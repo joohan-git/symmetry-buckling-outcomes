@@ -1,0 +1,22 @@
+{
+  "name": "phl",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:32.750914+00:00",
+  "n": 663,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "53702449627bc65691de95483c5be925d463fa9e0bfea465deb0aa436e87bdbf",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 2.0634118910998995e-08,
+  "symmetry": {
+    "projector_idempotence": 1.8329073089791814e-17,
+    "K0_invariance": 5.153729099053529e-16,
+    "spectrum_defect": 9.836575998178887e-14,
+    "order": 4,
+    "dim_inv": 169,
+    "dim_non": 494
+  },
+  "cpu": 0.3125,
+  "end_utc": "2026-12-08T06:05:33.098041+00:00"
+}

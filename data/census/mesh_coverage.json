@@ -1,0 +1,10 @@
+{
+  "remaining_sector_refinement": {
+    "names": ["dag", "fna", "fnr", "msp", "nia", "sta", "stb", "stc", "std", "ste", "uon", "vcv", "vcy", "vmy", "vne", "wma", "wnj"],
+    "n": 17,
+    "four_element_CPU_seconds": 2934.484375,
+    "smoke_factor9_core_hours": 7.3362109375,
+    "protocol_cap_core_hours": 56.666666666666664,
+    "estimate_basis": "Ninefold smoke-timing factor from mesh8 protocol; not a runtime guarantee."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ssh",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:41.871251+00:00",
+  "n": 747,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "1c1c176c50da355774b5ce08b47746df5b7d2399639aab3e3e903770074047af",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": -9.019793575360928e-20,
+  "p_gamma": 1.977631991957925e-07,
+  "symmetry": {
+    "projector_idempotence": 2.2474176840604457e-16,
+    "K0_invariance": 8.036499560920005e-16,
+    "spectrum_defect": 3.9968028886505635e-15,
+    "order": 24,
+    "dim_inv": 32,
+    "dim_non": 715
+  },
+  "cpu": 0.359375,
+  "end_utc": "2026-12-08T06:04:42.252158+00:00"
+}

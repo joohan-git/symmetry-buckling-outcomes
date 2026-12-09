@@ -1,0 +1,22 @@
+{
+  "name": "flr",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:08.705740+00:00",
+  "n": 1131,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "a457fea45c46b1fab4ef29f18f726dbd8cf04ecadbebc1d467465a02376cdb0d",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 6.331175758174281e-26,
+  "p_gamma": 8.832044573972628e-07,
+  "symmetry": {
+    "projector_idempotence": 1.6478959984131105e-16,
+    "K0_invariance": 2.6587584027137816e-16,
+    "spectrum_defect": 4.884981308350689e-15,
+    "order": 24,
+    "dim_inv": 48,
+    "dim_non": 1083
+  },
+  "cpu": 1.21875,
+  "end_utc": "2026-12-08T06:05:09.913545+00:00"
+}

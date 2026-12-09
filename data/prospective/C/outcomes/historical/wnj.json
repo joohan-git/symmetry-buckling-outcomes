@@ -1,0 +1,33 @@
+{
+  "name": "wnj",
+  "group": "historical",
+  "source": "c4_diagnostics\\wnj.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.00150650338527654,
+    "minimum_bound": null,
+    "minimum_index": 632,
+    "minimum_neighborhood": [{
+        "rho": 0.9076380043460891,
+        "amplitude": 140.70692624818363,
+        "stiffness": -0.0015063917545728163
+      }, {
+        "rho": 0.9070849879671458,
+        "amplitude": 140.90898394472578,
+        "stiffness": -0.00150650338527654
+      }, {
+        "rho": 0.9065316338593541,
+        "amplitude": 141.1105971283714,
+        "stiffness": -0.0015063894926044836
+      }],
+    "fold_rho": 0.9948346795456755,
+    "dip": 0.14262906929118813,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 7.989164330091114e-07,
+    "endpoint_refined": true,
+    "used_rows": 792,
+    "total_rows": 792
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "draw_correction": {
+    "utc": "2026-12-08T06:11:18.892615+00:00",
+    "bad_names": ["wgf", "wip"],
+    "prior_predictions": 0,
+    "prior_truths": 0,
+    "applied_utc": "2026-12-08T06:13:31.813240+00:00",
+    "removed": ["wip"],
+    "added": ["eed"],
+    "new_draw_sha256": "[internal checksum omitted]",
+    "new_implementation_sha256": "[internal checksum omitted]"
+  }
+}

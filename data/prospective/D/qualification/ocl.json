@@ -1,0 +1,22 @@
+{
+  "name": "ocl",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:05:07.235557+00:00",
+  "n": 1263,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "71029289de05595c642b46fc13650d83104a36c7ebfa2062acd5ee5118762a44",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 1.7455267389264916e-29,
+  "p_gamma": 1.0693806596280242e-06,
+  "symmetry": {
+    "projector_idempotence": 2.0197095381069493e-17,
+    "K0_invariance": 2.0560622249279705e-16,
+    "spectrum_defect": 4.6629367034256575e-15,
+    "order": 32,
+    "dim_inv": 36,
+    "dim_non": 1227
+  },
+  "cpu": 1.40625,
+  "end_utc": "2026-12-08T06:05:08.657679+00:00"
+}

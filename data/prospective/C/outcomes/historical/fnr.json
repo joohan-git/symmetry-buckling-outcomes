@@ -1,0 +1,33 @@
+{
+  "name": "fnr",
+  "group": "historical",
+  "source": "c4_diagnostics\\fnr.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0006311711388039853,
+    "minimum_bound": null,
+    "minimum_index": 39,
+    "minimum_neighborhood": [{
+        "rho": 1.0005368887311916,
+        "amplitude": 1.5001554006605045,
+        "stiffness": 0.0006642837722608946
+      }, {
+        "rho": 1.000775891919312,
+        "amplitude": 1.726793965476802,
+        "stiffness": 0.0006311711388039853
+      }, {
+        "rho": 1.0009911387030859,
+        "amplitude": 1.9616360235546009,
+        "stiffness": 0.0006449687689321121
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0004146538925791088,
+    "endpoint_refined": true,
+    "used_rows": 907,
+    "total_rows": 907
+  }
+}

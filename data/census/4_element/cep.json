@@ -1,0 +1,36 @@
+{
+  "name": "cep",
+  "extra_k": [],
+  "crit_k_scan": [[1.9857446477328902e-07, [0.5, 0.5, 0.5]], [1.9857446477329863e-07, [0.0, 0.5, 0.5]]],
+  "cpu_critk": 3.4375,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 1.831572823110765e-07,
+    "cpu": 129.609375,
+    "reached_r": 1.3002662648395913,
+    "lin_bloch_first": 1.0841745535185863
+  },
+  "cpu_truth": 129.609375,
+  "p_inv_ratio": 0.9999999999999802,
+  "cosang": 0.008612541089259226,
+  "lin": {
+    "inv": 1.0005754635187936,
+    "bloch": 1.0847917633129278,
+    "acoustic": 1.0877815444077914,
+    "non": 1.145628466000908
+  },
+  "amp": {
+    "kind": "none",
+    "r": 1.306275632100169,
+    "q": 5.799053345302656
+  },
+  "amp_trace_n": 53,
+  "rss": 202878976,
+  "cpu_pred": 23.171875
+}

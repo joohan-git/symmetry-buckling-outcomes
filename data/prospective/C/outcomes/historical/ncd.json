@@ -1,0 +1,33 @@
+{
+  "name": "ncd",
+  "group": "historical",
+  "source": "c4_diagnostics\\ncd.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "recovered",
+    "minimum": -0.0030976962440561278,
+    "minimum_bound": null,
+    "minimum_index": 39,
+    "minimum_neighborhood": [{
+        "rho": 0.9886546965718251,
+        "amplitude": 2.2020359251892447,
+        "stiffness": -0.0030440935728754384
+      }, {
+        "rho": 0.9879103993351463,
+        "amplitude": 2.4451708080948715,
+        "stiffness": -0.0030976962440561278
+      }, {
+        "rho": 0.9871979583855134,
+        "amplitude": 2.6892688584154305,
+        "stiffness": -0.0030593932334238945
+      }],
+    "fold_rho": 0.9908551364734711,
+    "dip": 0.01361841494702809,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 1.4689238051479592e-06,
+    "endpoint_refined": true,
+    "used_rows": 87,
+    "total_rows": 87
+  }
+}

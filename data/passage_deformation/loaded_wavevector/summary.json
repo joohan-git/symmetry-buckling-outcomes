@@ -1,0 +1,118 @@
+{
+  "results": [{
+      "name": "wfs",
+      "rho": 1.29055062242858,
+      "dimension": 555,
+      "J": 0.8120085213805646,
+      "residual": 5.600133047272961e-13,
+      "fixed_minimum": {
+        "k": [0.0, 0.5, 0.5],
+        "value": 0.0001226319469790801
+      },
+      "searched_minimum": {
+        "k": [0.0, -0.5, -0.5],
+        "value": 0.0001226319469790801
+      },
+      "local_searches": [{
+          "k": [0.0, -0.5, -0.5],
+          "value": 0.0001226319469790801,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 69
+        }, {
+          "k": [-0.5, 0.0, -0.5],
+          "value": 0.00012263194698154868,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 69
+        }, {
+          "k": [0.4999938790015437, -7.903277843557266e-06, -0.4999956822760039],
+          "value": 0.00012263195043750436,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 200
+        }],
+      "evaluations": 400,
+      "cpu_seconds": 43.546875,
+      "peak_RSS_bytes": 324616192
+    }, {
+      "name": "mgz",
+      "rho": 1.2996780132886183,
+      "dimension": 939,
+      "J": 0.310946368425476,
+      "residual": 1.5224740397201843e-13,
+      "fixed_minimum": {
+        "k": [0.0014598765432098765, 0.0008317901234567895, 0.009413580246914157],
+        "value": 0.0010641780662186602
+      },
+      "searched_minimum": {
+        "k": [8.249212e-06, -2.255276e-06, -0.006251644473],
+        "value": 0.0010621381489259148
+      },
+      "local_searches": [{
+          "k": [8.662120574609578e-05, -8.118447418992147e-05, 0.0062491379436960814],
+          "value": 0.001062143632491061,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 131
+        }, {
+          "k": [8.249211667421541e-06, -2.2552759340599415e-06, -0.006251644472678952],
+          "value": 0.0010621381489259148,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 208
+        }, {
+          "k": [-2.2552759340599415e-06, 8.249211667421541e-06, 0.006251644472679008],
+          "value": 0.0010621381489293042,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 208
+        }],
+      "evaluations": 516,
+      "cpu_seconds": 173.484375,
+      "peak_RSS_bytes": 352030720
+    }, {
+      "name": "dmc",
+      "rho": 1.2989831502114244,
+      "dimension": 303,
+      "J": 0.46265592726642824,
+      "residual": 1.2340759425798941e-11,
+      "fixed_minimum": {
+        "k": [-0.005635064201491631, 0.02867118565381635, -0.024000096186407888],
+        "value": 0.0004556722450313105
+      },
+      "searched_minimum": {
+        "k": [-0.004437429866, 1.191141e-06, 0.004402471583],
+        "value": 0.0002101729584931976
+      },
+      "local_searches": [{
+          "k": [-0.0062693735498629, 1.4135689779815053e-06, 0.0062249339876903065],
+          "value": 0.00021029092561528474,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 156
+        }, {
+          "k": [-0.0062693735498629, -1.4135689779815053e-06, 0.0062249339876903065],
+          "value": 0.0002102909290429311,
+          "converged": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 156
+        }, {
+          "k": [-0.004437429866152642, 1.1911413935195014e-06, 0.004402471582539702],
+          "value": 0.0002101729584931976,
+          "converged": false,
+          "message": "Maximum number of function evaluations has been exceeded.",
+          "evaluations": 240
+        }],
+      "evaluations": 695,
+      "cpu_seconds": 4.15625,
+      "peak_RSS_bytes": 162885632
+    }],
+  "cpu_seconds": 4.828125,
+  "cumulative_cpu_upper_bound": 329.828125,
+  "wall_seconds": 59.48399999999674,
+  "peak_RSS_bytes": 162885632,
+  "numerical_threads": 1,
+  "processes": 1,
+  "complete": true
+}

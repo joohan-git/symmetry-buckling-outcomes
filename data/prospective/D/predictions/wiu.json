@@ -1,0 +1,10 @@
+{
+  "name": "wiu",
+  "status": "numerical_abstention",
+  "class3": "abstain",
+  "continuous_complete": false,
+  "error": "TimeoutError('Registered per-net prediction CPU cap')",
+  "traceback": "TimeoutError",
+  "utc": "2026-12-08T08:42:42.793687+00:00",
+  "irrep": "nontrivial"
+}

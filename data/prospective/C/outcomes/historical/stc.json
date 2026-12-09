@@ -1,0 +1,33 @@
+{
+  "name": "stc",
+  "group": "historical",
+  "source": "c4_diagnostics\\stc.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.002236498986274713,
+    "minimum_bound": null,
+    "minimum_index": 34,
+    "minimum_neighborhood": [{
+        "rho": 1.0006354480334407,
+        "amplitude": 1.015106006162111,
+        "stiffness": 0.002433765525846474
+      }, {
+        "rho": 1.0014179457221466,
+        "amplitude": 1.0304612565869486,
+        "stiffness": 0.002236498986274713
+      }, {
+        "rho": 1.0021358930435298,
+        "amplitude": 1.056756011847356,
+        "stiffness": 0.0022801956593013597
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0008041061215067202,
+    "endpoint_refined": true,
+    "used_rows": 408,
+    "total_rows": 408
+  }
+}

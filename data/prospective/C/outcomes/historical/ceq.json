@@ -1,0 +1,29 @@
+{
+  "name": "ceq",
+  "group": "historical",
+  "source": "c4_diagnostics\\ceq.json",
+  "source_sha256": "[internal checksum omitted]",
+  "observable": {
+    "complete": true,
+    "reason": "reached_window",
+    "minimum": 0.0014669383923581816,
+    "minimum_bound": null,
+    "minimum_index": 876,
+    "minimum_neighborhood": [{
+        "rho": 1.2999129646683603,
+        "amplitude": 210.69096559349424,
+        "stiffness": 0.0014669953119727753
+      }, {
+        "rho": 1.2999999999999994,
+        "amplitude": 210.76401903775994,
+        "stiffness": 0.0014669383923581816
+      }],
+    "fold_rho": null,
+    "dip": 0.0,
+    "dip_lower_bound": null,
+    "endpoint_bracket_width": 0.0002969167380868498,
+    "endpoint_refined": true,
+    "used_rows": 877,
+    "total_rows": 877
+  }
+}

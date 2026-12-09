@@ -1,0 +1,22 @@
+{
+  "name": "lyq",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:06:06.468888+00:00",
+  "n": 987,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "aac8a35a1ac28b70ee6524832e5627a4d409c5222ac4a0a0ff8802140b30f017",
+  "status": "eligible",
+  "irrep": "invariant",
+  "invariant_fraction": 1.0,
+  "p_gamma": 6.128377475361382e-07,
+  "symmetry": {
+    "projector_idempotence": 2.1884335281149653e-16,
+    "K0_invariance": 7.428747996213725e-16,
+    "spectrum_defect": 1.3988810110276972e-14,
+    "order": 24,
+    "dim_inv": 41,
+    "dim_non": 946
+  },
+  "cpu": 0.90625,
+  "end_utc": "2026-12-08T06:06:07.408482+00:00"
+}

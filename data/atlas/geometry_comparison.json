@@ -1,0 +1,116 @@
+{
+  "near_identical_definition": "at least two of p_Gamma, nonlinear rho_event and minimum LIN rho agree to relative 1e-6; missing values never match",
+  "pairs": [{
+      "names": ["knc", "sqc"],
+      "relative_differences": {
+        "p_gamma": 2.9228454568036136e-13,
+        "rho_event": 4.5419423038518133e-13,
+        "rho_LIN": 6.078035009297639e-10
+      }
+    }, {
+      "names": ["sta", "stc"],
+      "relative_differences": {
+        "p_gamma": 1.5237493309648275e-07,
+        "rho_event": 0.06350278554455133,
+        "rho_LIN": 1.0972466621601008e-09
+      }
+    }, {
+      "names": ["sta", "std"],
+      "relative_differences": {
+        "p_gamma": 7.614225151177898e-08,
+        "rho_event": 0.008350401536327092,
+        "rho_LIN": 2.702780903508314e-09
+      }
+    }, {
+      "names": ["stc", "std"],
+      "relative_differences": {
+        "p_gamma": 2.2851717300609125e-07,
+        "rho_event": 0.05561680667613827,
+        "rho_LIN": 3.800027562702797e-09
+      }
+    }],
+  "certificates": {
+    "knc": {
+      "source": "[project path omitted]",
+      "source_sha256": "[internal checksum omitted]",
+      "vertices": 12,
+      "edges": 32,
+      "shells": [{
+          "sequence": [4, 22, 31, 108, 98, 274, 200, 506],
+          "vertices": 8,
+          "fraction": 0.6666666666666666
+        }, {
+          "sequence": [8, 14, 60, 64, 192, 152, 400, 270],
+          "vertices": 2,
+          "fraction": 0.16666666666666666
+        }, {
+          "sequence": [8, 16, 64, 66, 200, 152, 400, 274],
+          "vertices": 2,
+          "fraction": 0.16666666666666666
+        }]
+    },
+    "sqc": {
+      "source": "[project path omitted]",
+      "source_sha256": "[internal checksum omitted]",
+      "vertices": 12,
+      "edges": 32,
+      "shells": [{
+          "sequence": [4, 24, 34, 114, 100, 278, 200, 506],
+          "vertices": 8,
+          "fraction": 0.6666666666666666
+        }, {
+          "sequence": [8, 16, 68, 68, 200, 152, 400, 274],
+          "vertices": 4,
+          "fraction": 0.3333333333333333
+        }]
+    },
+    "sta": {
+      "source": "[project path omitted]",
+      "source_sha256": "[internal checksum omitted]",
+      "vertices": 6,
+      "edges": 18,
+      "shells": [{
+          "sequence": [6, 18, 38, 72, 114, 164, 222, 288],
+          "vertices": 2,
+          "fraction": 0.3333333333333333
+        }, {
+          "sequence": [6, 19, 42, 73, 114, 164, 222, 289],
+          "vertices": 4,
+          "fraction": 0.6666666666666666
+        }]
+    },
+    "stc": {
+      "source": "[project path omitted]",
+      "source_sha256": "[internal checksum omitted]",
+      "vertices": 12,
+      "edges": 36,
+      "shells": [{
+          "sequence": [6, 19, 40, 72, 112, 159, 214, 282],
+          "vertices": 6,
+          "fraction": 0.5
+        }, {
+          "sequence": [6, 19, 42, 72, 110, 159, 218, 282],
+          "vertices": 6,
+          "fraction": 0.5
+        }]
+    },
+    "std": {
+      "source": "[project path omitted]",
+      "source_sha256": "[internal checksum omitted]",
+      "vertices": 8,
+      "edges": 24,
+      "shells": [{
+          "sequence": [6, 19, 42, 72, 114, 163, 222, 290],
+          "vertices": 4,
+          "fraction": 0.5
+        }, {
+          "sequence": [6, 20, 42, 74, 114, 164, 222, 290],
+          "vertices": 4,
+          "fraction": 0.5
+        }]
+    }
+  },
+  "knc_sqc_distinct": true,
+  "proof": "Every four-connected knc vertex has 22 distinct vertices at graph distance two; every four-connected sqc vertex has 24. A graph isomorphism preserves degree and graph-distance shells. Therefore the infinite periodic graphs are nonisomorphic, independently of cell basis, origin, rotation or supercell choice.",
+  "caveat": "Matching scalar instability thresholds is not a complete spectral or graph invariant. No merging of knc and sqc is justified. Other pairs require comparison of their shell multisets; matching finite shells alone would not prove equivalence."
+}

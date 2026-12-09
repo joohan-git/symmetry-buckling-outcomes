@@ -1,0 +1,38 @@
+{
+  "name": "vcj",
+  "start_utc": "2026-12-07T16:23:05.044587+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 55.390625,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 8.177620836480257e-07,
+    "cpu": 760.921875,
+    "reached_r": 1.3002536965926372,
+    "lin_bloch_first": 1.032574926068749
+  },
+  "target": false,
+  "cpu": 816.53125,
+  "wall": 826.7502149000065,
+  "end_utc": "2026-12-07T16:36:51.800468+00:00",
+  "memory": {
+    "rss": 217350144,
+    "vms": 262930432,
+    "num_page_faults": 875005623,
+    "peak_wset": 389685248,
+    "wset": 217350144,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 44736,
+    "pagefile": 262930432,
+    "peak_pagefile": 407732224,
+    "private": 262930432
+  }
+}

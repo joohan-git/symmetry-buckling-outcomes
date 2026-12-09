@@ -1,0 +1,22 @@
+{
+  "name": "ttk",
+  "source": "new_CGD",
+  "start_utc": "2026-12-08T06:04:52.187907+00:00",
+  "n": 921,
+  "signature": "[internal checksum omitted]",
+  "graph_sha256": "d35e84217a50543cc7fd263f12b29937d0fb7003b59dec0ff95c7ff2287c4748",
+  "status": "eligible",
+  "irrep": "nontrivial",
+  "invariant_fraction": 8.042418084424985e-18,
+  "p_gamma": 8.623100438926885e-07,
+  "symmetry": {
+    "projector_idempotence": 8.631155103923179e-17,
+    "K0_invariance": 7.931538023428548e-16,
+    "spectrum_defect": 3.9968028886505635e-15,
+    "order": 18,
+    "dim_inv": 52,
+    "dim_non": 869
+  },
+  "cpu": 0.578125,
+  "end_utc": "2026-12-08T06:04:52.773245+00:00"
+}

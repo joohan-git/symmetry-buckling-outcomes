@@ -1,0 +1,15 @@
+{
+  "atlas": {
+    "n": 876,
+    "classes": {
+      "PD+LE": 288,
+      "micro": 508,
+      "PD-only-nonvolumetric": 78,
+      "PD+micro": 2
+    },
+    "irreps": {
+      "nontrivial": 769,
+      "invariant": 107
+    }
+  }
+}

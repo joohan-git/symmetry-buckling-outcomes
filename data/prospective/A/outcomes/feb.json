@@ -1,0 +1,38 @@
+{
+  "name": "feb",
+  "start_utc": "2026-12-07T16:03:08.715350+00:00",
+  "status": "complete",
+  "prediction_sha256": "[internal checksum omitted]",
+  "cpu_preprocessing": 24.640625,
+  "truth": {
+    "first_type": "none",
+    "first_class": "none",
+    "first_r": null,
+    "tie_classes": ["none"],
+    "events": [],
+    "source": "recomputed",
+    "status": "reached_rmax",
+    "p_ref": 2.0204565856171367e-06,
+    "cpu": 181.15625,
+    "reached_r": 1.3001023808504748,
+    "lin_bloch_first": 1.8024158354018445
+  },
+  "target": false,
+  "cpu": 205.90625,
+  "wall": 211.04099909996148,
+  "end_utc": "2026-12-07T16:06:39.752854+00:00",
+  "memory": {
+    "rss": 184795136,
+    "vms": 230244352,
+    "num_page_faults": 701050306,
+    "peak_wset": 389685248,
+    "wset": 184795136,
+    "peak_paged_pool": 635128,
+    "paged_pool": 634680,
+    "peak_nonpaged_pool": 47184,
+    "nonpaged_pool": 44464,
+    "pagefile": 230244352,
+    "peak_pagefile": 407732224,
+    "private": 230244352
+  }
+}
